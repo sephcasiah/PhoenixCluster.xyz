@@ -1,0 +1,1 @@
+This snapshot is static and is as such, not expected to be functional.
