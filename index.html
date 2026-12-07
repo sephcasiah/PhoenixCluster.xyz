@@ -5,480 +5,81 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Project Phoenix — DUST 514</title>
-<link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Rajdhani:wght@400;500;600;700&family=Barlow+Condensed:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+@font-face{font-family:'Eve Sans Neue';src:url('assets/fonts/EveSansNeue-Regular.ttf') format('truetype');font-display:swap}
 
-:root {
-  --bg:        #05060A;
-  --bg2:       #080A10;
-  --bg3:       #0C0E16;
-  --panel:     #0A0C13;
-  --orange:    #C96A00;
-  --orange2:   #E07800;
-  --orange-dim:#5A3000;
-  --red:       #8B1A00;
-  --teal:      #1A4A5A;
-  --teal2:     #0D2A36;
-  --line:      rgba(201,106,0,0.18);
-  --line2:     rgba(201,106,0,0.08);
-  --text:      #B8C4CC;
-  --text2:     #6A7A84;
-  --text3:     #2E3A42;
-  --white:     #D8E4EA;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 13px;
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-
-body::before {
-  content: '';
-  position: fixed; inset: 0;
-  background: repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(0,0,0,0.08) 3px, rgba(0,0,0,0.08) 4px);
-  pointer-events: none;
-  z-index: 1000;
-}
-
-nav {
-  position: fixed; top: 0; left: 0; right: 0;
-  z-index: 500;
-  height: 42px;
-  background: rgba(5,6,10,0.96);
-  border-bottom: 1px solid var(--line);
-  display: flex;
-  align-items: stretch;
-}
-
-.nav-corp {
-  display: flex;
-  align-items: center;
-  padding: 0 1.5rem;
-  border-right: 1px solid var(--line);
-  gap: 10px;
-  flex-shrink: 0;
-}
-
-.nav-corp-icon {
-  width: 18px; height: 18px;
-  border: 1px solid var(--orange);
-  display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0;
-}
-.nav-corp-icon svg { width: 10px; height: 10px; fill: var(--orange); }
-
-.nav-corp-name {
-  font-size: 11px;
-  letter-spacing: 0.2em;
-  color: var(--orange);
-  text-transform: uppercase;
-}
-.nav-corp-sub {
-  font-size: 9px;
-  letter-spacing: 0.15em;
-  color: var(--text2);
-  text-transform: uppercase;
-}
-
-.nav-tabs {
-  display: flex;
-  align-items: stretch;
-  flex: 1;
-}
-
-.nav-tab {
-  display: flex;
-  align-items: center;
-  padding: 0 1.25rem;
-  border-right: 1px solid var(--line2);
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  color: var(--text2);
-  text-transform: uppercase;
-  text-decoration: none;
-  cursor: pointer;
-  transition: color 0.15s, background 0.15s;
-  position: relative;
-}
-.nav-tab:hover { color: var(--orange); background: rgba(201,106,0,0.04); }
-.nav-tab.active { color: var(--orange); background: rgba(201,106,0,0.06); }
-
-.nav-status {
-  display: flex;
-  align-items: center;
-  padding: 0 1.5rem;
-  gap: 1.5rem;
-  margin-left: auto;
-  border-left: 1px solid var(--line);
-}
-.nav-status-item {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 9px;
-  letter-spacing: 0.15em;
-  color: var(--text2);
-  text-transform: uppercase;
-}
-.status-dot { width: 5px; height: 5px; border-radius: 50%; }
-.status-dot.on { background: #3A9A60; box-shadow: 0 0 4px #3A9A60; }
-.status-dot.warn { background: var(--orange); box-shadow: 0 0 4px var(--orange); }
-
-.hero {
-  position: relative;
-  min-height: 100vh;
-  padding-top: 42px;
-  display: grid;
-  grid-template-columns: 1fr 420px;
-  overflow: hidden;
-}
-
-.hero-bg {
-  position: absolute; inset: 0;
-  /* todo- replace this */
-  background-image: url('banimg2k.jpg');
-  background-size: cover;
-  background-position: center;
-  opacity: 0.07;
-  filter: saturate(0.3);
-}
-
-.hero-left {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 3rem 2rem 3rem 3rem;
-  border-right: 1px solid var(--line);
-}
-
-.hero-left::before {
-  content: '';
-  position: absolute;
-  top: 60px; left: 24px;
-  width: 30px; height: 30px;
-  border-top: 1px solid var(--orange);
-  border-left: 1px solid var(--orange);
-}
-.hero-left::after {
-  content: '';
-  position: absolute;
-  bottom: 24px; right: 24px;
-  width: 30px; height: 30px;
-  border-bottom: 1px solid var(--orange);
-  border-right: 1px solid var(--orange);
-}
-
-.hero-bootlog {
-  font-size: 10px;
-  letter-spacing: 0.1em;
-  color: var(--text3);
-  margin-bottom: 3rem;
-  line-height: 2;
-}
-.bootlog-line { display: flex; gap: 1rem; }
-.bootlog-ok { color: #2A6A40; }
-.bootlog-warn { color: var(--orange-dim); }
-
-.hero-ident { margin-bottom: 2rem; }
-
-.hero-label {
-  font-size: 9px;
-  letter-spacing: 0.3em;
-  color: var(--text2);
-  text-transform: uppercase;
-  margin-bottom: 0.75rem;
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-}
-.hero-label::after { content: ''; flex: 1; max-width: 60px; height: 1px; background: var(--line); }
-
-.hero-proj {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.5em;
-  color: var(--orange);
-  text-transform: uppercase;
-  margin-bottom: 0.2rem;
-}
-
-.hero-title {
-  font-family: 'Rajdhani', sans-serif;
-  font-weight: 700;
-  font-size: clamp(60px, 8vw, 96px);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--white);
-  line-height: 0.9;
-  margin-bottom: 0.3rem;
-}
-
-.hero-dust {
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 11px;
-  letter-spacing: 0.3em;
-  color: var(--text2);
-  text-transform: uppercase;
-}
-.hero-dust span { color: var(--red); }
-
-.hero-sub {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: 15px;
-  color: var(--text2);
-  line-height: 1.6;
-  max-width: 480px;
-  margin-top: 1.5rem;
-  margin-bottom: 2rem;
-  letter-spacing: 0.02em;
-}
-
-.hero-actions { display: flex; gap: 1px; }
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 20px;
-  font-family: 'Share Tech Mono', monospace;
-  font-size: 10px;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
-  text-decoration: none;
-  cursor: pointer;
-  transition: all 0.15s;
-  border: none;
-}
-.btn-primary { background: var(--orange); color: #000; }
-.btn-primary:hover { background: var(--orange2); }
-.btn-ghost { background: rgba(201,106,0,0.06); color: var(--text2); border: 1px solid var(--line); }
-.btn-ghost:hover { color: var(--orange); border-color: var(--orange); background: rgba(201,106,0,0.1); }
-.btn-icon { width: 14px; height: 14px; fill: currentColor; }
-
-.hero-right {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex-direction: column;
-  padding: 3rem 2rem;
-  gap: 1px;
-  background: rgba(8,10,16,0.6);
-}
-
-.data-block {
-  padding: 1.25rem 1rem;
-  border: 1px solid var(--line2);
-  border-left: 2px solid var(--line);
-  margin-bottom: 1px;
-}
-.data-block:hover { border-left-color: var(--orange); }
-.data-label { font-size: 9px; letter-spacing: 0.25em; color: var(--text2); text-transform: uppercase; margin-bottom: 0.4rem; }
-.data-value { font-size: 20px; letter-spacing: 0.05em; color: var(--orange); font-family: 'Share Tech Mono', monospace; }
-.data-sub { font-size: 9px; letter-spacing: 0.15em; color: var(--text3); text-transform: uppercase; margin-top: 0.15rem; }
-.data-bar-wrap { margin-top: 0.5rem; height: 2px; background: var(--line2); position: relative; }
-.data-bar-fill { position: absolute; top: 0; left: 0; bottom: 0; background: var(--orange); }
-
-.hero-right-footer {
-  margin-top: auto;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--line2);
-  font-size: 9px;
-  letter-spacing: 0.15em;
-  color: var(--text3);
-  text-transform: uppercase;
-  line-height: 2;
-}
-
-.section-wrap { border-top: 1px solid var(--line); padding: 3.5rem 3rem; }
-.section-wrap.alt { background: var(--bg2); }
-.section-inner { max-width: 1200px; margin: 0 auto; }
-
-.section-head { display: flex; align-items: flex-start; gap: 2rem; margin-bottom: 2.5rem; }
-.section-index { font-size: 9px; letter-spacing: 0.2em; color: var(--text3); text-transform: uppercase; padding-top: 4px; flex-shrink: 0; width: 40px; border-top: 1px solid var(--line2); }
-.section-title { font-family: 'Rajdhani', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); line-height: 1; }
-.section-title span { display: block; font-family: 'Share Tech Mono', monospace; font-size: 9px; letter-spacing: 0.3em; color: var(--orange); font-weight: 400; margin-bottom: 0.4rem; }
-
-.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line2); }
-.about-col { background: var(--bg); padding: 2rem; }
-.about-col p { font-family: 'Barlow Condensed', sans-serif; font-size: 16px; color: var(--text2); line-height: 1.7; margin-bottom: 1rem; letter-spacing: 0.02em; }
-.about-col p strong { color: var(--text); font-weight: 500; }
-
-.about-facts { display: flex; flex-direction: column; gap: 1px; }
-.fact-row { display: flex; align-items: flex-start; gap: 1rem; padding: 1rem; border-left: 2px solid var(--line2); transition: border-color 0.15s; }
-.fact-row:hover { border-left-color: var(--orange); }
-.fact-key { font-size: 9px; letter-spacing: 0.2em; color: var(--text3); text-transform: uppercase; flex-shrink: 0; width: 100px; padding-top: 2px; }
-.fact-val { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; color: var(--text); letter-spacing: 0.03em; }
-.fact-val small { display: block; font-family: 'Share Tech Mono', monospace; font-size: 10px; color: var(--text2); margin-top: 2px; }
-
-.progress-track { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--line2); }
-.phase { background: var(--bg); padding: 1.5rem; position: relative; }
-.phase.done { background: var(--bg2); }
-.phase.active { background: var(--bg3); }
-.phase-num { font-size: 9px; letter-spacing: 0.2em; color: var(--text3); text-transform: uppercase; margin-bottom: 1rem; }
-.phase-status { font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 6px; }
-.phase-status.done { color: var(--orange); }
-.phase-status.active { color: #3A9A60; }
-.phase-status.planned { color: var(--text3); }
-.phase h3 { font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--white); margin-bottom: 0.5rem; }
-.phase.planned h3 { color: var(--text2); }
-.phase p { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; color: var(--text2); line-height: 1.5; }
-.phase.planned p { color: var(--text3); }
-.phase-bar { position: absolute; top: 0; left: 0; right: 0; height: 1px; }
-.phase-bar.done { background: var(--orange); }
-.phase-bar.active { background: #3A9A60; }
-
-.launcher-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line2); }
-.launcher-screen { background: var(--bg); position: relative; overflow: hidden; }
-.launcher-screen-bar { background: var(--panel); border-bottom: 1px solid var(--line); padding: 6px 12px; display: flex; align-items: center; gap: 10px; font-size: 9px; letter-spacing: 0.2em; color: var(--text2); text-transform: uppercase; }
-.launcher-screen-bar::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--orange); box-shadow: 0 0 4px var(--orange); }
-.launcher-screen img { display: block; width: 100%; height: auto; opacity: 0.9; }
-.launcher-info { background: var(--bg); padding: 2rem; display: flex; flex-direction: column; gap: 1.5rem; }
-.launcher-info p { font-family: 'Barlow Condensed', sans-serif; font-size: 15px; color: var(--text2); line-height: 1.7; }
-.launcher-info p strong { color: var(--text); }
-.access-block { padding: 1rem; border: 1px solid var(--line); border-left: 2px solid var(--orange); font-size: 10px; letter-spacing: 0.1em; color: var(--text2); line-height: 1.8; }
-.access-block .key { color: var(--orange); }
-
-.toys-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line2); }
-.toy { background: var(--bg); padding: 2rem 1.5rem; display: flex; flex-direction: column; gap: 1rem; position: relative; overflow: hidden; }
-.toy::after { content: ''; position: absolute; bottom: -20px; right: -20px; width: 60px; height: 60px; border: 1px solid var(--line2); transform: rotate(45deg); }
-.toy-tag { font-size: 9px; letter-spacing: 0.25em; color: var(--text3); text-transform: uppercase; border: 1px solid var(--text3); padding: 2px 6px; width: fit-content; }
-.toy h3 { font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 17px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text3); }
-.toy p { font-family: 'Barlow Condensed', sans-serif; font-size: 13px; color: var(--text3); line-height: 1.5; }
-.toy-num { font-size: 9px; letter-spacing: 0.2em; color: var(--text3); text-transform: uppercase; margin-top: auto; }
-
-.community-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line2); }
-.community-card { background: var(--bg); padding: 2rem; display: flex; gap: 1.5rem; align-items: flex-start; text-decoration: none; color: inherit; transition: background 0.15s; position: relative; }
-.community-card::after { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: transparent; transition: background 0.15s; }
-.community-card:hover { background: rgba(201,106,0,0.04); }
-.community-card:hover::after { background: var(--orange); }
-.cc-icon { width: 32px; height: 32px; flex-shrink: 0; fill: var(--orange); opacity: 0.7; }
-.community-card:hover .cc-icon { opacity: 1; }
-.cc-name { font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 18px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--white); margin-bottom: 0.4rem; }
-.cc-desc { font-family: 'Barlow Condensed', sans-serif; font-size: 14px; color: var(--text2); line-height: 1.5; margin-bottom: 0.75rem; }
-.cc-link { font-size: 9px; letter-spacing: 0.2em; color: var(--orange); text-transform: uppercase; }
-
-footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5rem 3rem; }
-.footer-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
-.footer-id { font-size: 10px; letter-spacing: 0.2em; color: var(--orange); text-transform: uppercase; }
-.footer-note { font-size: 9px; letter-spacing: 0.1em; color: var(--text3); text-transform: uppercase; }
-.footer-links { display: flex; gap: 1.5rem; }
-.footer-links a { font-size: 9px; letter-spacing: 0.2em; color: var(--text2); text-decoration: none; text-transform: uppercase; transition: color 0.15s; }
-.footer-links a:hover { color: var(--orange); }
-
-.nav-hamburger {
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  gap: 4px;
-  padding: 0 1rem;
-  cursor: pointer;
-  margin-left: auto;
-  flex-shrink: 0;
-  background: none;
-  border: none;
-}
-.nav-hamburger span {
-  display: block;
-  width: 18px;
-  height: 1px;
-  background: var(--orange);
-  transition: all 0.2s;
-}
-
-@media (max-width: 900px) {
-  .hero { grid-template-columns: 1fr; }
-  .hero-right { display: none; }
-  .about-grid, .launcher-grid, .community-grid { grid-template-columns: 1fr; }
-  .progress-track { grid-template-columns: 1fr 1fr; }
-  .toys-grid { grid-template-columns: 1fr; }
-  nav .nav-status { display: none; }
-  .section-wrap { padding: 2.5rem 1.5rem; }
-  footer { padding: 1.5rem; }
-  footer .footer-inner { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
-}
-
-@media (max-width: 600px) {
-  /* Nav */
-  nav {
-    flex-wrap: wrap;
-    height: auto;
-    position: relative;
-  }
-  .nav-corp { border-right: none; padding: 0 1rem; height: 42px; }
-  .nav-tabs {
-    display: none;
-    width: 100%;
-    flex-direction: column;
-    border-top: 1px solid var(--line);
-    background: rgba(5,6,10,0.98);
-  }
-  .nav-tabs.open { display: flex; }
-  .nav-tab {
-    padding: 0.75rem 1.25rem;
-    border-right: none;
-    border-bottom: 1px solid var(--line2);
-    font-size: 11px;
-  }
-  .nav-hamburger { display: flex; }
-
-  .hero { padding-top: 42px; }
-
-  .hero-left {
-    padding: 2rem 1.25rem 2.5rem;
-  }
-  .hero-bootlog { margin-bottom: 2rem; font-size: 9px; }
-  .hero-title { font-size: clamp(48px, 14vw, 72px); }
-  .hero-sub { font-size: 14px; max-width: 100%; margin-top: 1rem; margin-bottom: 1.5rem; }
-  .hero-actions {
-    flex-direction: column;
-    gap: 4px;
-  }
-  .hero-actions .btn { width: 100%; justify-content: center; }
-
-  .section-wrap { padding: 2rem 1.25rem; }
-  .section-head { gap: 1rem; margin-bottom: 1.75rem; }
-  .section-title { font-size: 22px; }
-
-  .about-col { padding: 1.5rem 1.25rem; }
-  .about-col p { font-size: 15px; }
-  .fact-key { width: 80px; font-size: 8px; }
-
-  .progress-track { grid-template-columns: 1fr; }
-  .phase { padding: 1.25rem; }
-
-  .launcher-info { padding: 1.5rem 1.25rem; }
-  .launcher-info p { font-size: 14px; }
-  .access-block { font-size: 9px; }
-
-  .toys-grid { grid-template-columns: 1fr; }
-  .toy { padding: 1.5rem 1.25rem; }
-
-  .community-card { padding: 1.5rem 1.25rem; gap: 1rem; }
-  .cc-desc { font-size: 13px; }
-
-  footer { padding: 1.25rem; }
-  .footer-inner { flex-direction: column; align-items: flex-start; gap: 0.6rem; }
-  .footer-links { flex-wrap: wrap; gap: 1rem; }
-}
+:root{--deep:#0e0804;--mid:#160c06;--panel:rgba(22,12,6,.82);--chrome:#c8a080;--bright:#f0d0a0;--accent:#d06020;--glow:rgba(208,96,32,.35);--soft:rgba(208,96,32,.08);--strong:rgba(208,96,32,.15);--text:#eee0d0;--dim:#a88060;--border:rgba(200,140,80,.18);--border2:rgba(200,140,80,.45);--font:'Eve Sans Neue','Bahnschrift SemiCondensed','Bahnschrift','Barlow Semi Condensed',sans-serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px;background:var(--deep)}
+body{color:var(--text);font:16px/1.6 var(--font);overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 20% 80%,rgba(40,20,8,.9),transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(40,20,8,.7),transparent 55%),linear-gradient(rgba(14,8,4,.62),rgba(14,8,4,.62)),url('assets/images/background.jpg') center/cover,var(--deep)}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--bright);outline-offset:3px}
+nav{position:fixed;inset:0 0 auto;z-index:10;min-height:52px;display:flex;align-items:center;gap:24px;padding:0 24px;background:linear-gradient(var(--deep) 40%,rgba(14,8,4,.7))}
+.nav-corp{display:flex;align-items:center;gap:10px;height:52px}.nav-corp-icon svg{width:16px;fill:var(--accent);display:block}.nav-corp-name{font-weight:700;color:var(--bright)}.nav-corp-sub{display:none}
+.nav-tabs{display:flex;gap:24px;flex:1}.nav-tab{color:var(--chrome);font-weight:600;padding:6px 0}.nav-tab:hover{color:var(--bright);box-shadow:inset 0 -2px var(--accent)}
+.nav-status{display:flex;gap:18px;font-size:14px}.nav-status-item{display:flex;align-items:center;gap:7px}
+.status-dot{width:8px;height:8px;border-radius:50%}.status-dot.on{background:#30a060}.status-dot.warn{background:var(--accent)}
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:48px;padding:90px 24px 40px;text-align:center;background:radial-gradient(ellipse 42% 40% at 50% 38%,rgba(208,96,32,.16),transparent 70%)}
+.hero-title{font-size:clamp(52px,11vw,112px);font-weight:700;line-height:.95;letter-spacing:.08em;color:var(--bright);filter:drop-shadow(0 0 30px var(--glow))}
+.hero-dust{font-size:20px;color:var(--chrome);margin-top:10px}
+.hero-sub{max-width:540px;margin:22px auto 30px}
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:11px 24px;border:1px solid var(--border2);border-radius:999px;font-weight:600;color:var(--bright);background:var(--soft);transition:.2s}
+.btn:hover{background:var(--strong);border-color:var(--bright);box-shadow:0 0 30px var(--glow)}
+.btn-primary{border:2px solid var(--accent);font-size:19px;padding:16px 42px}.btn-icon{width:20px;fill:currentColor}
+.hero-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 48px}.data-label{font-size:13px;color:var(--dim)}.data-value{font-size:18px;color:var(--bright)}.data-sub{font-size:13px;color:var(--dim)}
+.section-wrap{padding:56px 24px}.section-inner{max-width:1040px;margin:0 auto;padding:30px 32px;background:var(--panel);border:1px solid var(--border);backdrop-filter:blur(10px)}
+.section-title{font-size:26px;font-weight:600;color:var(--bright);margin-bottom:22px}
+.progress-track,.toys-grid,.community-grid,.launcher-grid{display:grid;gap:16px}
+.progress-track{grid-template-columns:repeat(4,1fr)}.toys-grid{grid-template-columns:repeat(3,1fr)}.community-grid,.launcher-grid{grid-template-columns:1fr 1fr}
+.phase,.toy,.community-card{padding:18px;border:1px solid var(--border)}
+.phase.done{border-top:2px solid var(--accent)}.phase.active{border-top:2px solid #30a060;background:var(--soft)}
+.phase-num,.phase-status,.toy-num,.toy-tag{font-size:13px;color:var(--dim)}.phase-status{display:flex;align-items:center;gap:7px;margin-bottom:10px}
+h3,.cc-name{font-size:19px;color:var(--bright)}
+.launcher-screen img{display:block;width:100%;border:1px solid var(--border2)}.launcher-screen-bar{font-size:13px;color:var(--dim);margin-bottom:8px}
+.launcher-info{display:flex;flex-direction:column;align-items:flex-start;gap:16px}.access-block{border-block:1px solid var(--border);padding:10px 0;width:100%;font-size:14px}.key{color:var(--dim)}
+.community-card{display:flex;gap:16px}.community-card:hover{border-color:var(--accent);background:var(--soft)}.cc-icon{width:32px;height:32px;flex:none;fill:var(--accent)}.cc-link{color:var(--accent);font-size:14px;overflow-wrap:anywhere}
+footer{padding:24px;background:linear-gradient(0deg,var(--deep),transparent);font-size:14px;color:var(--dim)}.footer-inner{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}.footer-links{display:flex;gap:22px}
+.nav-hamburger{display:none;margin-left:auto;background:none;border:0;padding:10px}.nav-hamburger span{display:block;width:20px;height:2px;margin:3px;background:var(--accent)}
+@media(max-width:860px){.progress-track{grid-template-columns:1fr 1fr}.toys-grid,.community-grid,.launcher-grid{grid-template-columns:1fr}.nav-status{display:none}.section-inner{padding:22px 18px}}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:0;background:var(--deep)}.nav-hamburger{display:block}.nav-tabs{display:none;flex-basis:100%;flex-direction:column;gap:4px;padding-bottom:12px}.nav-tabs.open{display:flex}}
+@media(max-width:520px){.progress-track{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.carousel{display:grid!important;justify-items:center;padding-top:64px;overflow:hidden}
+.carousel>*{grid-area:1/1;width:48%;background:var(--mid)!important;transform-origin:top center;transition:transform .35s,filter .35s;cursor:pointer}
+@media(max-width:600px){.carousel>*{width:68%;padding:12px}}
+.toy{text-align:center;min-height:180px;justify-content:center}
+.slide-img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:12px 0}
+.carousel-nav{display:flex;justify-content:flex-end;gap:10px;margin-bottom:12px}
+.carousel-nav button{font:600 15px var(--font);color:var(--bright);background:var(--soft);border:1px solid var(--border2);border-radius:999px;padding:6px 18px;cursor:pointer}
+.footer-links button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+dialog{margin:auto;width:min(480px,92vw);padding:24px;background:var(--mid);color:var(--text);border:1px solid var(--border2);box-shadow:0 0 30px var(--glow)}dialog::backdrop{background:rgba(0,0,0,.65)}dialog p{margin:12px 0 20px}
+#progress .section-inner,#toys .section-inner{max-width:1400px;padding:0;background:none;border:0;backdrop-filter:none}
+#progress .section-title,#toys .section-title{text-align:center}
+.carousel{--spread:66.7%}
+.carousel>*{width:60%;padding:28px}
+.carousel h3{font-size:28px}.carousel p{font-size:19px}
+.carousel .toy{min-height:420px}
+.carousel-nav{justify-content:center;margin:24px 0 0}
+@media(max-width:700px){.carousel{--spread:18%}.carousel>*{width:82%;padding:14px}.carousel h3{font-size:21px}.carousel p{font-size:16px}.carousel .toy{min-height:280px}}
+#progress .section-inner,#toys .section-inner{max-width:1200px;padding:0 24px}
+.show{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:center}
+.carousel{grid-template-columns:minmax(0,1fr)!important;--spread:30%;padding:60px 0 0}
+.carousel>*{width:76%;padding:6px;min-height:0!important}
+.carousel>*>:not(img){display:none!important}.carousel>*::after{display:none}
+.carousel .slide-img{margin:0}
+.show-text{display:flex;flex-direction:column;align-items:flex-start;gap:12px;min-height:200px;justify-content:center}
+.show-text h3{font-size:28px}.show-text p{font-size:18px}
+@media(max-width:760px){.show{grid-template-columns:minmax(0,1fr)}.carousel{--spread:18%}.carousel>*{width:80%;padding:4px}#progress .section-inner,#toys .section-inner{padding:0}}
 </style>
 </head>
 <body>
 
 <nav>
   <div class="nav-corp">
-    <div class="nav-corp-icon">
-      <svg viewBox="0 0 10 10"><polygon points="5,1 9,3 9,7 5,9 1,7 1,3"/></svg>
-    </div>
+    <img src="assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
     <div>
       <div class="nav-corp-name">Project Phoenix</div>
       <div class="nav-corp-sub">DUST 514 Revival</div>
@@ -488,35 +89,20 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
     <span></span><span></span><span></span>
   </button>
   <div class="nav-tabs" id="navTabs">
-    <a class="nav-tab active" href="#about">// About</a>
-    <a class="nav-tab" href="#progress">// Progress</a>
-    <a class="nav-tab" href="#launcher">// Launcher</a>
-    <a class="nav-tab" href="#toys">// Toys</a>
-    <a class="nav-tab" href="#community">// Community</a>
+    <a class="nav-tab" href="api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="download.html">Download</a>
+    <a class="nav-tab" href="resources.html">Resources</a>
   </div>
   <div class="nav-status">
-    <div class="nav-status-item"><div class="status-dot on"></div>Cluster Online</div>
-    <div class="nav-status-item"><div class="status-dot warn"></div>Beta</div>
+    <div class="nav-status-item"><img src="assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
   </div>
 </nav>
 
 <section class="hero" id="about">
-  <div class="hero-bg"></div>
-
-  <div class="hero-left">
-    <div class="hero-bootlog">
-      <div class="bootlog-line"><span class="bootlog-ok">[  OK  ]</span><span>Initializing clone vats...</span></div>
-      <div class="bootlog-line"><span class="bootlog-ok">[  OK  ]</span><span>Neural link established</span></div>
-      <div class="bootlog-line"><span class="bootlog-ok">[  OK  ]</span><span>Loading battlefield intelligence</span></div>
-      <div class="bootlog-line"><span class="bootlog-warn">[ WARN ]</span><span>Orbital services: limited availability</span></div>
-      <div class="bootlog-line"><span class="bootlog-ok">[  OK  ]</span><span>Warbarge: online</span></div>
-    </div>
-
+  <div>
     <div class="hero-ident">
-      <div class="hero-label">Revival Initiative</div>
-      <div class="hero-proj">Project</div>
-      <div class="hero-title">PHOENIX</div>
-      <div class="hero-dust">DUST<span>514</span> // Fan Revival</div>
+      <h1 class="hero-title">Project Phoenix</h1>
+      <div class="hero-dust">A DUST 514 fan revival</div>
     </div>
 
     <p class="hero-sub">
@@ -526,63 +112,33 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
     <div class="hero-actions">
       <a href="https://discord.gg/98EdSWyWmA" class="btn btn-primary" target="_blank" rel="noopener">
         <svg class="btn-icon" viewBox="0 0 24 24"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057.101 18.08.112 18.103.13 18.116a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
-        Join Discord
+        Community
       </a>
-      <a href="https://reddit.com/r/projectphoenix" class="btn btn-ghost" target="_blank" rel="noopener">r/projectphoenix</a>
-      <a href="#progress" class="btn btn-ghost">Status &darr;</a>
     </div>
   </div>
 
-  <div class="hero-right">
-    <div class="data-block">
-      <div class="data-label">// Project Status</div>
-      <div class="data-value">ACTIVE</div>
-      <div class="data-sub">Development ongoing</div>
-      <div class="data-bar-wrap"><div class="data-bar-fill" style="width:55%"></div></div>
-    </div>
-    <div class="data-block">
-      <div class="data-label">// Original Timeline</div>
-      <div class="data-value">May 13, 2013 - May 30, 2016</div>
-      <div class="data-sub">CCP Games — PS3 exclusive</div>
-    </div>
-    <div class="data-block">
-      <div class="data-label">// Project Timeline</div>
-      <div class="data-value">2024 - Present</div>
-      <div class="data-sub">Windows & Linux, PS3 Optional</div>
-    </div>
-    <div class="data-block">
-      <div class="data-label">// Client Platform</div>
-      <div class="data-value">RPCS3 & PS3</div>
-      <div class="data-sub">Emulated, original hardware supported</div>
-    </div>
-    <div class="data-block">
-      <div class="data-label">// What This Is</div>
-      <div class="data-sub" style="color:var(--text2); font-size:11px; line-height:1.8; margin-top:0.5rem;">
-        Independent fan project. Hell-bent on seeing Dust 514 updated and playable again.
-      </div>
-    </div>
-    <div class="hero-right-footer">
-      <div>SYS // PHX-core v1.3</div>
-      <div>NET // [REDACTED]: reachable</div>
-      <div>AUTH // In Progress</div>
-    </div>
+  <div class="hero-facts">
+    <div><div class="data-label">Originally live</div><div class="data-value">2013 to 2016</div><div class="data-sub">CCP Games, PS3 exclusive</div></div>
+    <div><div class="data-label">Revival</div><div class="data-value">2024 to present</div><div class="data-sub">Windows and Linux, PS3 optional</div></div>
+    <div><div class="data-label">Client</div><div class="data-value">RPCS3 and PS3</div><div class="data-sub">Original hardware supported</div></div>
   </div>
 </section>
 
 <div class="section-wrap alt" id="progress">
   <div class="section-inner">
     <div class="section-head">
-      <div class="section-index">02</div>
       <div>
-        <div class="section-title"><span>// Development</span>Progress Report</div>
+        <div class="section-title">Progress Report</div>
       </div>
     </div>
-    <div class="progress-track">
+    <div class="show">
+    <div class="progress-track carousel" tabindex="0">
       <div class="phase done">
         <div class="phase-bar done"></div>
         <div class="phase-num">Phase 01</div>
         <div class="phase-status done"><div class="status-dot warn"></div>Complete</div>
         <h3>Reverse Engineering</h3>
+        <img class="slide-img" src="assets/images/phase-1.jpg" alt="Reverse Engineering">
         <p>Game client behavior mapping. Asset decompilation.</p>
       </div>
       <div class="phase done">
@@ -590,6 +146,7 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
         <div class="phase-num">Phase 02</div>
         <div class="phase-status done"><div class="status-dot warn"></div>Complete</div>
         <h3>Server Foundation</h3>
+        <img class="slide-img" src="assets/images/phase-2.jpg" alt="Server Foundation">
         <p>Auth, accounts, and core API running. Client loads in-game.</p>
       </div>
       <div class="phase active">
@@ -597,30 +154,34 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
         <div class="phase-num">Phase 03</div>
         <div class="phase-status active"><div class="status-dot on"></div>In Progress</div>
         <h3>Multiplayer</h3>
+        <img class="slide-img" src="assets/images/phase-3.jpg" alt="Multiplayer">
         <p>Battle server routing and live match sessions.</p>
       </div>
       <div class="phase planned">
         <div class="phase-num">Phase 04</div>
         <div class="phase-status planned"><div class="status-dot" style="background:var(--text3)"></div>Long Term</div>
         <h3>Native PC Port</h3>
+        <img class="slide-img" src="assets/images/phase-4.jpg" alt="Native PC Port">
         <p>Full UE4 upgrade and standalone PC build. The end goal.</p>
       </div>
     </div>
+    <div class="show-text" aria-live="polite"></div>
+    </div>
+    <div class="carousel-nav"><button data-dir="-1">Previous</button><button data-dir="1">Next</button></div>
   </div>
 </div>
 
 <div class="section-wrap" id="launcher">
   <div class="section-inner">
     <div class="section-head">
-      <div class="section-index">03</div>
       <div>
-        <div class="section-title"><span>// PHX-L</span>Phoenix Launcher</div>
+        <div class="section-title">Phoenix Launcher</div>
       </div>
     </div>
     <div class="launcher-grid">
       <div class="launcher-screen">
         <div class="launcher-screen-bar">PHX-L // Phoenix Launcher — Early Access</div>
-        <img src="https://preview.redd.it/milestone-update-v0-eh105pxfefyg1.png?width=1080&crop=smart&auto=webp&s=706114ac6f64d36948d04ee81eb12caeebbf9e76" alt="Phoenix Launcher" />
+        <img src="https://i.redd.it/hq4sz3p0qn5i1.png?width=1080&crop=smart&auto=webp&s=706114ac6f64d36948d04ee81eb12caeebbf9e76" alt="Phoenix Launcher" />
       </div>
       <div class="launcher-info">
         <p>
@@ -630,9 +191,13 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
           Currently in early testing. Access is limited while the backend matures. If you want to get your boots on the ground, the Discord is your first stop.
         </p>
         <div class="access-block">
-          <div><span class="key">STATUS</span> &nbsp;// Early access, invite only</div>
-          <div><span class="key">ACCESS</span> &nbsp;// Via Discord — ask in #general</div>
-          <div><span class="key">PLATFORM</span> // Windows & Linux — RPCS3 required</div>
+          <h3>Minimum specs (RPCS3)</h3>
+          <div><span class="key">CPU</span> &nbsp;Any x64 CPU (AMD or Intel)</div>
+          <div><span class="key">GPU</span> &nbsp;OpenGL 4.3: AMD HD 5000 or NVIDIA GTX 400 series, or newer</div>
+          <div><span class="key">RAM</span> &nbsp;8 GB or more</div>
+          <div><span class="key">STORAGE</span> &nbsp;SSD or HDD; 512 MB emulator, 5 GB cache, 128 MB per game, plus game files</div>
+          <div><span class="key">OS</span> &nbsp;Windows 10/11, or Linux 5.15+ (Ubuntu 22.04+)</div>
+          <div class="key">Boots games; performance not guaranteed. <a href="https://rpcs3.net/quickstart">Source</a></div>
         </div>
         <div>
           <a href="https://discord.gg/98EdSWyWmA" class="btn btn-primary" target="_blank" rel="noopener">
@@ -648,40 +213,45 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
 <div class="section-wrap alt" id="toys">
   <div class="section-inner">
     <div class="section-head">
-      <div class="section-index">04</div>
       <div>
-        <div class="section-title"><span>// Community Tooling</span>Toys</div>
+        <div class="section-title">Toys</div>
       </div>
     </div>
-    <div class="toys-grid">
+    <div class="show">
+    <div class="toys-grid carousel" tabindex="0">
       <div class="toy">
+        <img class="slide-img" src="assets/images/toy-1.jpg" alt="Toy 1">
         <div class="toy-tag">Soon&#x2122;</div>
-        <link rel="image" type="image" href="assets/images/image-17.jpg">
+        <h3>???</h3>
         <p>Something's in the works. Watch the Discord.</p>
         <div class="toy-num">TOY // 01</div>
       </div>
       <div class="toy">
+        <img class="slide-img" src="assets/images/toy-2.jpg" alt="Toy 2">
         <div class="toy-tag">Soon&#x2122;</div>
         <h3>???</h3>
         <p>Something's in the works. Watch the Discord.</p>
         <div class="toy-num">TOY // 02</div>
       </div>
       <div class="toy">
+        <img class="slide-img" src="assets/images/toy-3.jpg" alt="Toy 3">
         <div class="toy-tag">Soon&#x2122;</div>
         <h3>???</h3>
         <p>Something's in the works. Watch the Discord.</p>
         <div class="toy-num">TOY // 03</div>
       </div>
     </div>
+    <div class="show-text" aria-live="polite"></div>
+    </div>
+    <div class="carousel-nav"><button data-dir="-1">Previous</button><button data-dir="1">Next</button></div>
   </div>
 </div>
 
 <div class="section-wrap" id="community">
   <div class="section-inner">
     <div class="section-head">
-      <div class="section-index">05</div>
       <div>
-        <div class="section-title"><span>// Comms</span>Community</div>
+        <div class="section-title">Community</div>
       </div>
     </div>
     <div class="community-grid">
@@ -710,10 +280,9 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
     <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
     <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
     <div class="footer-links">
-      <!-- todo: need to add supporting github links at some point -->
-      <a href="#" target="_blank">GitHub</a>
-      <a href="#about">About</a>
-      <a href="#community">Community</a>
+      <a href="api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
     </div>
   </div>
 </footer>
@@ -724,6 +293,37 @@ footer { border-top: 1px solid var(--line); background: var(--bg); padding: 1.5r
   toggle.addEventListener('click', () => tabs.classList.toggle('open'));
   tabs.querySelectorAll('.nav-tab').forEach(link => {
     link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>Placeholder: write your credits &amp; attribution text here.</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>Placeholder: write your about text here.</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      c.nextElementSibling.replaceChildren(...[...cards[front].children].filter(e => e.tagName !== 'IMG').map(e => e.cloneNode(true)));
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(calc(var(--spread) * ${Math.sin(a)}), ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.parentElement.nextElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
   });
 </script>
 </body>
