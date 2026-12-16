@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventory Types File (YAML) | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../_assets/theme.css">
+<link rel="stylesheet" href="../../_assets/docs.css">
+</head>
+<body data-root="../../">
+<nav>
+  <a class="nav-corp" href="../../../../index.html">
+    <img src="../../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../../reference/index.html">Guidelines and References</a></li><li><a href="../../formulas/index.html">Formulas</a></li><li><a href="../../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../../crest/index.html">CREST</a></summary><ul><li><a href="../../crest/intro.html">Introduction</a></li><li><a href="../../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../../xmlapi/index.html">XML API</a></li><li><a href="../index.html">Static Data Export</a></li><li><a href="../../dogma/index.html">Dogma</a></li><li><a href="../../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../../xmlapi/account/index.html">Account</a></li><li><a href="../../xmlapi/character/char_accountbalance.html">AccountBalance</a></li><li><a href="../../xmlapi/corporation/corp_accountbalance.html">AccountBalance</a></li><li><a href="../../xmlapi/account/account_accountstatus.html">AccountStatus</a></li><li><a href="../mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../../xmlapi/eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="../../xmlapi/api/index.html">API</a></li><li><a href="../../xmlapi/walking.html">API Walking</a></li><li><a href="../../xmlapi/account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="../../xmlapi/character/char_assetlist.html">AssetList</a></li><li><a href="../../xmlapi/corporation/corp_assetlist.html">AssetList</a></li><li><a href="../../xmlapi/authentication.html">Authentication</a></li><li><a href="../../sso/authentication.html">Authentication Flow</a></li><li><a href="../../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="yaml_blueprints.html">Blueprints</a></li><li><a href="../../xmlapi/character/char_blueprints.html">Blueprints</a></li><li><a href="../../xmlapi/corporation/corp_blueprints.html">Blueprints</a></li><li><a href="../../xmlapi/character/char_bookmarks.html">Bookmarks</a></li><li><a href="../../xmlapi/corporation/corp_bookmarks.html">Bookmarks</a></li><li><a href="../../xmlapi/caching.html">Caching</a></li><li><a href="../../xmlapi/character/char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="../../xmlapi/api/api_calllist.html">CallList</a></li><li><a href="yaml_certificates.html">Certificates</a></li><li><a href="../../crest/character/index.html">Character</a></li><li><a href="../../xmlapi/character/index.html">Character</a></li><li><a href="../../xmlapi/eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../../xmlapi/eve/eve_characterid.html">CharacterID</a></li><li><a href="../../xmlapi/eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../../xmlapi/eve/eve_charactername.html">CharacterName</a></li><li><a href="../../xmlapi/account/account_characters.html">Characters</a></li><li><a href="../../crest/character/char_character.html">Characters</a></li><li><a href="../../xmlapi/character/char_charactersheet.html">CharacterSheet</a></li><li><a href="../../xmlapi/character/char_chatchannels.html">ChatChannels</a></li><li><a href="../../xmlapi/character/char_clones.html">Clones</a></li><li><a href="../../formulas/combat.html">Combat</a></li><li><a href="../../xmlapi/eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="../../xmlapi/character/char_contactlist.html">ContactList</a></li><li><a href="../../xmlapi/corporation/corp_contactlist.html">ContactList</a></li><li><a href="../../xmlapi/character/char_contactnotifications.html">ContactNotifications</a></li><li><a href="../../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="../../xmlapi/corporation/corp_containerlog.html">ContainerLog</a></li><li><a href="../../xmlapi/character/char_contractbids.html">ContractBids</a></li><li><a href="../../xmlapi/corporation/corp_contractbids.html">ContractBids</a></li><li><a href="../../xmlapi/character/char_contractitems.html">ContractItems</a></li><li><a href="../../xmlapi/corporation/corp_contractitems.html">ContractItems</a></li><li><a href="../../xmlapi/character/char_contracts.html">Contracts</a></li><li><a href="../../xmlapi/corporation/corp_contracts.html">Contracts</a></li><li><a href="../conversions.html">Conversions</a></li><li><a href="../../xmlapi/corporation/index.html">Corporation</a></li><li><a href="../../xmlapi/corporation/corp_corporationsheet.html">CorporationSheet</a></li><li><a href="../../xmlapi/corporation/corp_customsoffices.html">CustomsOffices</a></li><li><a href="../sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../../reference/license.html">Developer License</a></li><li><a href="../../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../../xmlapi/eve/eve_errorlist.html">ErrorList</a></li><li><a href="../../esi/index.html">ESI (EVE Swagger Interface)</a></li><li><a href="../../crest/eve/index.html">Eve</a></li><li><a href="../../xmlapi/eve/index.html">Eve</a></li><li><a href="yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="yaml_iconIDs.html">EVE Icons</a></li><li><a href="../mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="../../xmlapi/corporation/corp_facilities.html">Facilities</a></li><li><a href="../mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="../../xmlapi/character/char_facwarstats.html">FacWarStats</a></li><li><a href="../../xmlapi/corporation/corp_facwarstats.html">FacWarStats</a></li><li><a href="../../xmlapi/map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../../crest/fleet/index.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="yaml_groupIDs.html">Groups</a></li><li><a href="../../reference/guidelines.html">Guidelines</a></li><li><a href="../../index.html">Home</a></li><li><a href="../../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="../../xmlapi/character/char_industryjobs.html">IndustryJobs</a></li><li><a href="../../xmlapi/corporation/corp_industryjobs.html">IndustryJobs</a></li><li><a href="../../xmlapi/corporation/corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../../xmlapi/character/char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="../../dogma/intro.html">Introduction</a></li><li><a href="../../imageserver/intro.html">Introduction</a></li><li><a href="../intro.html">Introduction</a></li><li><a href="../../sso/intro.html">Introduction</a></li><li><a href="../../xmlapi/intro.html">Introduction</a></li><li><a href="../../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="yaml_typeIDs.html" class="current" aria-current="page">Inventory Types File (YAML)</a></li><li><a href="../mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../../xmlapi/map/map_jumps.html">Jumps</a></li><li><a href="../../xmlapi/character/char_killlog.html">KillLog</a></li><li><a href="../../xmlapi/character/char_killmails.html">KillMails</a></li><li><a href="../../xmlapi/corporation/corp_killmails.html">KillMails</a></li><li><a href="../../xmlapi/map/map_kills.html">Kills</a></li><li><a href="../../crest/character/char_location.html">Location</a></li><li><a href="../../xmlapi/character/char_locations.html">Locations</a></li><li><a href="../../xmlapi/corporation/corp_locations.html">Locations</a></li><li><a href="../../xmlapi/character/char_mailbodies.html">MailBodies</a></li><li><a href="../../xmlapi/character/char_mailinglists.html">MailingLists</a></li><li><a href="../../xmlapi/character/char_mailmessages.html">MailMessages</a></li><li><a href="../../crest/map/index.html">Map</a></li><li><a href="../../xmlapi/map/index.html">Map</a></li><li><a href="../../crest/eve/eve_market.html">Market</a></li><li><a href="../../xmlapi/character/char_marketorders.html">MarketOrders</a></li><li><a href="../../xmlapi/corporation/corp_marketorders.html">MarketOrders</a></li><li><a href="../../xmlapi/character/char_medals.html">Medals</a></li><li><a href="../../xmlapi/corporation/corp_medals.html">Medals</a></li><li><a href="../../xmlapi/corporation/corp_membermedals.html">MemberMedals</a></li><li><a href="../../xmlapi/corporation/corp_membersecurity.html">MemberSecurity</a></li><li><a href="../../xmlapi/corporation/corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="../../xmlapi/corporation/corp_membertracking.html">MemberTracking</a></li><li><a href="../../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="../../xmlapi/character/char_notificationtexts.html">Notification Texts</a></li><li><a href="../../xmlapi/character/char_notifications.html">Notifications</a></li><li><a href="../mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../../crest/character/char_contract.html">Open Contract</a></li><li><a href="../../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="../../xmlapi/corporation/corp_outpostlist.html">OutpostList</a></li><li><a href="../../xmlapi/corporation/corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="../../xmlapi/character/char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="../../xmlapi/character/char_planetarylinks.html">Planetary Links</a></li><li><a href="../../xmlapi/character/char_planetarypins.html">Planetary Pins</a></li><li><a href="../../xmlapi/character/char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../../reference/reference.html">Quick Reference</a></li><li><a href="../../crest/eve/eve_races.html">Races</a></li><li><a href="../../xmlapi/ratelimits.html">Rate Limits</a></li><li><a href="../../crest/rate_limits.html">Rate Limits</a></li><li><a href="../../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../../xmlapi/eve/eve_reftypes.html">RefTypes</a></li><li><a href="../../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="../../xmlapi/character/char_research.html">Research</a></li><li><a href="../mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../../xmlapi/constants.html">Response Data Constants</a></li><li><a href="../../xmlapi/server/index.html">Server</a></li><li><a href="../../xmlapi/server/serv_serverstatus.html">Server Status</a></li><li><a href="../../xmlapi/corporation/corp_shareholders.html">Shareholders</a></li><li><a href="yaml_skins.html">Ship Skins</a></li><li><a href="../../xmlapi/character/char_skillintraining.html">Skill In Training</a></li><li><a href="../../xmlapi/character/char_skillqueue.html">Skill Queue</a></li><li><a href="../../formulas/skillpoints.html">Skillpoints</a></li><li><a href="../../xmlapi/character/char_skills.html">Skills</a></li><li><a href="yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../../xmlapi/map/map_sovereignty.html">Sovereignty</a></li><li><a href="../../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../sqlite/index.html">SQLite Database File</a></li><li><a href="../../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="../../xmlapi/corporation/corp_standings.html">Standings</a></li><li><a href="../../xmlapi/character/char_standings.html">Standings (NPC)</a></li><li><a href="../../xmlapi/corporation/corp_starbaselist.html">Starbase List</a></li><li><a href="../../xmlapi/corporation/corp_starbasedetail.html">StarbaseDetail</a></li><li><a href="../../crest/map/map_stargates.html">Stargate</a></li><li><a href="../../crest/map/map_stations.html">Station</a></li><li><a href="../mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_time.html">Time</a></li><li><a href="../tips.html">Tips</a></li><li><a href="../../xmlapi/corporation/corp_titles.html">Titles</a></li><li><a href="yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../../xmlapi/eve/eve_typename.html">TypeName</a></li><li><a href="../../crest/eve/eve_types.html">Types and Type</a></li><li><a href="../../xmlapi/character/char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="../../xmlapi/character/char_walletjournal.html">WalletJournal</a></li><li><a href="../../xmlapi/corporation/corp_walletjournal.html">WalletJournal</a></li><li><a href="../../xmlapi/character/char_wallettransactions.html">WalletTransactions</a></li><li><a href="../../xmlapi/corporation/corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="inventory-types-file-yaml"><h1>Inventory Types File (YAML) <a class="anchor" href="#inventory-types-file-yaml" aria-label="Link to this section">&para;</a></h1>
+<section id="inventory-types"><h2>Inventory Types <a class="anchor" href="#inventory-types" aria-label="Link to this section">&para;</a></h2>
+<ul>
+<li><strong>File Name:</strong> <code>typeIDs.yaml</code></li>
+<li><strong>Description:</strong> Inventory type information.</li>
+</ul>
+<section id="sample"><h3>Sample <a class="anchor" href="#sample" aria-label="Link to this section">&para;</a></h3>
+<div class="code"><span class="lang">yaml</span><button class="copy" type="button">Copy</button><pre><code class="language-yaml">4:
+    groupID: 4
+    name:
+        de: Constellation
+        en: Constellation
+        fr: Constellation
+        ja: コンステレーション
+        ru: Constellation
+        zh: 星座
+    portionSize: 1
+    published: false
+    volume: 1.0
+582:
+    capacity: 270.0
+    description:
+        de: Im Jahr YC114 hatte jedes der führenden Großreiche aufgrund des entsetzlichen
+            und nicht enden wollenden Kriegs auf allen Ebenen erkannt, dass ihre Schiffe
+            Unterstützung und Logistikfunktionalität benötigten. Andernfalls würde
+            der langwierige interstellare Krieg die Teilnehmer aufreiben. Im Staat
+            der Caldari führte dies zur Umgestaltung und dem Neueinsatz der Bantam.
+            Die Bantam, ein starkes und robustes Schiff, war ursprünglich eine äußerst
+            effiziente Bergbaufregatte. Nach ihrer Umgestaltung wurde die breite Struktur
+            der Bantam durch Logistiksysteme ersetzt, die einigen Platz im Innenraum
+            in Anspruch nahmen. Dies erlaubte ihr jedoch, sich auf die Schildunterstützung
+            verbündeter Schiffe zu konzentrieren.
+        en: "In YC114 each major empire faction, having been embroiled in a harrowing,
+            extensive, long-term war, recognized the growing need for support and
+            logistics functionality in their vessels during the kind of protracted
+            interstellar warfare that might otherwise prove exhausting for its participants.
+            In the Caldari State, this led to the redesign and redeployment of the
+            Bantam.\r\n\r\nThe Bantam, a strong and sturdy craft, was originally an
+            extremely effective mining frigate. After its redesign, the Bantam's large
+            structure had to give way for logistics systems that ate up some of its
+            interior room but allowed it to focus extensively on shield support for
+            fellow vessels."
+        fr: 'En 114 après CY, les grandes factions des empires ayant toutes été engagées
+            dans une guerre longue et pénible, reconnurent le besoin grandissant d''intégrer
+            des fonctionnalités de soutien et de logistique dans leurs vaisseaux afin
+            de pouvoir faire face à la durée extrême des guerres interstellaires et
+            à l''épuisement des participants. Au sein de l''État caldari, ce processus
+            conduisit à la refonte et au redéploiement du Bantam.
+
+
+            Le Bantam, vaisseau résistant et puissant, était à l''origine une frégate
+            d’extraction très efficace. Dans sa nouvelle version, la grande structure
+            du Bantam accueille désormais des systèmes logistiques qui ont grignoté
+            une partie de son espace intérieur mais lui permettent d''apporter une
+            grande assistance de bouclier pour les autres vaisseaux qu''il accompagne.'
+        ja: "YC114年、4大国を巻きこむ大規模戦争が勃発した。長く、凄惨で、広範にわたる戦いの中、各国では支援艦や補給艦の役割がしだいに重視されるようになった。そういった役割を果たす船がなければ戦力が疲弊してしまうのだ。これを受けて、カルダリ連合ではバンタムの設計を根本から見直し、再配備を行った。\n\t\t\nバンタムは馬力のある頑丈な艦船で、元々は採掘用フリゲートとしてその性能を高く評価されていた。設計見直しにより、大ぶりな船体に支援システムが詰めこまれ、多少手狭にはなったが、僚艦にシールドを補給する支援専門艦として生まれ変わった。"
+        ru: В 114-м году по юлайскому летоисчислению крупнейшие государства галактики,
+            увязшие в тяжёлой, затяжной войне без конца и края, были вынуждены обратить
+            внимание на растущую потребность военных флотов в ремонтных кораблях и
+            кораблях боевого обеспечения — она диктовалась самим характером продолжительных
+            боевых действий в межзвёздном масштабе, способных полностью измотать противоборствующие
+            стороны. В Государстве Калдари такой корабль был создан на основе фрегата
+            «Бэнтам» после существенной переработки конструкции. «Бэнтам» — крепкий
+            и прочный корабль. Он был чрезвычайно эффективен при добыче сырья. При
+            перестройке конструкции обширный корпус «Бэнтама» был модифицирован для
+            несения ремонтных систем. Это снизило полезный внутренний объем фрегата,
+            но позволило сконцентрировать его функциональность на дистанционной накачке
+            силовых полей дружественных кораблей.
+        zh: 'YC114年，每个主要帝国势力都已经深陷战争泥潭，他们深深意识到了对现有舰只增加后勤功能的重要性，否则唯一的结果便是弹尽力竭。加达里合众国决定对矮脚鸡级护卫舰进行重新设计，赋予它新的使命。
+
+
+            矮脚鸡级护卫舰船体坚固，采矿效率极高。重新设计后，它坚固的船体被后勤系统所取代，内部空间也有所减小，不过换来的是为友军舰船进行护盾传输的能力。'
+    factionID: 500001
+    graphicID: 38
+    groupID: 25
+    marketGroupID: 61
+    mass: 1480000.0
+    masteries:
+        0:
+        - 96
+        - 139
+        - 85
+        - 87
+        - 94
+        1:
+        - 96
+        - 139
+        - 85
+        - 87
+        - 94
+        2:
+        - 96
+        - 139
+        - 85
+        - 87
+        - 94
+        3:
+        - 96
+        - 139
+        - 85
+        - 87
+        - 94
+        4:
+        - 96
+        - 139
+        - 85
+        - 118
+        - 87
+        - 94
+    name:
+        de: Bantam
+        en: Bantam
+        fr: Bantam
+        ja: バンタム
+        ru: Bantam
+        zh: 矮脚鸡级
+    portionSize: 1
+    published: true
+    raceID: 1
+    radius: 27.0
+    soundID: 20070
+    traits:
+        -1:
+            1:
+                bonus: 500
+                bonusText:
+                    de: Bonus auf die Transferreichweite von &lt;a href=showinfo:3422&gt;Schildfernboostern&lt;/a&gt;
+                    en: bonus to &lt;a href=showinfo:3422&gt;Remote Shield Booster&lt;/a&gt; transfer
+                        range
+                    fr: de bonus à la portée de transfert des &lt;a href=showinfo:3422&gt;boosters
+                        de bouclier à distance&lt;/a&gt;
+                    ja: &lt;a href=showinfo:3422&gt;リモートシールドブースター&lt;/a&gt;の転送範囲が拡大
+                    ru: увеличивается дальность действия &lt;a href=showinfo:3422&gt;установок
+                        дистанционной накачки силовых полей&lt;/a&gt;
+                    zh: &lt;a href="showinfo:3422"&gt;远程护盾回充增量器&lt;/a&gt;作用距离加成
+                unitID: 105
+        3330:
+            1:
+                bonus: 10
+                bonusText:
+                    de: Bonus auf die Leistung von &lt;a href=showinfo:3422&gt;Schildfernboostern&lt;/a&gt;
+                    en: bonus to &lt;a href=showinfo:3422&gt;Remote Shield Booster&lt;/a&gt; amount
+                    fr: de bonus au montant des &lt;a href=showinfo:3422&gt;boosters de
+                        bouclier à distance&lt;/a&gt;
+                    ja: &lt;a href=showinfo:3422&gt;リモートシールドブースター&lt;/a&gt;のブースト量が増加
+                    ru: повышается производительность &lt;a href=showinfo:3422&gt;установок
+                        дистанционной накачки силовых полей&lt;/a&gt;
+                    zh: &lt;a href="showinfo:3422"&gt;远程护盾回充增量器&lt;/a&gt;回充量加成
+                unitID: 105
+            2:
+                bonus: 10
+                bonusText:
+                    de: Reduktion der Aktivierungskosten von &lt;a href=showinfo:3422&gt;Schildfernboostern&lt;/a&gt;
+                    en: reduction in &lt;a href=showinfo:3422&gt;Remote Shield Booster&lt;/a&gt;
+                        activation cost
+                    fr: de réduction du coût d'activation des &lt;a href=showinfo:3422&gt;boosters
+                        de bouclier à distance&lt;/a&gt;
+                    ja: &lt;a href=showinfo:3422&gt;リモートシールドブースター&lt;/a&gt;の起動コストが軽減
+                    ru: сокращается потребление энергии &lt;a href=showinfo:3422&gt;установками
+                        дистанционной накачки силовых полей&lt;/a&gt;
+                    zh: &lt;a href="showinfo:3422"&gt;远程护盾回充增量器&lt;/a&gt;启动消耗降低
+                unitID: 105
+    volume: 20000.0</code></pre></div>
+</section>
+<section id="schema"><h3>Schema <a class="anchor" href="#schema" aria-label="Link to this section">&para;</a></h3>
+<div class="table-wrap"><table><tbody><tr><td><strong>map</strong></td><td>[<strong>int</strong>]</td><td>Map typeID to type information</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td><strong>map</strong></td><td>[<strong>string</strong>]</td><td>Map type field name to type information</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>groupID</td><td><strong>int</strong></td><td>Type group ID</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>mass</td><td><strong>float</strong></td><td>Type mass (kilograms)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>name</td><td><strong>map</strong></td><td>[<strong>string</strong>]</td><td>Map language code (two character) to type name in that language</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>portionSize</td><td><strong>int</strong></td><td>Type batch size (e.g. production units per industry job run)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>published</td><td><strong>boolean</strong></td><td>True if type is published, false otherwise.</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>basePrice</td><td><strong>float</strong></td><td>Seed price of item when first introduced.</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>description</td><td><strong>map</strong></td><td>[<strong>string</strong>]</td><td>Map language code (two character) to type description in that language</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>iconID</td><td><strong>int</strong></td><td>Type icon ID for UI</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>marketGroupID</td><td><strong>int</strong></td><td>Type market group ID</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>volume</td><td><strong>float</strong></td><td>Type volume (cubic meters)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>sofFactionName</td><td><strong>string</strong></td><td>Skin faction name.</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>sofMaterialSetID <sup> <a href="yaml_skinMaterials.html">[1]</a> </sup></td><td><strong>int</strong></td><td>Skin material set ID.</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>capacity</td><td><strong>float</strong></td><td>Capacity (cubic meters) for a type with a hold or container (e.g. ship)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>factionID</td><td><strong>long</strong></td><td>Type faction ID</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>graphicID</td><td><strong>int</strong></td><td>Type graphic ID for UI</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>masteries</td><td><strong>map</strong></td><td>[<strong>int</strong>]</td><td>Map mastery level (0 through 4) to certificate ID list</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td><strong>sequence</strong></td><td>[<strong>int</strong>]</td><td>Sequence of Certificate IDs for corresponding mastery level</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>raceID</td><td><strong>int</strong></td><td>Type race ID</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>radius</td><td><strong>float</strong></td><td>Type radius (meters)</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>soundID</td><td><strong>int</strong></td><td>Type sound ID for UI</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td>traits</td><td><strong>map</strong></td><td>[<strong>int</strong>]</td><td>Map type trait to trait bonus list. Key value of -1 corresponds to the default trait for the type. This is normally determined by the group ID.</td><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td><strong>map</strong></td><td>[<strong>int</strong>]</td><td>Enumeration of trait bonuses.</td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td><strong>map</strong></td><td>[<strong>string</strong>]</td><td>Map trait bonus name to value.</td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>bonus</td><td><strong>int</strong></td><td>Trait bonus value</td><td></td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>bonusText</td><td><strong>map</strong></td><td>[<strong>string</strong>]</td><td>Map language code (two character) to bonus text in that language</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>unitID <sup> <a href="../mssql/mssql_eveUnits.html">[1]</a> </sup></td><td><strong>int</strong></td><td>Bonus modification unit</td><td></td></tr></tbody></table></div>
+</section>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="../mssql/mssql_invTypeReactions.html">&larr; Inventory Type Reactions Table (MSSQL)</a><a class="next" href="../mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL) &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/sde/yaml/yaml_typeIDs.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/sde/yaml/yaml_typeIDs.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20161006012145/http://eveonline-third-party-documentation.readthedocs.io/en/latest/sde/yaml/yaml_typeIDs.html">2016-10-06</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#inventory-types">Inventory Types</a><ul><li><a href="#sample">Sample</a></li><li><a href="#schema">Schema</a></li></ul></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../../_assets/search-index.js"></script>
+<script src="../../_assets/site.js"></script>
+</body>
+</html>

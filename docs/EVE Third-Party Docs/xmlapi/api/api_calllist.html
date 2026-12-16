@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CallList | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../_assets/theme.css">
+<link rel="stylesheet" href="../../_assets/docs.css">
+</head>
+<body data-root="../../">
+<nav>
+  <a class="nav-corp" href="../../../../index.html">
+    <img src="../../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../../reference/index.html">Guidelines and References</a></li><li><a href="../../formulas/index.html">Formulas</a></li><li><a href="../../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../../crest/index.html">CREST</a></summary><ul><li><a href="../../crest/intro.html">Introduction</a></li><li><a href="../../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../index.html">XML API</a></li><li><a href="../../sde/index.html">Static Data Export</a></li><li><a href="../../dogma/index.html">Dogma</a></li><li><a href="../../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../account/index.html">Account</a></li><li><a href="../character/char_accountbalance.html">AccountBalance</a></li><li><a href="../corporation/corp_accountbalance.html">AccountBalance</a></li><li><a href="../account/account_accountstatus.html">AccountStatus</a></li><li><a href="../../sde/mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="index.html">API</a></li><li><a href="../walking.html">API Walking</a></li><li><a href="../account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="../character/char_assetlist.html">AssetList</a></li><li><a href="../corporation/corp_assetlist.html">AssetList</a></li><li><a href="../authentication.html">Authentication</a></li><li><a href="../../sso/authentication.html">Authentication Flow</a></li><li><a href="../../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="../../sde/yaml/yaml_blueprints.html">Blueprints</a></li><li><a href="../character/char_blueprints.html">Blueprints</a></li><li><a href="../corporation/corp_blueprints.html">Blueprints</a></li><li><a href="../character/char_bookmarks.html">Bookmarks</a></li><li><a href="../corporation/corp_bookmarks.html">Bookmarks</a></li><li><a href="../caching.html">Caching</a></li><li><a href="../character/char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="api_calllist.html" class="current" aria-current="page">CallList</a></li><li><a href="../../sde/yaml/yaml_certificates.html">Certificates</a></li><li><a href="../../crest/character/index.html">Character</a></li><li><a href="../character/index.html">Character</a></li><li><a href="../eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../eve/eve_characterid.html">CharacterID</a></li><li><a href="../eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../eve/eve_charactername.html">CharacterName</a></li><li><a href="../account/account_characters.html">Characters</a></li><li><a href="../../crest/character/char_character.html">Characters</a></li><li><a href="../character/char_charactersheet.html">CharacterSheet</a></li><li><a href="../character/char_chatchannels.html">ChatChannels</a></li><li><a href="../character/char_clones.html">Clones</a></li><li><a href="../../formulas/combat.html">Combat</a></li><li><a href="../eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../../sde/sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="../character/char_contactlist.html">ContactList</a></li><li><a href="../corporation/corp_contactlist.html">ContactList</a></li><li><a href="../character/char_contactnotifications.html">ContactNotifications</a></li><li><a href="../../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="../corporation/corp_containerlog.html">ContainerLog</a></li><li><a href="../character/char_contractbids.html">ContractBids</a></li><li><a href="../corporation/corp_contractbids.html">ContractBids</a></li><li><a href="../character/char_contractitems.html">ContractItems</a></li><li><a href="../corporation/corp_contractitems.html">ContractItems</a></li><li><a href="../character/char_contracts.html">Contracts</a></li><li><a href="../corporation/corp_contracts.html">Contracts</a></li><li><a href="../../sde/conversions.html">Conversions</a></li><li><a href="../corporation/index.html">Corporation</a></li><li><a href="../corporation/corp_corporationsheet.html">CorporationSheet</a></li><li><a href="../corporation/corp_customsoffices.html">CustomsOffices</a></li><li><a href="../../sde/sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../../reference/license.html">Developer License</a></li><li><a href="../../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../eve/eve_errorlist.html">ErrorList</a></li><li><a href="../../esi/index.html">ESI (EVE Swagger Interface)</a></li><li><a href="../../crest/eve/index.html">Eve</a></li><li><a href="../eve/index.html">Eve</a></li><li><a href="../../sde/yaml/yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="../../sde/yaml/yaml_iconIDs.html">EVE Icons</a></li><li><a href="../../sde/mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="../corporation/corp_facilities.html">Facilities</a></li><li><a href="../../sde/mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="../character/char_facwarstats.html">FacWarStats</a></li><li><a href="../corporation/corp_facwarstats.html">FacWarStats</a></li><li><a href="../map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../../crest/fleet/index.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="../../sde/yaml/yaml_groupIDs.html">Groups</a></li><li><a href="../../reference/guidelines.html">Guidelines</a></li><li><a href="../../index.html">Home</a></li><li><a href="../../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../../sde/mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="../character/char_industryjobs.html">IndustryJobs</a></li><li><a href="../corporation/corp_industryjobs.html">IndustryJobs</a></li><li><a href="../corporation/corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../character/char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="../../dogma/intro.html">Introduction</a></li><li><a href="../../imageserver/intro.html">Introduction</a></li><li><a href="../../sde/intro.html">Introduction</a></li><li><a href="../../sso/intro.html">Introduction</a></li><li><a href="../intro.html">Introduction</a></li><li><a href="../../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../../sde/mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="../../sde/yaml/yaml_typeIDs.html">Inventory Types File (YAML)</a></li><li><a href="../../sde/mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../map/map_jumps.html">Jumps</a></li><li><a href="../character/char_killlog.html">KillLog</a></li><li><a href="../character/char_killmails.html">KillMails</a></li><li><a href="../corporation/corp_killmails.html">KillMails</a></li><li><a href="../map/map_kills.html">Kills</a></li><li><a href="../../crest/character/char_location.html">Location</a></li><li><a href="../character/char_locations.html">Locations</a></li><li><a href="../corporation/corp_locations.html">Locations</a></li><li><a href="../character/char_mailbodies.html">MailBodies</a></li><li><a href="../character/char_mailinglists.html">MailingLists</a></li><li><a href="../character/char_mailmessages.html">MailMessages</a></li><li><a href="../../crest/map/index.html">Map</a></li><li><a href="../map/index.html">Map</a></li><li><a href="../../crest/eve/eve_market.html">Market</a></li><li><a href="../character/char_marketorders.html">MarketOrders</a></li><li><a href="../corporation/corp_marketorders.html">MarketOrders</a></li><li><a href="../character/char_medals.html">Medals</a></li><li><a href="../corporation/corp_medals.html">Medals</a></li><li><a href="../corporation/corp_membermedals.html">MemberMedals</a></li><li><a href="../corporation/corp_membersecurity.html">MemberSecurity</a></li><li><a href="../corporation/corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="../corporation/corp_membertracking.html">MemberTracking</a></li><li><a href="../../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="../character/char_notificationtexts.html">Notification Texts</a></li><li><a href="../character/char_notifications.html">Notifications</a></li><li><a href="../../sde/mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../../crest/character/char_contract.html">Open Contract</a></li><li><a href="../../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="../corporation/corp_outpostlist.html">OutpostList</a></li><li><a href="../corporation/corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../../sde/mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="../character/char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="../character/char_planetarylinks.html">Planetary Links</a></li><li><a href="../character/char_planetarypins.html">Planetary Pins</a></li><li><a href="../character/char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../../reference/reference.html">Quick Reference</a></li><li><a href="../../crest/eve/eve_races.html">Races</a></li><li><a href="../ratelimits.html">Rate Limits</a></li><li><a href="../../crest/rate_limits.html">Rate Limits</a></li><li><a href="../../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../eve/eve_reftypes.html">RefTypes</a></li><li><a href="../../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../../sde/sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="../character/char_research.html">Research</a></li><li><a href="../../sde/mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../constants.html">Response Data Constants</a></li><li><a href="../server/index.html">Server</a></li><li><a href="../server/serv_serverstatus.html">Server Status</a></li><li><a href="../corporation/corp_shareholders.html">Shareholders</a></li><li><a href="../../sde/yaml/yaml_skins.html">Ship Skins</a></li><li><a href="../character/char_skillintraining.html">Skill In Training</a></li><li><a href="../character/char_skillqueue.html">Skill Queue</a></li><li><a href="../../formulas/skillpoints.html">Skillpoints</a></li><li><a href="../character/char_skills.html">Skills</a></li><li><a href="../../sde/yaml/yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="../../sde/yaml/yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../../sde/sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../map/map_sovereignty.html">Sovereignty</a></li><li><a href="../../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../../sde/sqlite/index.html">SQLite Database File</a></li><li><a href="../../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="../corporation/corp_standings.html">Standings</a></li><li><a href="../character/char_standings.html">Standings (NPC)</a></li><li><a href="../corporation/corp_starbaselist.html">Starbase List</a></li><li><a href="../corporation/corp_starbasedetail.html">StarbaseDetail</a></li><li><a href="../../crest/map/map_stargates.html">Stargate</a></li><li><a href="../../crest/map/map_stations.html">Station</a></li><li><a href="../../sde/mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_time.html">Time</a></li><li><a href="../../sde/tips.html">Tips</a></li><li><a href="../corporation/corp_titles.html">Titles</a></li><li><a href="../../sde/yaml/yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../eve/eve_typename.html">TypeName</a></li><li><a href="../../crest/eve/eve_types.html">Types and Type</a></li><li><a href="../character/char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="../character/char_walletjournal.html">WalletJournal</a></li><li><a href="../corporation/corp_walletjournal.html">WalletJournal</a></li><li><a href="../character/char_wallettransactions.html">WalletTransactions</a></li><li><a href="../corporation/corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="../../sde/yaml/index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="calllist"><h1>CallList <a class="anchor" href="#calllist" aria-label="Link to this section">&para;</a></h1>
+<p>List of all selectable API endpoints/groups to which an API grants access to.</p>
+<ul>
+<li><strong>Path:</strong> <code>/api/CallList.xml.aspx</code></li>
+<li><strong>Cache timer:</strong> 6 hours</li>
+<li><strong>Access mask:</strong> none</li>
+<li><strong>Parameters:</strong> none</li>
+</ul>
+<section id="sample-response"><h2>Sample Response <a class="anchor" href="#sample-response" aria-label="Link to this section">&para;</a></h2>
+<div class="code"><span class="lang">xml</span><button class="copy" type="button">Copy</button><pre><code class="language-xml">&lt;result&gt;
+    &lt;rowset name="callGroups" key="groupID" columns="groupID,name,description"&gt;
+        &lt;row groupID="1" name="Account and Market" description="Market Orders, account balance and journal history." /&gt;
+        &lt;row groupID="7" name="Communications" description="Private communications such as contact lists, Eve Mail and Notifications." /&gt;
+        &lt;row groupID="5" name="Corporation Members" description="Member information for Corporations." /&gt;
+        &lt;row groupID="6" name="Outposts and Starbases" description="Outpost and Starbase information for Corporations" /&gt;
+        &lt;row groupID="3" name="Private Information" description="Personal information about the owner. Asset lists, skill training for characters, Private Calendar and more." /&gt;
+        &lt;row groupID="4" name="Public Information" description="Achievements such as Medals, Kill Mails, Fational Warfare Statistics and NPC Standings." /&gt;
+        &lt;row groupID="2" name="Science and Industry" description="Datacore production and job listing." /&gt;
+    &lt;/rowset&gt;
+    &lt;rowset name="calls" key="accessMask,type" columns="accessMask,type,name,groupID,description"&gt;
+        &lt;row accessMask="134217728" type="Character" name="Locations" groupID="3" description="Allows the fetching of coordinate and name data for items owned by the character." /&gt;
+        &lt;row accessMask="67108864" type="Character" name="Contracts" groupID="3" description="List of all Contracts the character is involved in." /&gt;
+        &lt;row accessMask="33554432" type="Character" name="AccountStatus" groupID="3" description="EVE player account status." /&gt;
+        &lt;row accessMask="16777216" type="Character" name="CharacterInfo" groupID="3" description="Sensitive Character Information, exposes account balance and last known location on top of the other Character Information call." /&gt;
+        &lt;row accessMask="8388608" type="Character" name="CharacterInfo" groupID="4" description="Character information, exposes skill points and current ship information on top of'Show Info'information." /&gt;
+        &lt;row accessMask="4194304" type="Character" name="WalletTransactions" groupID="1" description="Market transaction journal of character." /&gt;
+        &lt;row accessMask="2097152" type="Character" name="WalletJournal" groupID="1" description="Wallet journal of character." /&gt;
+        &lt;row accessMask="1048576" type="Character" name="UpcomingCalendarEvents" groupID="3" description="Upcoming events on characters calendar." /&gt;
+        &lt;row accessMask="524288" type="Character" name="Standings" groupID="4" description="NPC Standings towards the character." /&gt;
+        &lt;row accessMask="262144" type="Character" name="SkillQueue" groupID="3" description="Entire skill queue of character." /&gt;
+        &lt;row accessMask="131072" type="Character" name="SkillInTraining" groupID="3" description="Skill currently in training on the character. Subset of entire Skill Queue." /&gt;
+        &lt;row accessMask="65536" type="Character" name="Research" groupID="2" description="List of all Research agents working for the character and the progress of the research." /&gt;
+        &lt;row accessMask="32768" type="Character" name="NotificationTexts" groupID="7" description="Actual body of notifications sent to the character. Requires Notification access to function." /&gt;
+        &lt;row accessMask="16384" type="Character" name="Notifications" groupID="7" description="List of recent notifications sent to the character." /&gt;
+        &lt;row accessMask="8192" type="Character" name="Medals" groupID="4" description="Medals awarded to the character." /&gt;
+        &lt;row accessMask="4096" type="Character" name="MarketOrders" groupID="1" description="List of all Market Orders the character has made." /&gt;
+        &lt;row accessMask="2048" type="Character" name="MailMessages" groupID="7" description="List of all messages in the characters EVE Mail Inbox." /&gt;
+        &lt;row accessMask="1024" type="Character" name="MailingLists" groupID="7" description="List of all Mailing Lists the character subscribes to." /&gt;
+        &lt;row accessMask="512" type="Character" name="MailBodies" groupID="7" description="EVE Mail bodies. Requires MailMessages as well to function." /&gt;
+        &lt;row accessMask="256" type="Character" name="KillLog" groupID="4" description="Characters kill log." /&gt;
+        &lt;row accessMask="128" type="Character" name="IndustryJobs" groupID="2" description="Character jobs, completed and active." /&gt;
+        &lt;row accessMask="64" type="Character" name="FacWarStats" groupID="4" description="Characters Factional Warfare Statistics." /&gt;
+        &lt;row accessMask="32" type="Character" name="ContactNotifications" groupID="7" description="Most recent contact notifications for the character." /&gt;
+        &lt;row accessMask="16" type="Character" name="ContactList" groupID="7" description="List of character contacts and relationship levels." /&gt;
+        &lt;row accessMask="8" type="Character" name="CharacterSheet" groupID="3" description="Character Sheet information. Contains basic'Show Info'information along with clones, account balance, implants, attributes, skills, certificates and corporation roles." /&gt;
+        &lt;row accessMask="4" type="Character" name="CalendarEventAttendees" groupID="3" description="Event attendee responses. Requires UpcomingCalendarEvents to function." /&gt;
+        &lt;row accessMask="2" type="Character" name="AssetList" groupID="3" description="Entire asset list of character." /&gt;
+        &lt;row accessMask="1" type="Character" name="AccountBalance" groupID="1" description="Current balance of characters wallet." /&gt;
+        &lt;row accessMask="33554432" type="Corporation" name="MemberTrackingExtended" groupID="5" description="Extensive Member information. Time of last logoff, last known location and ship." /&gt;
+        &lt;row accessMask="16777216" type="Corporation" name="Locations" groupID="3" description="Allows the fetching of coordinate and name data for items owned by the corporation." /&gt;
+        &lt;row accessMask="8388608" type="Corporation" name="Contracts" groupID="3" description="List of recent Contracts the corporation is involved in." /&gt;
+        &lt;row accessMask="4194304" type="Corporation" name="Titles" groupID="5" description="Titles of corporation and the roles they grant." /&gt;
+        &lt;row accessMask="2097152" type="Corporation" name="WalletTransactions" groupID="1" description="Market transactions of all corporate accounts." /&gt;
+        &lt;row accessMask="1048576" type="Corporation" name="WalletJournal" groupID="1" description="Wallet journal for all corporate accounts." /&gt;
+        &lt;row accessMask="524288" type="Corporation" name="StarbaseList" groupID="6" description="List of all corporate starbases." /&gt;
+        &lt;row accessMask="262144" type="Corporation" name="Standings" groupID="4" description="NPC Standings towards corporation." /&gt;
+        &lt;row accessMask="131072" type="Corporation" name="StarbaseDetail" groupID="6" description="List of all settings of corporate starbases." /&gt;
+        &lt;row accessMask="65536" type="Corporation" name="Shareholders" groupID="1" description="Shareholders of the corporation." /&gt;
+        &lt;row accessMask="32768" type="Corporation" name="OutpostServiceDetail" groupID="6" description="List of all service settings of corporate outposts." /&gt;
+        &lt;row accessMask="16384" type="Corporation" name="OutpostList" groupID="6" description="List of all outposts controlled by the corporation." /&gt;
+        &lt;row accessMask="8192" type="Corporation" name="Medals" groupID="4" description="List of all medals created by the corporation." /&gt;
+        &lt;row accessMask="4096" type="Corporation" name="MarketOrders" groupID="1" description="List of all corporate market orders." /&gt;
+        &lt;row accessMask="2048" type="Corporation" name="MemberTrackingLimited" groupID="5" description="Limited Member information." /&gt;
+        &lt;row accessMask="1024" type="Corporation" name="MemberSecurityLog" groupID="5" description="Member role and title change log." /&gt;
+        &lt;row accessMask="512" type="Corporation" name="MemberSecurity" groupID="5" description="Member roles and titles." /&gt;
+        &lt;row accessMask="256" type="Corporation" name="KillLog" groupID="4" description="Corporation kill log." /&gt;
+        &lt;row accessMask="128" type="Corporation" name="IndustryJobs" groupID="2" description="Corporation jobs, completed and active." /&gt;
+        &lt;row accessMask="64" type="Corporation" name="FacWarStats" groupID="4" description="Corporations Factional Warfare Statistics." /&gt;
+        &lt;row accessMask="32" type="Corporation" name="ContainerLog" groupID="3" description="Corporate secure container acess log." /&gt;
+        &lt;row accessMask="16" type="Corporation" name="ContactList" groupID="7" description="Corporate contact list and relationships." /&gt;
+        &lt;row accessMask="8" type="Corporation" name="CorporationSheet" groupID="3" description="Exposes basic'Show Info'information as well as Member Limit and basic division and wallet info." /&gt;
+        &lt;row accessMask="4" type="Corporation" name="MemberMedals" groupID="5" description="List of medals awarded to corporation members." /&gt;
+        &lt;row accessMask="2" type="Corporation" name="AssetList" groupID="3" description="List of all corporation assets." /&gt;
+        &lt;row accessMask="1" type="Corporation" name="AccountBalance" groupID="1" description="Current balance of all corporation accounts." /&gt;
+    &lt;/rowset&gt;
+&lt;/result&gt;</code></pre></div>
+</section>
+<section id="result-data"><h2>Result Data <a class="anchor" href="#result-data" aria-label="Link to this section">&para;</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Data type</th><th>Description</th></tr></thead><tbody><tr></tr><tr><td>groupID</td><td><strong>long</strong></td><td>Group ID</td></tr><tr><td>name</td><td><strong>char</strong></td><td>Names of the predefined API access groups as listed at the <a href="https://community.eveonline.com/support/api-key" class="ext" rel="noopener noreferrer">API key management page</a></td></tr><tr><td>description</td><td><strong>char</strong></td><td>Description of the included access rights</td></tr><tr><td colspan="3"><strong>calls rows</strong> - list of every access right</td></tr><tr><td>accessMask</td><td><strong>long</strong></td><td>Necessary access mask of an API key for accessing this API endpoint</td></tr><tr><td>type</td><td><strong>char</strong></td><td>Type of API access (Character, Corporation etc.) this mask grants</td></tr><tr><td>name</td><td><strong>char</strong></td><td>API endpoint name</td></tr><tr><td>groupID</td><td><strong>long</strong></td><td>callGroup <em>(see above)</em> to which this endpoint belongs</td></tr><tr><td>description</td><td><strong>char</strong></td><td>Describes which data can be access by this accessMask</td></tr></tbody></table></div>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="../character/char_calendareventattendees.html">&larr; CalendarEventAttendees</a><a class="next" href="../../sde/yaml/yaml_certificates.html">Certificates &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/api/api_calllist.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/api/api_calllist.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20160615014916/http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/api/api_calllist.html">2016-06-15</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#sample-response">Sample Response</a></li><li><a href="#result-data">Result Data</a></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../../_assets/search-index.js"></script>
+<script src="../../_assets/site.js"></script>
+</body>
+</html>

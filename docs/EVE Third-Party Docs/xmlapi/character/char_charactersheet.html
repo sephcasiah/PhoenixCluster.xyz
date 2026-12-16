@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CharacterSheet | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../_assets/theme.css">
+<link rel="stylesheet" href="../../_assets/docs.css">
+</head>
+<body data-root="../../">
+<nav>
+  <a class="nav-corp" href="../../../../index.html">
+    <img src="../../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../../reference/index.html">Guidelines and References</a></li><li><a href="../../formulas/index.html">Formulas</a></li><li><a href="../../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../../crest/index.html">CREST</a></summary><ul><li><a href="../../crest/intro.html">Introduction</a></li><li><a href="../../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../index.html">XML API</a></li><li><a href="../../sde/index.html">Static Data Export</a></li><li><a href="../../dogma/index.html">Dogma</a></li><li><a href="../../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../account/index.html">Account</a></li><li><a href="char_accountbalance.html">AccountBalance</a></li><li><a href="../corporation/corp_accountbalance.html">AccountBalance</a></li><li><a href="../account/account_accountstatus.html">AccountStatus</a></li><li><a href="../../sde/mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="../api/index.html">API</a></li><li><a href="../walking.html">API Walking</a></li><li><a href="../account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="char_assetlist.html">AssetList</a></li><li><a href="../corporation/corp_assetlist.html">AssetList</a></li><li><a href="../authentication.html">Authentication</a></li><li><a href="../../sso/authentication.html">Authentication Flow</a></li><li><a href="../../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="../../sde/yaml/yaml_blueprints.html">Blueprints</a></li><li><a href="char_blueprints.html">Blueprints</a></li><li><a href="../corporation/corp_blueprints.html">Blueprints</a></li><li><a href="char_bookmarks.html">Bookmarks</a></li><li><a href="../corporation/corp_bookmarks.html">Bookmarks</a></li><li><a href="../caching.html">Caching</a></li><li><a href="char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="../api/api_calllist.html">CallList</a></li><li><a href="../../sde/yaml/yaml_certificates.html">Certificates</a></li><li><a href="../../crest/character/index.html">Character</a></li><li><a href="index.html">Character</a></li><li><a href="../eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../eve/eve_characterid.html">CharacterID</a></li><li><a href="../eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../eve/eve_charactername.html">CharacterName</a></li><li><a href="../account/account_characters.html">Characters</a></li><li><a href="../../crest/character/char_character.html">Characters</a></li><li><a href="char_charactersheet.html" class="current" aria-current="page">CharacterSheet</a></li><li><a href="char_chatchannels.html">ChatChannels</a></li><li><a href="char_clones.html">Clones</a></li><li><a href="../../formulas/combat.html">Combat</a></li><li><a href="../eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../../sde/sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="char_contactlist.html">ContactList</a></li><li><a href="../corporation/corp_contactlist.html">ContactList</a></li><li><a href="char_contactnotifications.html">ContactNotifications</a></li><li><a href="../../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="../corporation/corp_containerlog.html">ContainerLog</a></li><li><a href="char_contractbids.html">ContractBids</a></li><li><a href="../corporation/corp_contractbids.html">ContractBids</a></li><li><a href="char_contractitems.html">ContractItems</a></li><li><a href="../corporation/corp_contractitems.html">ContractItems</a></li><li><a href="char_contracts.html">Contracts</a></li><li><a href="../corporation/corp_contracts.html">Contracts</a></li><li><a href="../../sde/conversions.html">Conversions</a></li><li><a href="../corporation/index.html">Corporation</a></li><li><a href="../corporation/corp_corporationsheet.html">CorporationSheet</a></li><li><a href="../corporation/corp_customsoffices.html">CustomsOffices</a></li><li><a href="../../sde/sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../../reference/license.html">Developer License</a></li><li><a href="../../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../eve/eve_errorlist.html">ErrorList</a></li><li><a href="../../esi/index.html">ESI (EVE Swagger Interface)</a></li><li><a href="../../crest/eve/index.html">Eve</a></li><li><a href="../eve/index.html">Eve</a></li><li><a href="../../sde/yaml/yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="../../sde/yaml/yaml_iconIDs.html">EVE Icons</a></li><li><a href="../../sde/mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="../corporation/corp_facilities.html">Facilities</a></li><li><a href="../../sde/mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="char_facwarstats.html">FacWarStats</a></li><li><a href="../corporation/corp_facwarstats.html">FacWarStats</a></li><li><a href="../map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../../crest/fleet/index.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="../../sde/yaml/yaml_groupIDs.html">Groups</a></li><li><a href="../../reference/guidelines.html">Guidelines</a></li><li><a href="../../index.html">Home</a></li><li><a href="../../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../../sde/mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="char_industryjobs.html">IndustryJobs</a></li><li><a href="../corporation/corp_industryjobs.html">IndustryJobs</a></li><li><a href="../corporation/corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="../../dogma/intro.html">Introduction</a></li><li><a href="../../imageserver/intro.html">Introduction</a></li><li><a href="../../sde/intro.html">Introduction</a></li><li><a href="../../sso/intro.html">Introduction</a></li><li><a href="../intro.html">Introduction</a></li><li><a href="../../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../../sde/mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="../../sde/yaml/yaml_typeIDs.html">Inventory Types File (YAML)</a></li><li><a href="../../sde/mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../map/map_jumps.html">Jumps</a></li><li><a href="char_killlog.html">KillLog</a></li><li><a href="char_killmails.html">KillMails</a></li><li><a href="../corporation/corp_killmails.html">KillMails</a></li><li><a href="../map/map_kills.html">Kills</a></li><li><a href="../../crest/character/char_location.html">Location</a></li><li><a href="char_locations.html">Locations</a></li><li><a href="../corporation/corp_locations.html">Locations</a></li><li><a href="char_mailbodies.html">MailBodies</a></li><li><a href="char_mailinglists.html">MailingLists</a></li><li><a href="char_mailmessages.html">MailMessages</a></li><li><a href="../../crest/map/index.html">Map</a></li><li><a href="../map/index.html">Map</a></li><li><a href="../../crest/eve/eve_market.html">Market</a></li><li><a href="char_marketorders.html">MarketOrders</a></li><li><a href="../corporation/corp_marketorders.html">MarketOrders</a></li><li><a href="char_medals.html">Medals</a></li><li><a href="../corporation/corp_medals.html">Medals</a></li><li><a href="../corporation/corp_membermedals.html">MemberMedals</a></li><li><a href="../corporation/corp_membersecurity.html">MemberSecurity</a></li><li><a href="../corporation/corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="../corporation/corp_membertracking.html">MemberTracking</a></li><li><a href="../../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="char_notificationtexts.html">Notification Texts</a></li><li><a href="char_notifications.html">Notifications</a></li><li><a href="../../sde/mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../../crest/character/char_contract.html">Open Contract</a></li><li><a href="../../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="../corporation/corp_outpostlist.html">OutpostList</a></li><li><a href="../corporation/corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../../sde/mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="char_planetarylinks.html">Planetary Links</a></li><li><a href="char_planetarypins.html">Planetary Pins</a></li><li><a href="char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../../reference/reference.html">Quick Reference</a></li><li><a href="../../crest/eve/eve_races.html">Races</a></li><li><a href="../ratelimits.html">Rate Limits</a></li><li><a href="../../crest/rate_limits.html">Rate Limits</a></li><li><a href="../../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../eve/eve_reftypes.html">RefTypes</a></li><li><a href="../../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../../sde/sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="char_research.html">Research</a></li><li><a href="../../sde/mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../constants.html">Response Data Constants</a></li><li><a href="../server/index.html">Server</a></li><li><a href="../server/serv_serverstatus.html">Server Status</a></li><li><a href="../corporation/corp_shareholders.html">Shareholders</a></li><li><a href="../../sde/yaml/yaml_skins.html">Ship Skins</a></li><li><a href="char_skillintraining.html">Skill In Training</a></li><li><a href="char_skillqueue.html">Skill Queue</a></li><li><a href="../../formulas/skillpoints.html">Skillpoints</a></li><li><a href="char_skills.html">Skills</a></li><li><a href="../../sde/yaml/yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="../../sde/yaml/yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../../sde/sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../map/map_sovereignty.html">Sovereignty</a></li><li><a href="../../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../../sde/sqlite/index.html">SQLite Database File</a></li><li><a href="../../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="../corporation/corp_standings.html">Standings</a></li><li><a href="char_standings.html">Standings (NPC)</a></li><li><a href="../corporation/corp_starbaselist.html">Starbase List</a></li><li><a href="../corporation/corp_starbasedetail.html">StarbaseDetail</a></li><li><a href="../../crest/map/map_stargates.html">Stargate</a></li><li><a href="../../crest/map/map_stations.html">Station</a></li><li><a href="../../sde/mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_time.html">Time</a></li><li><a href="../../sde/tips.html">Tips</a></li><li><a href="../corporation/corp_titles.html">Titles</a></li><li><a href="../../sde/yaml/yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../eve/eve_typename.html">TypeName</a></li><li><a href="../../crest/eve/eve_types.html">Types and Type</a></li><li><a href="char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="char_walletjournal.html">WalletJournal</a></li><li><a href="../corporation/corp_walletjournal.html">WalletJournal</a></li><li><a href="char_wallettransactions.html">WalletTransactions</a></li><li><a href="../corporation/corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="../../sde/yaml/index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="charactersheet"><h1>CharacterSheet <a class="anchor" href="#charactersheet" aria-label="Link to this section">&para;</a></h1>
+<p>Character, Skills and roles information</p>
+<ul>
+<li><strong>Path:</strong> <code>/char/CharacterSheet.xml.aspx</code></li>
+<li><strong>Cache timer:</strong> 60 minutes</li>
+<li><strong>Access mask:</strong> 8</li>
+<li><p><strong>Parameters:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Argument</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>characterID</td><td><strong>long</strong></td><td>ID of character</td></tr></tbody></table></div></li>
+</ul>
+<section id="sample-response"><h2>Sample Response <a class="anchor" href="#sample-response" aria-label="Link to this section">&para;</a></h2>
+<div class="code"><span class="lang">xml</span><button class="copy" type="button">Copy</button><pre><code class="language-xml">&lt;result&gt;
+    &lt;characterID&gt;632424020&lt;/characterID&gt;
+    &lt;name&gt;Ernest Borgnine&lt;/name&gt;
+    &lt;homeStationID&gt;60009646&lt;/homeStationID&gt;
+    &lt;DoB&gt;2006-03-05 12:41:00&lt;/DoB&gt;
+    &lt;race&gt;Amarr&lt;/race&gt;
+    &lt;bloodLineID&gt;13&lt;/bloodLineID&gt;
+    &lt;bloodLine&gt;Khanid&lt;/bloodLine&gt;
+    &lt;ancestryID&gt;37&lt;/ancestryID&gt;
+    &lt;ancestry&gt;Cyber Knights&lt;/ancestry&gt;
+    &lt;gender&gt;Male&lt;/gender&gt;
+    &lt;corporationName&gt;Mine. Now. Please&lt;/corporationName&gt;
+    &lt;corporationID&gt;790988403&lt;/corporationID&gt;
+    &lt;allianceName&gt;Alliance. Now. Please.&lt;/allianceName&gt;
+    &lt;allianceID&gt;1538759362&lt;/allianceID&gt;
+    &lt;factionName/&gt;
+    &lt;factionID&gt;0&lt;/factionID&gt;
+    &lt;cloneTypeID&gt;164&lt;/cloneTypeID&gt;
+    &lt;cloneName&gt;Clone Grade Alpha&lt;/cloneName&gt;
+    &lt;cloneSkillPoints&gt;0&lt;/cloneSkillPoints&gt;
+    &lt;freeSkillPoints&gt;0&lt;/freeSkillPoints&gt;
+    &lt;freeRespecs&gt;3&lt;/freeRespecs&gt;
+    &lt;cloneJumpDate&gt;2014-07-29 19:21:47&lt;/cloneJumpDate&gt;
+    &lt;lastRespecDate&gt;2014-06-01 15:50:22&lt;/lastRespecDate&gt;
+    &lt;lastTimedRespec&gt;2014-06-01 15:50:22&lt;/lastTimedRespec&gt;
+    &lt;remoteStationDate&gt;2014-07-29 19:21:47&lt;/remoteStationDate&gt;
+    &lt;rowset columns="jumpCloneID,typeID,locationID,cloneName" key="jumpCloneID" name="jumpClones"&gt;
+        &lt;row cloneName="" locationID="61000253" typeID="164" jumpCloneID="18965660"/&gt;
+        &lt;row cloneName="" locationID="61000336" typeID="164" jumpCloneID="11203936"/&gt;
+        &lt;row cloneName="" locationID="61000637" typeID="164" jumpCloneID="15754983"/&gt;
+        &lt;row cloneName="" locationID="61000902" typeID="164" jumpCloneID="19027562"/&gt;
+    &lt;/rowset&gt;
+    &lt;rowset columns="jumpCloneID,typeID,typeName" key="jumpCloneID" name="jumpCloneImplants"&gt;
+        &lt;row typeID="9941" jumpCloneID="18965660" typeName="Memory Augmentation - Basic"/&gt;
+        &lt;row typeID="10212" jumpCloneID="18965660" typeName="Neural Boost - Standard"/&gt;
+        &lt;row typeID="10216" jumpCloneID="18965660" typeName="Ocular Filter - Standard"/&gt;
+        &lt;row typeID="10228" jumpCloneID="18965660" typeName="Zainou 'Gnome' Shield Management SM-703"/&gt;
+        &lt;row typeID="10208" jumpCloneID="11203936" typeName="Memory Augmentation - Standard"/&gt;
+        &lt;row typeID="10212" jumpCloneID="11203936" typeName="Neural Boost - Standard"/&gt;
+        &lt;row typeID="10216" jumpCloneID="11203936" typeName="Ocular Filter - Standard"/&gt;
+        &lt;row typeID="10221" jumpCloneID="11203936" typeName="Cybernetic Subprocessor - Standard"/&gt;
+        &lt;row typeID="9941" jumpCloneID="15754983" typeName="Memory Augmentation - Basic"/&gt;
+        &lt;row typeID="9943" jumpCloneID="15754983" typeName="Cybernetic Subprocessor - Basic"/&gt;
+        &lt;row typeID="10212" jumpCloneID="15754983" typeName="Neural Boost - Standard"/&gt;
+        &lt;row typeID="10216" jumpCloneID="15754983" typeName="Ocular Filter - Standard"/&gt;
+        &lt;row typeID="10228" jumpCloneID="15754983" typeName="Zainou 'Gnome' Shield Management SM-703"/&gt;
+        &lt;row typeID="13256" jumpCloneID="15754983" typeName="Inherent Implants 'Noble' Hull Upgrades HG-1003"/&gt;
+        &lt;row typeID="13260" jumpCloneID="15754983" typeName="Inherent Implants 'Squire' Capacitor Systems Operation EO-603"/&gt;
+    &lt;/rowset&gt;
+    &lt;jumpActivation&gt;2015-08-15 21:09:23&lt;/jumpActivation&gt;
+    &lt;jumpFatigue&gt;2015-08-15 21:42:41&lt;/jumpFatigue&gt;
+    &lt;jumpLastUpdate&gt;2015-08-15 21:05:42&lt;/jumpLastUpdate&gt;
+    &lt;balance&gt;509647769.03&lt;/balance&gt;
+    &lt;rowset columns="typeID,typeName" key="typeID" name="implants"&gt;
+        &lt;row typeID="10209" typeName="Memory Augmentation - Improved"/&gt;
+        &lt;row typeID="10213" typeName="Neural Boost - Improved"/&gt;
+        &lt;row typeID="10217" typeName="Ocular Filter - Improved"/&gt;
+        &lt;row typeID="10222" typeName="Cybernetic Subprocessor - Improved"/&gt;
+        &lt;row typeID="10226" typeName="Social Adaptation Chip - Improved"/&gt;
+        &lt;row typeID="33329" typeName="Genolution 'Auroral' AU-79"/&gt;
+    &lt;/rowset&gt;
+    &lt;attributes&gt;
+        &lt;intelligence&gt;17&lt;/intelligence&gt;
+        &lt;memory&gt;17&lt;/memory&gt;
+        &lt;charisma&gt;27&lt;/charisma&gt;
+        &lt;perception&gt;17&lt;/perception&gt;
+        &lt;willpower&gt;21&lt;/willpower&gt;
+    &lt;/attributes&gt;
+    &lt;rowset columns="typeID,skillpoints,level,published" key="typeID" name="skills"&gt;
+        &lt;row typeID="11584" published="1" level="1" skillpoints="750"/&gt;
+        &lt;row typeID="24624" published="1" level="0" skillpoints="28"/&gt;
+        &lt;row typeID="3394" published="1" level="2" skillpoints="2829"/&gt;
+        &lt;row typeID="3411" published="1" level="1" skillpoints="750"/&gt;
+        &lt;row typeID="3551" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3426" published="1" level="1" skillpoints="250"/&gt;
+        &lt;row typeID="25863" published="1" level="1" skillpoints="750"/&gt;
+        &lt;row typeID="3328" published="1" level="3" skillpoints="16000"/&gt;
+        &lt;row typeID="3340" published="1" level="2" skillpoints="5663"/&gt;
+        &lt;row typeID="3363" published="1" level="1" skillpoints="250"/&gt;
+        &lt;row typeID="24270" published="1" level="1" skillpoints="750"/&gt;
+        &lt;row typeID="21059" published="1" level="3" skillpoints="16000"/&gt;
+        &lt;row typeID="12367" published="1" level="2" skillpoints="2829"/&gt;
+        &lt;row typeID="12366" published="1" level="2" skillpoints="2829"/&gt;
+        &lt;row typeID="12365" published="1" level="2" skillpoints="2829"/&gt;
+        &lt;row typeID="12195" published="1" level="1" skillpoints="250"/&gt;
+        &lt;row typeID="11566" published="1" level="3" skillpoints="16000"/&gt;
+        &lt;row typeID="3443" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3425" published="1" level="4" skillpoints="90510"/&gt;
+        &lt;row typeID="3422" published="1" level="2" skillpoints="2829"/&gt;
+        &lt;row typeID="3417" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3416" published="1" level="5" skillpoints="256000"/&gt;
+        &lt;row typeID="3413" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3406" published="1" level="5" skillpoints="256000"/&gt;
+        &lt;row typeID="3403" published="1" level="4" skillpoints="45255"/&gt;
+        &lt;row typeID="3402" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3392" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3387" published="1" level="1" skillpoints="500"/&gt;
+        &lt;row typeID="3386" published="1" level="2" skillpoints="1415"/&gt;
+        &lt;row typeID="3385" published="1" level="4" skillpoints="45255"/&gt;
+        &lt;row typeID="3380" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3330" published="1" level="1" skillpoints="500"/&gt;
+        &lt;row typeID="3327" published="1" level="3" skillpoints="21351"/&gt;
+        &lt;row typeID="3320" published="1" level="3" skillpoints="8000"/&gt;
+        &lt;row typeID="3319" published="1" level="2" skillpoints="1415"/&gt;
+        &lt;row typeID="3301" published="1" level="1" skillpoints="250"/&gt;
+        &lt;row typeID="3300" published="1" level="1" skillpoints="250"/&gt;
+    &lt;/rowset&gt;
+    &lt;rowset columns="certificateID" key="certificateID" name="certificates"/&gt;
+    &lt;rowset columns="roleID,roleName" key="roleID" name="corporationRoles"&gt;
+        &lt;row roleName="roleEquipmentConfig" roleID="2199023255552"/&gt;
+        &lt;row roleName="roleInfrastructureTacticalOfficer" roleID="144115188075855872"/&gt;
+    &lt;/rowset&gt;
+    &lt;rowset columns="roleID,roleName" key="roleID" name="corporationRolesAtHQ"&gt;
+        &lt;row roleName="roleHangarCanTake1" roleID="8192"/&gt;
+        &lt;row roleName="roleHangarCanTake3" roleID="32768"/&gt;
+        &lt;row roleName="roleHangarCanQuery1" roleID="1048576"/&gt;
+        &lt;row roleName="roleHangarCanQuery3" roleID="4194304"/&gt;
+        &lt;row roleName="roleHangarCanQuery4" roleID="8388608"/&gt;
+        &lt;row roleName="roleHangarCanQuery5" roleID="16777216"/&gt;
+        &lt;row roleName="roleContainerCanTake1" roleID="4398046511104"/&gt;
+        &lt;row roleName="roleContainerCanTake2" roleID="8796093022208"/&gt;
+        &lt;row roleName="roleContainerCanTake3" roleID="17592186044416"/&gt;
+    &lt;/rowset&gt;
+    &lt;rowset columns="roleID,roleName" key="roleID" name="corporationRolesAtBase"&gt;
+        &lt;row roleName="roleHangarCanTake1" roleID="8192"/&gt;
+        &lt;row roleName="roleHangarCanTake3" roleID="32768"/&gt;
+        &lt;row roleName="roleHangarCanQuery1" roleID="1048576"/&gt;
+        &lt;row roleName="roleHangarCanQuery3" roleID="4194304"/&gt;
+        &lt;row roleName="roleHangarCanQuery4" roleID="8388608"/&gt;
+        &lt;row roleName="roleHangarCanQuery5" roleID="16777216"/&gt;
+        &lt;row roleName="roleContainerCanTake1" roleID="4398046511104"/&gt;
+        &lt;row roleName="roleContainerCanTake2" roleID="8796093022208"/&gt;
+        &lt;row roleName="roleContainerCanTake3" roleID="17592186044416"/&gt;
+    &lt;/rowset&gt;
+    &lt;rowset columns="roleID,roleName" key="roleID" name="corporationRolesAtOther"&gt;
+        &lt;row roleName="roleHangarCanTake1" roleID="8192"/&gt;
+        &lt;row roleName="roleHangarCanTake3" roleID="32768"/&gt;
+        &lt;row roleName="roleHangarCanQuery1" roleID="1048576"/&gt;
+        &lt;row roleName="roleHangarCanQuery2" roleID="2097152"/&gt;
+        &lt;row roleName="roleHangarCanQuery3" roleID="4194304"/&gt;
+        &lt;row roleName="roleHangarCanQuery4" roleID="8388608"/&gt;
+        &lt;row roleName="roleHangarCanQuery5" roleID="16777216"/&gt;
+        &lt;row roleName="roleContainerCanTake1" roleID="4398046511104"/&gt;
+        &lt;row roleName="roleContainerCanTake2" roleID="8796093022208"/&gt;
+        &lt;row roleName="roleContainerCanTake3" roleID="17592186044416"/&gt;
+    &lt;/rowset&gt;
+    &lt;rowset columns="titleID,titleName" key="titleID" name="corporationTitles"&gt;
+        &lt;row titleName="**" titleID="8"/&gt;
+    &lt;/rowset&gt;
+&lt;/result&gt;</code></pre></div>
+</section>
+<section id="result-data"><h2>Result Data <a class="anchor" href="#result-data" aria-label="Link to this section">&para;</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Data type</th><th>Description</th></tr></thead><tbody><tr><td>characterID</td><td>long</td><td>The character ID.</td></tr><tr><td>name</td><td>string</td><td>Character Name.</td></tr><tr><td>homeStationID</td><td>long</td><td>ID for station where clone will spawn on demise.</td></tr><tr><td>DoB</td><td>datetime</td><td>Date character was created.</td></tr><tr><td>race</td><td>string</td><td>Characters race.</td></tr><tr><td>bloodLineID</td><td>long <sup> <a href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/sde/mssql/mssql_chrBloodlines.html" class="ext" rel="noopener noreferrer">[1]</a> </sup></td><td>ID for characters bloodline.</td></tr><tr><td>bloodLine</td><td>string</td><td>Characters bloodline.</td></tr><tr><td>ancestryID</td><td>long <sup> <a href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/sde/mssql/mssql_chrAncestries.html" class="ext" rel="noopener noreferrer">[2]</a> </sup></td><td>ID for characters ancestry.</td></tr><tr><td>ancestry</td><td>string</td><td>Characters ancestry.</td></tr><tr><td>gender</td><td>string</td><td>Characters gender.</td></tr><tr><td>corporationName</td><td>string</td><td>Characters corporation.</td></tr><tr><td>corporationID</td><td>long</td><td>ID for characters corporation.</td></tr><tr><td>allianceName</td><td>string</td><td>Characters alliance.</td></tr><tr><td>allianceID</td><td>long</td><td>ID for characters alliance.</td></tr><tr><td>factionName</td><td>string</td><td>Characters faction.</td></tr><tr><td>factionID</td><td>long <sup> <a href="../../sde/mssql/mssql_chrFactions.html">[3]</a> </sup></td><td>ID for characters faction.</td></tr><tr><td>cloneTypeID</td><td>long <sup> <a href="../../sde/yaml/yaml_typeIDs.html">[4]</a> </sup></td><td>Characters typeID for clone. <em>(deprecated)<em></em></em></td></tr><tr><td>cloneName</td><td>string</td><td>Name of Clone Type. <em>(deprecated)<em></em></em></td></tr><tr><td>cloneSkillPoints</td><td>long</td><td>Skillpoints covered by clone. <em>(deprecated)<em></em></em></td></tr><tr><td>freeSkillPoints</td><td>long</td><td>Skillpoints available to be assigned.</td></tr><tr><td>freeRespecs</td><td>int</td><td>Number of available character attribute respecs.</td></tr><tr><td>cloneJumpDate</td><td>datetime</td><td>Characters last clone jump.</td></tr><tr><td>lastRespecDate</td><td>datetime</td><td>Characters last character attribute respec.</td></tr><tr><td>lastTimedRespec</td><td>datetime</td><td>Characters last character attribute respec. (Using respec accrued over time (1 year))</td></tr><tr><td>remoteStationDate</td><td>datetime</td><td>Characters last change of home station remotely.</td></tr><tr><td>jumpActivation</td><td>datetime</td><td>Characters last capital jump activation.</td></tr><tr><td>jumpFatigue</td><td>datetime</td><td>Characters jump fatigue expiry.</td></tr><tr><td>jumpLastUpdate</td><td>datetime</td><td>Characters last jump update.</td></tr><tr><td>balance</td><td>decimal</td><td>Characters wallet balance.</td></tr><tr><td colspan="3"><strong>Attributes</strong></td></tr><tr><td>intelligence</td><td>int</td><td>Characters intelligence attribute.</td></tr><tr><td>memory</td><td>int</td><td>Characters memory attribute.</td></tr><tr><td>charisma</td><td>int</td><td>Characters charisma attribute.</td></tr><tr><td>perception</td><td>int</td><td>Characters perception attribute.</td></tr><tr><td>willpower</td><td>int</td><td>Characters willpower attribute.</td></tr><tr><td colspan="3">Rowset <strong>jumpClones</strong></td></tr><tr><td>jumpCloneID</td><td>int</td><td>Unique jump clone identifier.</td></tr><tr><td>cloneTypeID</td><td>long <sup> <a href="../../sde/yaml/yaml_typeIDs.html">[4]</a> </sup></td><td>Characters typeID for clone. <em>(deprecated)<em></em></em></td></tr><tr><td>locationID</td><td>long</td><td>References location ID.</td></tr><tr><td>cloneName</td><td>string</td><td>Name given to clone.</td></tr><tr><td colspan="3">Rowset <strong>jumpCloneImplants</strong></td></tr><tr><td>jumpCloneID</td><td>int</td><td>Unique jump clone identifier.</td></tr><tr><td>typeID</td><td>long <sup> <a href="../../sde/yaml/yaml_typeIDs.html">[4]</a> </sup></td><td>Type ID for implant</td></tr><tr><td>typeName</td><td>string</td><td>Name for implant.</td></tr><tr><td colspan="3">Rowset <strong>implants</strong></td></tr><tr><td>typeID</td><td>long <sup> <a href="../../sde/yaml/yaml_typeIDs.html">[4]</a> </sup></td><td>Type ID for implant</td></tr><tr><td>typeName</td><td>string</td><td>Name for implant.</td></tr><tr><td colspan="3">Rowset <strong>skills</strong></td></tr><tr><td>typeID</td><td>long <sup> <a href="../../sde/yaml/yaml_typeIDs.html">[4]</a> </sup></td><td>Type ID for implant.</td></tr><tr><td>skillpoints</td><td>int</td><td>Number of skillpoints trained in this skill.</td></tr><tr><td>level</td><td>int</td><td>Level skill has been trained to.</td></tr><tr><td>published</td><td>int</td><td>0 = unpublished, 1 = published</td></tr><tr><td colspan="3">Rowset <strong>certificates</strong> <em>(deprecated)<em></em></em></td></tr><tr><td>certificateID</td><td>int</td><td>ID of certificate.</td></tr><tr><td colspan="3">Rowset <strong>corporationRoles</strong></td></tr><tr><td>roleID</td><td>int64</td><td>ID of role.</td></tr><tr><td>roleName</td><td>string</td><td>Name of role.</td></tr><tr><td colspan="3">Rowset <strong>corporationRolesAtHQ</strong></td></tr><tr><td></td><td colspan="2"><em>Same as corporationRoles.</em></td></tr><tr><td colspan="3">Rowset <strong>corporationRolesAtBase</strong></td></tr><tr><td></td><td colspan="2"><em>Same as corporationRoles.</em></td></tr><tr><td colspan="3">Rowset <strong>corporationRolesAtOther</strong></td></tr><tr><td></td><td colspan="2"><em>Same as corporationRoles.</em></td></tr><tr><td colspan="3">Rowset <strong>corporationTitles</strong></td></tr><tr><td>titleID</td><td>int32</td><td>ID of title.</td></tr><tr><td>titleName</td><td>string</td><td>Name of title.</td></tr></tbody></table></div>
+</section>
+<section id="references"><h2>References <a class="anchor" href="#references" aria-label="Link to this section">&para;</a></h2>
+<ul class="toctree"><li><a href="https://developers.eveonline.com/blog/article/december-2014-third-party-developer-update" class="ext" rel="noopener noreferrer">December 2014 third-party developer update</a></li><li><a href="https://developers.eveonline.com/blog/article/more-additions-to-char-charactersheet" class="ext" rel="noopener noreferrer">More Phoebe changes to char/CharacterSheet</a></li><li><a href="https://developers.eveonline.com/blog/article/jump-clones-implants-skills-and-more" class="ext" rel="noopener noreferrer">Jump clones, implants, skills, and more</a></li><li><a href="http://community.eveonline.com/news/dev-blogs/eve-api-vs.-empyrean-age-1.1/" class="ext" rel="noopener noreferrer">EVE API vs. Empyrean Age 1.1</a></li></ul>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="../../crest/character/char_character.html">&larr; Characters</a><a class="next" href="char_chatchannels.html">ChatChannels &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/character/char_charactersheet.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/character/char_charactersheet.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20160615013941/http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/character/char_charactersheet.html">2016-06-15</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#sample-response">Sample Response</a></li><li><a href="#result-data">Result Data</a></li><li><a href="#references">References</a></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../../_assets/search-index.js"></script>
+<script src="../../_assets/site.js"></script>
+</body>
+</html>

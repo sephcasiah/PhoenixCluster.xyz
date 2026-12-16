@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StarbaseDetail | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../_assets/theme.css">
+<link rel="stylesheet" href="../../_assets/docs.css">
+</head>
+<body data-root="../../">
+<nav>
+  <a class="nav-corp" href="../../../../index.html">
+    <img src="../../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../../reference/index.html">Guidelines and References</a></li><li><a href="../../formulas/index.html">Formulas</a></li><li><a href="../../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../../crest/index.html">CREST</a></summary><ul><li><a href="../../crest/intro.html">Introduction</a></li><li><a href="../../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../index.html">XML API</a></li><li><a href="../../sde/index.html">Static Data Export</a></li><li><a href="../../dogma/index.html">Dogma</a></li><li><a href="../../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../account/index.html">Account</a></li><li><a href="../character/char_accountbalance.html">AccountBalance</a></li><li><a href="corp_accountbalance.html">AccountBalance</a></li><li><a href="../account/account_accountstatus.html">AccountStatus</a></li><li><a href="../../sde/mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="../api/index.html">API</a></li><li><a href="../walking.html">API Walking</a></li><li><a href="../account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="../character/char_assetlist.html">AssetList</a></li><li><a href="corp_assetlist.html">AssetList</a></li><li><a href="../authentication.html">Authentication</a></li><li><a href="../../sso/authentication.html">Authentication Flow</a></li><li><a href="../../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="../../sde/yaml/yaml_blueprints.html">Blueprints</a></li><li><a href="../character/char_blueprints.html">Blueprints</a></li><li><a href="corp_blueprints.html">Blueprints</a></li><li><a href="../character/char_bookmarks.html">Bookmarks</a></li><li><a href="corp_bookmarks.html">Bookmarks</a></li><li><a href="../caching.html">Caching</a></li><li><a href="../character/char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="../api/api_calllist.html">CallList</a></li><li><a href="../../sde/yaml/yaml_certificates.html">Certificates</a></li><li><a href="../../crest/character/index.html">Character</a></li><li><a href="../character/index.html">Character</a></li><li><a href="../eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../eve/eve_characterid.html">CharacterID</a></li><li><a href="../eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../eve/eve_charactername.html">CharacterName</a></li><li><a href="../account/account_characters.html">Characters</a></li><li><a href="../../crest/character/char_character.html">Characters</a></li><li><a href="../character/char_charactersheet.html">CharacterSheet</a></li><li><a href="../character/char_chatchannels.html">ChatChannels</a></li><li><a href="../character/char_clones.html">Clones</a></li><li><a href="../../formulas/combat.html">Combat</a></li><li><a href="../eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../../sde/sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="../character/char_contactlist.html">ContactList</a></li><li><a href="corp_contactlist.html">ContactList</a></li><li><a href="../character/char_contactnotifications.html">ContactNotifications</a></li><li><a href="../../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="corp_containerlog.html">ContainerLog</a></li><li><a href="../character/char_contractbids.html">ContractBids</a></li><li><a href="corp_contractbids.html">ContractBids</a></li><li><a href="../character/char_contractitems.html">ContractItems</a></li><li><a href="corp_contractitems.html">ContractItems</a></li><li><a href="../character/char_contracts.html">Contracts</a></li><li><a href="corp_contracts.html">Contracts</a></li><li><a href="../../sde/conversions.html">Conversions</a></li><li><a href="index.html">Corporation</a></li><li><a href="corp_corporationsheet.html">CorporationSheet</a></li><li><a href="corp_customsoffices.html">CustomsOffices</a></li><li><a href="../../sde/sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../../reference/license.html">Developer License</a></li><li><a href="../../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../eve/eve_errorlist.html">ErrorList</a></li><li><a href="../../esi/index.html">ESI (EVE Swagger Interface)</a></li><li><a href="../../crest/eve/index.html">Eve</a></li><li><a href="../eve/index.html">Eve</a></li><li><a href="../../sde/yaml/yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="../../sde/yaml/yaml_iconIDs.html">EVE Icons</a></li><li><a href="../../sde/mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="corp_facilities.html">Facilities</a></li><li><a href="../../sde/mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="../character/char_facwarstats.html">FacWarStats</a></li><li><a href="corp_facwarstats.html">FacWarStats</a></li><li><a href="../map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../../crest/fleet/index.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="../../sde/yaml/yaml_groupIDs.html">Groups</a></li><li><a href="../../reference/guidelines.html">Guidelines</a></li><li><a href="../../index.html">Home</a></li><li><a href="../../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../../sde/mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="../character/char_industryjobs.html">IndustryJobs</a></li><li><a href="corp_industryjobs.html">IndustryJobs</a></li><li><a href="corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../character/char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="../../dogma/intro.html">Introduction</a></li><li><a href="../../imageserver/intro.html">Introduction</a></li><li><a href="../../sde/intro.html">Introduction</a></li><li><a href="../../sso/intro.html">Introduction</a></li><li><a href="../intro.html">Introduction</a></li><li><a href="../../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../../sde/mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="../../sde/yaml/yaml_typeIDs.html">Inventory Types File (YAML)</a></li><li><a href="../../sde/mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../map/map_jumps.html">Jumps</a></li><li><a href="../character/char_killlog.html">KillLog</a></li><li><a href="../character/char_killmails.html">KillMails</a></li><li><a href="corp_killmails.html">KillMails</a></li><li><a href="../map/map_kills.html">Kills</a></li><li><a href="../../crest/character/char_location.html">Location</a></li><li><a href="../character/char_locations.html">Locations</a></li><li><a href="corp_locations.html">Locations</a></li><li><a href="../character/char_mailbodies.html">MailBodies</a></li><li><a href="../character/char_mailinglists.html">MailingLists</a></li><li><a href="../character/char_mailmessages.html">MailMessages</a></li><li><a href="../../crest/map/index.html">Map</a></li><li><a href="../map/index.html">Map</a></li><li><a href="../../crest/eve/eve_market.html">Market</a></li><li><a href="../character/char_marketorders.html">MarketOrders</a></li><li><a href="corp_marketorders.html">MarketOrders</a></li><li><a href="../character/char_medals.html">Medals</a></li><li><a href="corp_medals.html">Medals</a></li><li><a href="corp_membermedals.html">MemberMedals</a></li><li><a href="corp_membersecurity.html">MemberSecurity</a></li><li><a href="corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="corp_membertracking.html">MemberTracking</a></li><li><a href="../../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="../character/char_notificationtexts.html">Notification Texts</a></li><li><a href="../character/char_notifications.html">Notifications</a></li><li><a href="../../sde/mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../../crest/character/char_contract.html">Open Contract</a></li><li><a href="../../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="corp_outpostlist.html">OutpostList</a></li><li><a href="corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../../sde/mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="../character/char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="../character/char_planetarylinks.html">Planetary Links</a></li><li><a href="../character/char_planetarypins.html">Planetary Pins</a></li><li><a href="../character/char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../../reference/reference.html">Quick Reference</a></li><li><a href="../../crest/eve/eve_races.html">Races</a></li><li><a href="../ratelimits.html">Rate Limits</a></li><li><a href="../../crest/rate_limits.html">Rate Limits</a></li><li><a href="../../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../eve/eve_reftypes.html">RefTypes</a></li><li><a href="../../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../../sde/sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="../character/char_research.html">Research</a></li><li><a href="../../sde/mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../constants.html">Response Data Constants</a></li><li><a href="../server/index.html">Server</a></li><li><a href="../server/serv_serverstatus.html">Server Status</a></li><li><a href="corp_shareholders.html">Shareholders</a></li><li><a href="../../sde/yaml/yaml_skins.html">Ship Skins</a></li><li><a href="../character/char_skillintraining.html">Skill In Training</a></li><li><a href="../character/char_skillqueue.html">Skill Queue</a></li><li><a href="../../formulas/skillpoints.html">Skillpoints</a></li><li><a href="../character/char_skills.html">Skills</a></li><li><a href="../../sde/yaml/yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="../../sde/yaml/yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../../sde/sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../map/map_sovereignty.html">Sovereignty</a></li><li><a href="../../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../../sde/sqlite/index.html">SQLite Database File</a></li><li><a href="../../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="corp_standings.html">Standings</a></li><li><a href="../character/char_standings.html">Standings (NPC)</a></li><li><a href="corp_starbaselist.html">Starbase List</a></li><li><a href="corp_starbasedetail.html" class="current" aria-current="page">StarbaseDetail</a></li><li><a href="../../crest/map/map_stargates.html">Stargate</a></li><li><a href="../../crest/map/map_stations.html">Station</a></li><li><a href="../../sde/mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_time.html">Time</a></li><li><a href="../../sde/tips.html">Tips</a></li><li><a href="corp_titles.html">Titles</a></li><li><a href="../../sde/yaml/yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../eve/eve_typename.html">TypeName</a></li><li><a href="../../crest/eve/eve_types.html">Types and Type</a></li><li><a href="../character/char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="../character/char_walletjournal.html">WalletJournal</a></li><li><a href="corp_walletjournal.html">WalletJournal</a></li><li><a href="../character/char_wallettransactions.html">WalletTransactions</a></li><li><a href="corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="../../sde/yaml/index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="starbasedetail"><h1>StarbaseDetail <a class="anchor" href="#starbasedetail" aria-label="Link to this section">&para;</a></h1>
+<p>Returns details for specified starbase.</p>
+<ul>
+<li><strong>Path:</strong> <code>/corp/StarbaseDetail.xml.aspx</code></li>
+<li><strong>Cache timer:</strong> 1 hour</li>
+<li><strong>Access mask:</strong> 131072</li>
+<li><p><strong>Parameters:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Argument</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>itemID</td><td><strong>long</strong></td><td>ItemID of the POS as given in the <a href="corp_starbaselist.html">starbase list</a></td></tr></tbody></table></div></li>
+</ul>
+<section id="sample-response"><h2>Sample Response <a class="anchor" href="#sample-response" aria-label="Link to this section">&para;</a></h2>
+<div class="code"><span class="lang">xml</span><button class="copy" type="button">Copy</button><pre><code class="language-xml">&lt;result&gt;
+    &lt;state&gt;4&lt;/state&gt;
+    &lt;stateTimestamp&gt;2009-05-02 21:31:36&lt;/stateTimestamp&gt;
+    &lt;onlineTimestamp&gt;2009-04-18 23:30:29&lt;/onlineTimestamp&gt;
+    &lt;generalSettings&gt;
+        &lt;usageFlags&gt;3&lt;/usageFlags&gt;
+        &lt;deployFlags&gt;0&lt;/deployFlags&gt;
+        &lt;allowCorporationMembers&gt;1&lt;/allowCorporationMembers&gt;
+        &lt;allowAllianceMembers&gt;1&lt;/allowAllianceMembers&gt;
+    &lt;/generalSettings&gt;
+    &lt;combatSettings&gt;
+        &lt;useStandingsFrom ownerID="154683985" /&gt;
+        &lt;onStandingDrop standing="990" /&gt;
+        &lt;onStatusDrop enabled="0" standing="0" /&gt;
+        &lt;onAggression enabled="0" /&gt;
+        &lt;onCorporationWar enabled="1" /&gt;
+    &lt;/combatSettings&gt;
+    &lt;rowset name="fuel" key="typeID" columns="typeID,quantity"&gt;
+        &lt;row typeID="16275" quantity="2447" /&gt;
+        &lt;row typeID="16274" quantity="18758" /&gt;
+        &lt;row typeID="9848" quantity="166" /&gt;
+        &lt;row typeID="9832" quantity="332" /&gt;
+        &lt;row typeID="3689" quantity="332" /&gt;
+        &lt;row typeID="44" quantity="166" /&gt;
+        &lt;row typeID="16273" quantity="6142" /&gt;
+        &lt;row typeID="16272" quantity="5644" /&gt;
+        &lt;row typeID="3683" quantity="1162" /&gt;
+    &lt;/rowset&gt;
+&lt;/result&gt;</code></pre></div>
+</section>
+<section id="resultdata"><h2>ResultData <a class="anchor" href="#resultdata" aria-label="Link to this section">&para;</a></h2>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Data type</th><th>Description</th></tr></thead><tbody><tr><td>state</td><td>int</td><td>Current POS state. See <a href="../constants.html#known-pos-states">known POS states</a>.</td></tr><tr><td>stateTimestamp</td><td>datetime</td><td>Depend on current POS stete. See <a href="../constants.html#known-pos-states">known POS states</a>.</td></tr><tr><td>onlineTimestamp</td><td>datetime</td><td>When the POS will be online or most recently was put online. See <a href="../constants.html#known-pos-states">known POS states</a>.</td></tr><tr><td colspan="3">generalSettings</td></tr><tr><td>usageFlags</td><td>int</td><td>Access restrictions to the POS fuel bay are encoded in this 4 bit field. See <a href="#flags-description">flags description</a>.</td></tr><tr><td>deployFlags</td><td>int</td><td>Access restrictions to who is able to operate this POS are encoded in this 8 bit field. See <a href="#flags-description">flags description</a>.</td></tr><tr><td>allowCorporationMembers</td><td>int</td><td>POS Usage restriction for corporation members. 1- allowed, 0 - not allowed.</td></tr><tr><td>allowAllianceMembers</td><td>int</td><td>POS Usage restriction for alliance members. 1- allowed, 0 - not allowed.</td></tr><tr><td colspan="3">combatSettings</td></tr><tr><td>useStandingsFrom</td><td></td><td>Represents POS "Use alliance standings" settings.</td></tr><tr><td>ownerID</td><td>long</td><td>ID of standings holder - corporation or alliance.</td></tr><tr><td>onStandingDrop</td><td></td><td>Represents POS "Attack if standings lower than" settings.</td></tr><tr><td>standing</td><td>int</td><td>Standing below that POS will attack targets.</td></tr><tr><td>onStatusDrop</td><td></td><td>Represents POS "Attack if security status lower than" and "Attack if other security status is dropping" settings.</td></tr><tr><td>standing</td><td>int</td><td>Represents POS "Attack if security status lower than" settings.</td></tr><tr><td>enabled</td><td>int</td><td>"Attack if other security status is dropping" 1 = enabled, 0 = disabled</td></tr><tr><td>onAggression</td><td></td><td>Represents POS "Attack if agression" setting</td></tr><tr><td>enabled</td><td>int</td><td>1 = enabled, 0 = disabled</td></tr><tr><td>onCorporationWar</td><td></td><td>Represents POS "Attack if at war" settings</td></tr><tr><td>enabled</td><td>int</td><td>1 = enabled, 0 = disabled</td></tr><tr><td colspan="3">rowset fuel</td></tr><tr><td>typeID</td><td>long</td><td>typeID of fuel that presents in POS fuel bay or strontium bay</td></tr><tr><td>quantity</td><td>int</td><td>quantity of specified fuel type in POS fuel bay or strontium bay</td></tr></tbody></table></div>
+</section>
+<section id="flags-description"><h2>Flags Description <a class="anchor" href="#flags-description" aria-label="Link to this section">&para;</a></h2>
+<ul>
+<li><strong>How it works</strong>: There are two flags - the usage flag and the deploy flag. Each flags contain the information about which roles can perform which activity for the POS. That information is encoded in a 4 bit (usage) or 8 bit (deploy) field. A role is encoded in 2 bits, so each flag is divided into sections of 2 bits. Each of that sections correspond with a role.</li>
+<li><strong>Roles:</strong> The role needed to get access to a POS facilities is encoded in 2 bits:</li>
+</ul>
+<ul>
+<li>00 'Starbase Config'</li>
+<li>01 'Corporation Members'</li>
+<li>10 'Alliance Members'</li>
+<li>11 'Starbase Fuel Tech'</li>
+</ul>
+<ul>
+<li><p><strong>Usage Flags:</strong> Access restrictions to the POS fuel bay are encoded in this 4 bit field.</p>
+<div class="table-wrap"><table><thead><tr><th>Bits</th><th>Role</th></tr></thead><tbody><tr><td>0, 1</td><td>view</td></tr><tr><td>2, 3</td><td>take</td></tr></tbody></table></div></li>
+</ul>
+<p><strong>Example</strong>:</p>
+<p>usage field = 3 decimal =&gt; 0011 binary</p>
+<p>bits 0,1 = 11 =&gt; Starbase Fuel Tech can view</p>
+<p>bits 2,3 = 00 =&gt; Starbase Config can take</p>
+<ul>
+<li><strong>Deploy Flags:</strong> Access restrictions to who is able to change state of this POS are encoded in this 8 bit field.</li>
+</ul>
+<div class="table-wrap"><table><thead><tr><th>Bits</th><th>Role</th></tr></thead><tbody><tr><td>0, 1</td><td>anchor</td></tr><tr><td>2, 3</td><td>unanchor</td></tr><tr><td>4, 5</td><td>online</td></tr><tr><td>6, 7</td><td>offline</td></tr></tbody></table></div>
+<p><strong>Example</strong>:</p>
+<p>deploy field = 99 decimal =&gt; 01100011 binary</p>
+<p>bits 0,1 = 11 =&gt; Starbase Fuel Tech can anchor</p>
+<p>bits 2,3 = 00 =&gt; Starbase Config can unanchor</p>
+<p>bits 4,5 = 10 =&gt; Alliance Members can online</p>
+<p>bits 6,7 = 01 =&gt; Corporation Members can offline</p>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="corp_starbaselist.html">&larr; Starbase List</a><a class="next" href="../../crest/map/map_stargates.html">Stargate &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/corporation/corp_starbasedetail.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/corporation/corp_starbasedetail.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20160831054308/http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/corporation/corp_starbasedetail.html">2016-08-31</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#sample-response">Sample Response</a></li><li><a href="#resultdata">ResultData</a></li><li><a href="#flags-description">Flags Description</a></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../../_assets/search-index.js"></script>
+<script src="../../_assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MemberTracking | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../_assets/theme.css">
+<link rel="stylesheet" href="../../_assets/docs.css">
+</head>
+<body data-root="../../">
+<nav>
+  <a class="nav-corp" href="../../../../index.html">
+    <img src="../../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../../reference/index.html">Guidelines and References</a></li><li><a href="../../formulas/index.html">Formulas</a></li><li><a href="../../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../../crest/index.html">CREST</a></summary><ul><li><a href="../../crest/intro.html">Introduction</a></li><li><a href="../../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../index.html">XML API</a></li><li><a href="../../sde/index.html">Static Data Export</a></li><li><a href="../../dogma/index.html">Dogma</a></li><li><a href="../../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../account/index.html">Account</a></li><li><a href="../character/char_accountbalance.html">AccountBalance</a></li><li><a href="corp_accountbalance.html">AccountBalance</a></li><li><a href="../account/account_accountstatus.html">AccountStatus</a></li><li><a href="../../sde/mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="../api/index.html">API</a></li><li><a href="../walking.html">API Walking</a></li><li><a href="../account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="../character/char_assetlist.html">AssetList</a></li><li><a href="corp_assetlist.html">AssetList</a></li><li><a href="../authentication.html">Authentication</a></li><li><a href="../../sso/authentication.html">Authentication Flow</a></li><li><a href="../../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="../../sde/yaml/yaml_blueprints.html">Blueprints</a></li><li><a href="../character/char_blueprints.html">Blueprints</a></li><li><a href="corp_blueprints.html">Blueprints</a></li><li><a href="../character/char_bookmarks.html">Bookmarks</a></li><li><a href="corp_bookmarks.html">Bookmarks</a></li><li><a href="../caching.html">Caching</a></li><li><a href="../character/char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="../api/api_calllist.html">CallList</a></li><li><a href="../../sde/yaml/yaml_certificates.html">Certificates</a></li><li><a href="../../crest/character/index.html">Character</a></li><li><a href="../character/index.html">Character</a></li><li><a href="../eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../eve/eve_characterid.html">CharacterID</a></li><li><a href="../eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../eve/eve_charactername.html">CharacterName</a></li><li><a href="../account/account_characters.html">Characters</a></li><li><a href="../../crest/character/char_character.html">Characters</a></li><li><a href="../character/char_charactersheet.html">CharacterSheet</a></li><li><a href="../character/char_chatchannels.html">ChatChannels</a></li><li><a href="../character/char_clones.html">Clones</a></li><li><a href="../../formulas/combat.html">Combat</a></li><li><a href="../eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../../sde/sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="../character/char_contactlist.html">ContactList</a></li><li><a href="corp_contactlist.html">ContactList</a></li><li><a href="../character/char_contactnotifications.html">ContactNotifications</a></li><li><a href="../../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="corp_containerlog.html">ContainerLog</a></li><li><a href="../character/char_contractbids.html">ContractBids</a></li><li><a href="corp_contractbids.html">ContractBids</a></li><li><a href="../character/char_contractitems.html">ContractItems</a></li><li><a href="corp_contractitems.html">ContractItems</a></li><li><a href="../character/char_contracts.html">Contracts</a></li><li><a href="corp_contracts.html">Contracts</a></li><li><a href="../../sde/conversions.html">Conversions</a></li><li><a href="index.html">Corporation</a></li><li><a href="corp_corporationsheet.html">CorporationSheet</a></li><li><a href="corp_customsoffices.html">CustomsOffices</a></li><li><a href="../../sde/sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../../reference/license.html">Developer License</a></li><li><a href="../../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../eve/eve_errorlist.html">ErrorList</a></li><li><a href="../../esi/index.html">ESI (EVE Swagger Interface)</a></li><li><a href="../../crest/eve/index.html">Eve</a></li><li><a href="../eve/index.html">Eve</a></li><li><a href="../../sde/yaml/yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="../../sde/yaml/yaml_iconIDs.html">EVE Icons</a></li><li><a href="../../sde/mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="corp_facilities.html">Facilities</a></li><li><a href="../../sde/mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="../character/char_facwarstats.html">FacWarStats</a></li><li><a href="corp_facwarstats.html">FacWarStats</a></li><li><a href="../map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../../crest/fleet/index.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="../../sde/yaml/yaml_groupIDs.html">Groups</a></li><li><a href="../../reference/guidelines.html">Guidelines</a></li><li><a href="../../index.html">Home</a></li><li><a href="../../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../../sde/mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="../character/char_industryjobs.html">IndustryJobs</a></li><li><a href="corp_industryjobs.html">IndustryJobs</a></li><li><a href="corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../character/char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="../../dogma/intro.html">Introduction</a></li><li><a href="../../imageserver/intro.html">Introduction</a></li><li><a href="../../sde/intro.html">Introduction</a></li><li><a href="../../sso/intro.html">Introduction</a></li><li><a href="../intro.html">Introduction</a></li><li><a href="../../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../../sde/mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="../../sde/yaml/yaml_typeIDs.html">Inventory Types File (YAML)</a></li><li><a href="../../sde/mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../map/map_jumps.html">Jumps</a></li><li><a href="../character/char_killlog.html">KillLog</a></li><li><a href="../character/char_killmails.html">KillMails</a></li><li><a href="corp_killmails.html">KillMails</a></li><li><a href="../map/map_kills.html">Kills</a></li><li><a href="../../crest/character/char_location.html">Location</a></li><li><a href="../character/char_locations.html">Locations</a></li><li><a href="corp_locations.html">Locations</a></li><li><a href="../character/char_mailbodies.html">MailBodies</a></li><li><a href="../character/char_mailinglists.html">MailingLists</a></li><li><a href="../character/char_mailmessages.html">MailMessages</a></li><li><a href="../../crest/map/index.html">Map</a></li><li><a href="../map/index.html">Map</a></li><li><a href="../../crest/eve/eve_market.html">Market</a></li><li><a href="../character/char_marketorders.html">MarketOrders</a></li><li><a href="corp_marketorders.html">MarketOrders</a></li><li><a href="../character/char_medals.html">Medals</a></li><li><a href="corp_medals.html">Medals</a></li><li><a href="corp_membermedals.html">MemberMedals</a></li><li><a href="corp_membersecurity.html">MemberSecurity</a></li><li><a href="corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="corp_membertracking.html" class="current" aria-current="page">MemberTracking</a></li><li><a href="../../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="../character/char_notificationtexts.html">Notification Texts</a></li><li><a href="../character/char_notifications.html">Notifications</a></li><li><a href="../../sde/mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../../crest/character/char_contract.html">Open Contract</a></li><li><a href="../../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="corp_outpostlist.html">OutpostList</a></li><li><a href="corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../../sde/mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="../character/char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="../character/char_planetarylinks.html">Planetary Links</a></li><li><a href="../character/char_planetarypins.html">Planetary Pins</a></li><li><a href="../character/char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../../reference/reference.html">Quick Reference</a></li><li><a href="../../crest/eve/eve_races.html">Races</a></li><li><a href="../ratelimits.html">Rate Limits</a></li><li><a href="../../crest/rate_limits.html">Rate Limits</a></li><li><a href="../../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../eve/eve_reftypes.html">RefTypes</a></li><li><a href="../../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../../sde/sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="../character/char_research.html">Research</a></li><li><a href="../../sde/mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../constants.html">Response Data Constants</a></li><li><a href="../server/index.html">Server</a></li><li><a href="../server/serv_serverstatus.html">Server Status</a></li><li><a href="corp_shareholders.html">Shareholders</a></li><li><a href="../../sde/yaml/yaml_skins.html">Ship Skins</a></li><li><a href="../character/char_skillintraining.html">Skill In Training</a></li><li><a href="../character/char_skillqueue.html">Skill Queue</a></li><li><a href="../../formulas/skillpoints.html">Skillpoints</a></li><li><a href="../character/char_skills.html">Skills</a></li><li><a href="../../sde/yaml/yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="../../sde/yaml/yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../../sde/sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../map/map_sovereignty.html">Sovereignty</a></li><li><a href="../../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../../sde/sqlite/index.html">SQLite Database File</a></li><li><a href="../../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="corp_standings.html">Standings</a></li><li><a href="../character/char_standings.html">Standings (NPC)</a></li><li><a href="corp_starbaselist.html">Starbase List</a></li><li><a href="corp_starbasedetail.html">StarbaseDetail</a></li><li><a href="../../crest/map/map_stargates.html">Stargate</a></li><li><a href="../../crest/map/map_stations.html">Station</a></li><li><a href="../../sde/mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../../sde/mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../../crest/eve/eve_time.html">Time</a></li><li><a href="../../sde/tips.html">Tips</a></li><li><a href="corp_titles.html">Titles</a></li><li><a href="../../sde/yaml/yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../eve/eve_typename.html">TypeName</a></li><li><a href="../../crest/eve/eve_types.html">Types and Type</a></li><li><a href="../character/char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="../character/char_walletjournal.html">WalletJournal</a></li><li><a href="corp_walletjournal.html">WalletJournal</a></li><li><a href="../character/char_wallettransactions.html">WalletTransactions</a></li><li><a href="corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="../../sde/yaml/index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="membertracking"><h1>MemberTracking <a class="anchor" href="#membertracking" aria-label="Link to this section">&para;</a></h1>
+<ul>
+<li><strong>Path:</strong> <code>/corp/MemberTracking.xml.aspx</code></li>
+<li><strong>Cache timer:</strong> 5 hours 30 minutes</li>
+<li><strong>Access mask:</strong> 2048 (MemberTrackingLimited) or 33554432 (MemberTrackingExtended)</li>
+<li><p><strong>Parameters:</strong></p>
+<div class="table-wrap"><table><thead><tr><th>Argument</th><th>Type</th><th>Description</th></tr></thead><tbody><tr><td>extended</td><td><strong>bool</strong></td><td>0 (False, default) - return the limited member tracking<br> 1 (True) - return the extended member tracking</td></tr></tbody></table></div></li>
+</ul>
+<section id="sample-response"><h2>Sample Response <a class="anchor" href="#sample-response" aria-label="Link to this section">&para;</a></h2>
+<section id="limited-response"><h3>(Limited response) <a class="anchor" href="#limited-response" aria-label="Link to this section">&para;</a></h3>
+<div class="code"><span class="lang">xml</span><button class="copy" type="button">Copy</button><pre><code class="language-xml">&lt;eveapi version="2"&gt;
+    &lt;currentTime&gt;2016-01-10 19:02:13&lt;/currentTime&gt;
+    &lt;result&gt;
+        &lt;rowset name="members" key="characterID" columns="characterID,name,startDateTime,baseID,base,title"&gt;
+            &lt;row characterID="91808937" name="Brasshauler" startDateTime="2015-11-08 17:45:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="92279832" name="Tiberious Udan" startDateTime="2015-07-28 16:03:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="91701964" name="Pi-eter Panala" startDateTime="2014-08-20 20:33:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="94037045" name="katarina premium" startDateTime="2014-09-15 19:49:00" baseID="0" base="" title="CEO"/&gt;
+            &lt;row characterID="94090434" name="Peter Stubberup" startDateTime="2014-08-30 08:16:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="94136088" name="Sabrina Stubberup" startDateTime="2015-11-26 18:54:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="93925088" name="Lucky Driver" startDateTime="2015-11-23 16:58:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="92630037" name="Dmitriy Hisoka" startDateTime="2015-07-10 18:33:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="145647343" name="Name Brand" startDateTime="2015-06-27 19:14:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="95570934" name="Laura Viatrix" startDateTime="2015-10-21 16:43:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="294023254" name="Strangey" startDateTime="2015-11-23 22:26:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="1094687436" name="Erygra Gerive" startDateTime="2015-07-31 15:16:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="1358477813" name="Golden nugget" startDateTime="2015-09-23 20:29:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="1564716468" name="syndrie sexton" startDateTime="2015-09-23 20:29:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="519668251" name="Astral Queen" startDateTime="2015-10-14 20:59:00" baseID="0" base="" title=""/&gt;
+            &lt;row characterID="153550529" name="hak 13" startDateTime="2014-11-12 18:36:00" baseID="0" base="" title=""/&gt;
+        &lt;/rowset&gt;
+    &lt;/result&gt;
+    &lt;cachedUntil&gt;2016-01-10 23:23:18&lt;/cachedUntil&gt;
+&lt;/eveapi&gt;</code></pre></div>
+</section>
+</section>
+<section id="sample-response"><h2>Sample Response <a class="anchor" href="#sample-response" aria-label="Link to this section">&para;</a></h2>
+<section id="extended-response"><h3>(Extended response) <a class="anchor" href="#extended-response" aria-label="Link to this section">&para;</a></h3>
+<div class="code"><span class="lang">xml</span><button class="copy" type="button">Copy</button><pre><code class="language-xml">&lt;result&gt;
+    &lt;rowset name="members" key="characterID" columns="characterID,name,startDateTime,baseID,base,title,logonDateTime,logoffDateTime,locationID,location,shipTypeID,shipType,roles,grantableRoles"&gt;
+        &lt;row characterID="91808937" name="Brasshauler" startDateTime="2015-11-08 17:45:00" baseID="0" base="" title="" logonDateTime="2016-01-10 14:39:16" logoffDateTime="2016-01-10 14:36:43" locationID="61000473" location="VYO-68 VII - Space Port" shipTypeID="655" shipType="Epithal" roles="3379903038751744" grantableRoles="0"/&gt;
+        &lt;row characterID="92279832" name="Tiberious Udan" startDateTime="2015-07-28 16:03:00" baseID="0" base="" title="" logonDateTime="2016-01-10 16:49:22" logoffDateTime="2016-01-10 16:52:45" locationID="60003916" location="Sobaseki VII - Caldari Navy Logistic Support" shipTypeID="670" shipType="Capsule" roles="3379903038751744" grantableRoles="0"/&gt;
+        &lt;row characterID="91701964" name="Pi-eter Panala" startDateTime="2014-08-20 20:33:00" baseID="0" base="" title="" logonDateTime="2016-01-09 18:08:09" logoffDateTime="2016-01-09 18:30:53" locationID="61000473" location="VYO-68 VII - Space Port" shipTypeID="17478" shipType="Retriever" roles="147495091114607616" grantableRoles="0"/&gt;
+        &lt;row characterID="94037045" name="katarina premium" startDateTime="2014-09-15 19:49:00" baseID="0" base="" title="CEO" logonDateTime="2016-01-10 11:13:17" logoffDateTime="2016-01-10 10:59:58" locationID="61000046" location="L5D-ZL VI - The Gyde" shipTypeID="11176" shipType="Crow" roles="9223372036854775807" grantableRoles="0"/&gt;
+        &lt;row characterID="94090434" name="Peter Stubberup" startDateTime="2014-08-30 08:16:00" baseID="0" base="" title="" logonDateTime="2016-01-10 11:26:14" logoffDateTime="2016-01-04 20:06:50" locationID="61000473" location="VYO-68 VII - Space Port" shipTypeID="2161" shipType="Crucifier" roles="9223372036854775807" grantableRoles="0"/&gt;
+        &lt;row characterID="94136088" name="Sabrina Stubberup" startDateTime="2015-11-26 18:54:00" baseID="0" base="" title="" logonDateTime="2016-01-10 11:14:50" logoffDateTime="2016-01-09 16:44:40" locationID="61000473" location="VYO-68 VII - Space Port" shipTypeID="28844" shipType="Rhea" roles="9223372036854775807" grantableRoles="0"/&gt;
+        &lt;row characterID="93925088" name="Lucky Driver" startDateTime="2015-11-23 16:58:00" baseID="0" base="" title="" logonDateTime="2015-11-29 10:51:38" logoffDateTime="2015-11-29 10:52:48" locationID="61000046" location="L5D-ZL VI - The Gyde" shipTypeID="-1" shipType="Unknown Type" roles="0" grantableRoles="0"/&gt;
+        &lt;row characterID="92630037" name="Dmitriy Hisoka" startDateTime="2015-07-10 18:33:00" baseID="0" base="" title="" logonDateTime="2016-01-10 09:12:59" logoffDateTime="2016-01-10 10:03:47" locationID="61000073" location="EIMJ-M I - Insane Asylum II" shipTypeID="17738" shipType="Machariel" roles="9223372036854775807" grantableRoles="0"/&gt;
+        &lt;row characterID="145647343" name="Name Brand" startDateTime="2015-06-27 19:14:00" baseID="0" base="" title="" logonDateTime="2015-11-18 04:56:20" logoffDateTime="2015-11-18 04:57:30" locationID="60008371" location="Ebtesham V - Amarr Navy Assembly Plant" shipTypeID="-1" shipType="Unknown Type" roles="0" grantableRoles="0"/&gt;
+        &lt;row characterID="95570934" name="Laura Viatrix" startDateTime="2015-10-21 16:43:00" baseID="0" base="" title="" logonDateTime="2015-12-25 11:31:27" logoffDateTime="2015-12-25 12:02:44" locationID="61000021" location="Y-CWQY VI - HAM'S HOUSE of LOVE" shipTypeID="670" shipType="Capsule" roles="1152360787902209920" grantableRoles="0"/&gt;
+        &lt;row characterID="294023254" name="Strangey" startDateTime="2015-11-23 22:26:00" baseID="0" base="" title="" logonDateTime="2016-01-10 09:13:05" logoffDateTime="2016-01-10 09:42:56" locationID="61000045" location="1-NJLK II - Crazy House of HAMS" shipTypeID="11186" shipType="Malediction" roles="0" grantableRoles="0"/&gt;
+        &lt;row characterID="1094687436" name="Erygra Gerive" startDateTime="2015-07-31 15:16:00" baseID="0" base="" title="" logonDateTime="2016-01-10 00:20:48" logoffDateTime="2016-01-10 00:22:02" locationID="60003760" location="Jita IV - Moon 4 - Caldari Navy Assembly Plant" shipTypeID="32880" shipType="Venture" roles="3379903038751744" grantableRoles="0"/&gt;
+        &lt;row characterID="1358477813" name="Golden nugget" startDateTime="2015-09-23 20:29:00" baseID="0" base="" title="" logonDateTime="2016-01-10 15:56:38" logoffDateTime="2016-01-10 16:30:34" locationID="61000473" location="VYO-68 VII - Space Port" shipTypeID="11993" shipType="Cerberus" roles="3379903038751744" grantableRoles="0"/&gt;
+        &lt;row characterID="1564716468" name="syndrie sexton" startDateTime="2015-09-23 20:29:00" baseID="0" base="" title="" logonDateTime="2016-01-10 15:27:09" logoffDateTime="2016-01-10 16:30:41" locationID="61000046" location="L5D-ZL VI - The Gyde" shipTypeID="34562" shipType="Svipul" roles="3379903038751872" grantableRoles="0"/&gt;
+        &lt;row characterID="519668251" name="Astral Queen" startDateTime="2015-10-14 20:59:00" baseID="0" base="" title="" logonDateTime="2016-01-01 09:22:56" logoffDateTime="2016-01-01 09:41:22" locationID="61000046" location="L5D-ZL VI - The Gyde" shipTypeID="670" shipType="Capsule" roles="3379903038751744" grantableRoles="0"/&gt;
+        &lt;row characterID="153550529" name="hak 13" startDateTime="2014-11-12 18:36:00" baseID="0" base="" title="" logonDateTime="2014-11-20 15:24:18" logoffDateTime="2014-11-20 15:37:32" locationID="61000956" location="VK6-EZ VII - Muquifo do Brazuca" shipTypeID="-1" shipType="Unknown Type" roles="0" grantableRoles="0"/&gt;
+    &lt;/rowset&gt;
+&lt;/result&gt;</code></pre></div>
+</section>
+</section>
+<section id="result-data"><h2>Result Data <a class="anchor" href="#result-data" aria-label="Link to this section">&para;</a></h2>
+<section id="limited-response"><h3>(Limited response) <a class="anchor" href="#limited-response" aria-label="Link to this section">&para;</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Data type</th><th>Description</th></tr></thead><tbody><tr><td>characterID</td><td>long</td><td>ID of the member</td></tr><tr><td>name</td><td>string</td><td>Name of the member</td></tr><tr><td>startDateTime</td><td>datetime</td><td>join date of the member</td></tr><tr><td>baseID</td><td>long</td><td>stationID where the member has its base</td></tr><tr><td>base</td><td>string</td><td>station name where the member has its base</td></tr><tr><td>title</td><td>string</td><td>titles of the member</td></tr></tbody></table></div>
+</section>
+</section>
+<section id="result-data"><h2>Result Data <a class="anchor" href="#result-data" aria-label="Link to this section">&para;</a></h2>
+<section id="extended-response"><h3>(Extended response) <a class="anchor" href="#extended-response" aria-label="Link to this section">&para;</a></h3>
+<div class="table-wrap"><table><thead><tr><th>Name</th><th>Data type</th><th>Description</th></tr></thead><tbody><tr><td>characterID</td><td>long</td><td>ID of the member</td></tr><tr><td>name</td><td>string</td><td>Name of the member</td></tr><tr><td>startDateTime</td><td>datetime</td><td>join date of the member</td></tr><tr><td>baseID</td><td>long</td><td>stationID where the member has its base</td></tr><tr><td>base</td><td>string</td><td>station name where the member has its base</td></tr><tr><td>title</td><td>string</td><td>titles of the member</td></tr><tr><td>logonDateTime</td><td>datetime</td><td>last logon time of the member</td></tr><tr><td>logoffDateTime</td><td>datetime</td><td>last logoff time of the member</td></tr><tr><td>locationID</td><td>long</td><td>the locationID of the member (station or solarsystem)</td></tr><tr><td>location</td><td>string</td><td>the location name of the member (station or solarsystem)</td></tr><tr><td>shipTypeID</td><td>int</td><td>the members current ships's typeID</td></tr><tr><td>shipType</td><td>string</td><td>the members current ships's type name</td></tr><tr><td>roles</td><td>long</td><td>the roles a member has</td></tr><tr><td>grantableRoles</td><td>long</td><td>the grantable roles a member has</td></tr></tbody></table></div>
+</section>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="corp_membersecuritylog.html">&larr; MemberSecurityLog</a><a class="next" href="../../sso/nonbrowserapps.html">Non-Browser Apps &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/corporation/corp_membertracking.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/corporation/corp_membertracking.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20160829135205/http://eveonline-third-party-documentation.readthedocs.io/en/latest/xmlapi/corporation/corp_membertracking.html">2016-08-29</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#sample-response">Sample Response</a><ul><li><a href="#limited-response">(Limited response)</a></li></ul></li><li><a href="#sample-response">Sample Response</a><ul><li><a href="#extended-response">(Extended response)</a></li></ul></li><li><a href="#result-data">Result Data</a><ul><li><a href="#limited-response">(Limited response)</a></li></ul></li><li><a href="#result-data">Result Data</a><ul><li><a href="#extended-response">(Extended response)</a></li></ul></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../../_assets/search-index.js"></script>
+<script src="../../_assets/site.js"></script>
+</body>
+</html>

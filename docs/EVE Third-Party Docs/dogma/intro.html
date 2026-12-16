@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Introduction | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_assets/theme.css">
+<link rel="stylesheet" href="../_assets/docs.css">
+</head>
+<body data-root="../">
+<nav>
+  <a class="nav-corp" href="../../../index.html">
+    <img src="../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../reference/index.html">Guidelines and References</a></li><li><a href="../formulas/index.html">Formulas</a></li><li><a href="../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../crest/index.html">CREST</a></summary><ul><li><a href="../crest/intro.html">Introduction</a></li><li><a href="../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../xmlapi/index.html">XML API</a></li><li><a href="../sde/index.html">Static Data Export</a></li><li><a href="index.html">Dogma</a></li><li><a href="../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../xmlapi/account/index.html">Account</a></li><li><a href="../xmlapi/character/char_accountbalance.html">AccountBalance</a></li><li><a href="../xmlapi/corporation/corp_accountbalance.html">AccountBalance</a></li><li><a href="../xmlapi/account/account_accountstatus.html">AccountStatus</a></li><li><a href="../sde/mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../xmlapi/eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="../xmlapi/api/index.html">API</a></li><li><a href="../xmlapi/walking.html">API Walking</a></li><li><a href="../xmlapi/account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="../xmlapi/character/char_assetlist.html">AssetList</a></li><li><a href="../xmlapi/corporation/corp_assetlist.html">AssetList</a></li><li><a href="../xmlapi/authentication.html">Authentication</a></li><li><a href="../sso/authentication.html">Authentication Flow</a></li><li><a href="../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="../sde/yaml/yaml_blueprints.html">Blueprints</a></li><li><a href="../xmlapi/character/char_blueprints.html">Blueprints</a></li><li><a href="../xmlapi/corporation/corp_blueprints.html">Blueprints</a></li><li><a href="../xmlapi/character/char_bookmarks.html">Bookmarks</a></li><li><a href="../xmlapi/corporation/corp_bookmarks.html">Bookmarks</a></li><li><a href="../xmlapi/caching.html">Caching</a></li><li><a href="../xmlapi/character/char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="../xmlapi/api/api_calllist.html">CallList</a></li><li><a href="../sde/yaml/yaml_certificates.html">Certificates</a></li><li><a href="../crest/character/index.html">Character</a></li><li><a href="../xmlapi/character/index.html">Character</a></li><li><a href="../xmlapi/eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../xmlapi/eve/eve_characterid.html">CharacterID</a></li><li><a href="../xmlapi/eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../xmlapi/eve/eve_charactername.html">CharacterName</a></li><li><a href="../xmlapi/account/account_characters.html">Characters</a></li><li><a href="../crest/character/char_character.html">Characters</a></li><li><a href="../xmlapi/character/char_charactersheet.html">CharacterSheet</a></li><li><a href="../xmlapi/character/char_chatchannels.html">ChatChannels</a></li><li><a href="../xmlapi/character/char_clones.html">Clones</a></li><li><a href="../formulas/combat.html">Combat</a></li><li><a href="../xmlapi/eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../sde/sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="../xmlapi/character/char_contactlist.html">ContactList</a></li><li><a href="../xmlapi/corporation/corp_contactlist.html">ContactList</a></li><li><a href="../xmlapi/character/char_contactnotifications.html">ContactNotifications</a></li><li><a href="../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="../xmlapi/corporation/corp_containerlog.html">ContainerLog</a></li><li><a href="../xmlapi/character/char_contractbids.html">ContractBids</a></li><li><a href="../xmlapi/corporation/corp_contractbids.html">ContractBids</a></li><li><a href="../xmlapi/character/char_contractitems.html">ContractItems</a></li><li><a href="../xmlapi/corporation/corp_contractitems.html">ContractItems</a></li><li><a href="../xmlapi/character/char_contracts.html">Contracts</a></li><li><a href="../xmlapi/corporation/corp_contracts.html">Contracts</a></li><li><a href="../sde/conversions.html">Conversions</a></li><li><a href="../xmlapi/corporation/index.html">Corporation</a></li><li><a href="../xmlapi/corporation/corp_corporationsheet.html">CorporationSheet</a></li><li><a href="../xmlapi/corporation/corp_customsoffices.html">CustomsOffices</a></li><li><a href="../sde/sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../reference/license.html">Developer License</a></li><li><a href="../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../xmlapi/eve/eve_errorlist.html">ErrorList</a></li><li><a href="../esi/index.html">ESI (EVE Swagger Interface)</a></li><li><a href="../crest/eve/index.html">Eve</a></li><li><a href="../xmlapi/eve/index.html">Eve</a></li><li><a href="../sde/yaml/yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="../sde/yaml/yaml_iconIDs.html">EVE Icons</a></li><li><a href="../sde/mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="../xmlapi/corporation/corp_facilities.html">Facilities</a></li><li><a href="../sde/mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="../xmlapi/character/char_facwarstats.html">FacWarStats</a></li><li><a href="../xmlapi/corporation/corp_facwarstats.html">FacWarStats</a></li><li><a href="../xmlapi/map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../crest/fleet/index.html">Fleet</a></li><li><a href="../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="../sde/yaml/yaml_groupIDs.html">Groups</a></li><li><a href="../reference/guidelines.html">Guidelines</a></li><li><a href="../index.html">Home</a></li><li><a href="../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../sde/mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="../xmlapi/character/char_industryjobs.html">IndustryJobs</a></li><li><a href="../xmlapi/corporation/corp_industryjobs.html">IndustryJobs</a></li><li><a href="../xmlapi/corporation/corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../xmlapi/character/char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="intro.html" class="current" aria-current="page">Introduction</a></li><li><a href="../imageserver/intro.html">Introduction</a></li><li><a href="../sde/intro.html">Introduction</a></li><li><a href="../sso/intro.html">Introduction</a></li><li><a href="../xmlapi/intro.html">Introduction</a></li><li><a href="../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../sde/mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="../sde/yaml/yaml_typeIDs.html">Inventory Types File (YAML)</a></li><li><a href="../sde/mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../xmlapi/map/map_jumps.html">Jumps</a></li><li><a href="../xmlapi/character/char_killlog.html">KillLog</a></li><li><a href="../xmlapi/character/char_killmails.html">KillMails</a></li><li><a href="../xmlapi/corporation/corp_killmails.html">KillMails</a></li><li><a href="../xmlapi/map/map_kills.html">Kills</a></li><li><a href="../crest/character/char_location.html">Location</a></li><li><a href="../xmlapi/character/char_locations.html">Locations</a></li><li><a href="../xmlapi/corporation/corp_locations.html">Locations</a></li><li><a href="../xmlapi/character/char_mailbodies.html">MailBodies</a></li><li><a href="../xmlapi/character/char_mailinglists.html">MailingLists</a></li><li><a href="../xmlapi/character/char_mailmessages.html">MailMessages</a></li><li><a href="../crest/map/index.html">Map</a></li><li><a href="../xmlapi/map/index.html">Map</a></li><li><a href="../crest/eve/eve_market.html">Market</a></li><li><a href="../xmlapi/character/char_marketorders.html">MarketOrders</a></li><li><a href="../xmlapi/corporation/corp_marketorders.html">MarketOrders</a></li><li><a href="../xmlapi/character/char_medals.html">Medals</a></li><li><a href="../xmlapi/corporation/corp_medals.html">Medals</a></li><li><a href="../xmlapi/corporation/corp_membermedals.html">MemberMedals</a></li><li><a href="../xmlapi/corporation/corp_membersecurity.html">MemberSecurity</a></li><li><a href="../xmlapi/corporation/corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="../xmlapi/corporation/corp_membertracking.html">MemberTracking</a></li><li><a href="../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="../xmlapi/character/char_notificationtexts.html">Notification Texts</a></li><li><a href="../xmlapi/character/char_notifications.html">Notifications</a></li><li><a href="../sde/mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../crest/character/char_contract.html">Open Contract</a></li><li><a href="../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="../xmlapi/corporation/corp_outpostlist.html">OutpostList</a></li><li><a href="../xmlapi/corporation/corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../sde/mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="../xmlapi/character/char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="../xmlapi/character/char_planetarylinks.html">Planetary Links</a></li><li><a href="../xmlapi/character/char_planetarypins.html">Planetary Pins</a></li><li><a href="../xmlapi/character/char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../reference/reference.html">Quick Reference</a></li><li><a href="../crest/eve/eve_races.html">Races</a></li><li><a href="../xmlapi/ratelimits.html">Rate Limits</a></li><li><a href="../crest/rate_limits.html">Rate Limits</a></li><li><a href="../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../xmlapi/eve/eve_reftypes.html">RefTypes</a></li><li><a href="../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../sde/sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="../xmlapi/character/char_research.html">Research</a></li><li><a href="../sde/mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../xmlapi/constants.html">Response Data Constants</a></li><li><a href="../xmlapi/server/index.html">Server</a></li><li><a href="../xmlapi/server/serv_serverstatus.html">Server Status</a></li><li><a href="../xmlapi/corporation/corp_shareholders.html">Shareholders</a></li><li><a href="../sde/yaml/yaml_skins.html">Ship Skins</a></li><li><a href="../xmlapi/character/char_skillintraining.html">Skill In Training</a></li><li><a href="../xmlapi/character/char_skillqueue.html">Skill Queue</a></li><li><a href="../formulas/skillpoints.html">Skillpoints</a></li><li><a href="../xmlapi/character/char_skills.html">Skills</a></li><li><a href="../sde/yaml/yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="../sde/yaml/yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../sde/sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../xmlapi/map/map_sovereignty.html">Sovereignty</a></li><li><a href="../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../sde/sqlite/index.html">SQLite Database File</a></li><li><a href="../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="../xmlapi/corporation/corp_standings.html">Standings</a></li><li><a href="../xmlapi/character/char_standings.html">Standings (NPC)</a></li><li><a href="../xmlapi/corporation/corp_starbaselist.html">Starbase List</a></li><li><a href="../xmlapi/corporation/corp_starbasedetail.html">StarbaseDetail</a></li><li><a href="../crest/map/map_stargates.html">Stargate</a></li><li><a href="../crest/map/map_stations.html">Station</a></li><li><a href="../sde/mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../crest/eve/eve_time.html">Time</a></li><li><a href="../sde/tips.html">Tips</a></li><li><a href="../xmlapi/corporation/corp_titles.html">Titles</a></li><li><a href="../sde/yaml/yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../xmlapi/eve/eve_typename.html">TypeName</a></li><li><a href="../crest/eve/eve_types.html">Types and Type</a></li><li><a href="../xmlapi/character/char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="../xmlapi/character/char_walletjournal.html">WalletJournal</a></li><li><a href="../xmlapi/corporation/corp_walletjournal.html">WalletJournal</a></li><li><a href="../xmlapi/character/char_wallettransactions.html">WalletTransactions</a></li><li><a href="../xmlapi/corporation/corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="../sde/yaml/index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="introduction"><h1>Introduction <a class="anchor" href="#introduction" aria-label="Link to this section">&para;</a></h1>
+<p>In this document, I will (try to) explain how the Dogma system works for EVE Online for the purposes of fit calculations. I will be using fitting calculation engine EOS to reference things that are not published by CCP, namely <code>operandID</code>s and their meaning, as well as the operators. These references can be found as constants in the EOS project: <a href="https://github.com/DarkFenX/Eos/blob/8d8af6/const/eve.py#L214" class="ext" rel="noopener noreferrer">EVE</a> and <a href="https://github.com/DarkFenX/Eos/blob/8d8af6/const/eos.py" class="ext" rel="noopener noreferrer">EOS</a> constants. These constants may or may not be included in future documentation.</p>
+<p>Additionally, I may refer to attributes in the form of <code>attrID:attrName</code> for simplicity.</p>
+<p>Finally, I have produced a simple GUI that may be helpful when learning about Dogma expressions. Screenshots will be used in this document to visually assist with understanding the expression tree. For releases of this program, please see <a href="https://github.com/blitzmann/exp-gui/releases" class="ext" rel="noopener noreferrer">exp-gui</a>.</p>
+<section id="what-is-dogma"><h2>What is Dogma? <a class="anchor" href="#what-is-dogma" aria-label="Link to this section">&para;</a></h2>
+<p>At its core, Dogma is the system for managing all the attributes and modifying effects for the various items in EVE. Before we explain how Dogma works, we need to first understand items and effects. Items are the building blocks of EVE - everything in the game is an item. The modules that you put on your ship, the charges you load into your guns, and your ship itself. Items can also be non-physical entities such as system-wide wormhole effects or the tactical destroyer mode. Everything in EVE that has some sort of attribute attached to it is an item, and these are defined in the <code>invTypes</code> table.</p>
+<p>But having a bunch of items with attributes is useless without a way for them to affect one another. That’s where effects come in. Effects are the building blocks of items and are what actually make an item do something. Suppose you fit a Webifier to your ship. When it’s active, it applies its <code>decreaseTargetSpeed</code> effect to the currently locked target. When it’s overloaded, it applies its <code>overloadSelfRangeBonus</code> effect to itself. Effects have a many-to-many relationship with items, where each effect may have be attached to many different items, and each item may have many different effects. Effects are defined in the <code>dgmEffects</code> table, whereas the relationship with items is defined with the <code>dgmTypeEffects</code> table.</p>
+<p>Each effect (usually) has one or more modifiers which ultimately what is used in the calculations.</p>
+<p>So now that we know what items and effects are, how do we apply one item’s effects to another item? We must create a modifier, of which each effect (usually) has one or more of, and to do this we need to know a few things (for simplicity, there are a couple points omitted):</p>
+<ol>
+<li>The source attribute</li>
+<li>The target (or location)</li>
+<li>The target attribute</li>
+<li>The operation / modifier</li>
+<li>The filter</li>
+</ol>
+<p>For example, we have a Stasis Web II and are applying it to our target. The web module itself has an attribute that determines the penalty it deals, and this attribute is <code>20:speedFactor</code> with a value of <code>-60.0</code>. This is our source attribute (the source attribute is always attached to the item that is calling the effect in question, in this case the Web II). The target attribute is <code>37:maxVelocity</code> with the target being <code>CurrentTarget</code> (which is CCP’s definition of the currently locked and selected target). It is best to note here that if we are modifying an attribute that is not on the ship itself, but on another item, this would refer to where that item might be located (eg: current ship, current target, gang members, etc). The modifier is <code>PostPercent</code>, which basically tells us to apply our source attribute as a percentage to the target attribute.</p>
+<p>The last point, the filter, is not applicable to our specific example, but is used in a lot of other effects. This is used to limit the effect to specific item groups, based on the group of the item or the required skill of the item. For example, the <code>durationBonusForGroupAfterburner</code> effect used to reduce duration of AB and MWDs (used with the Engine Thermal Shielding rigs). Instead of applying them to all our modules (which doesn’t make sense), we need to filter out modules that share the “Afterburner” group, which is all Afterburners and MWD’s.</p>
+<p>We have an enemy Retribution currently locked and selected and it has with a max velocity of 348m/s. We convert our source attribute value, <code>-60.0</code>, to a percentage modifier (defined with <code>PostPercent = val / 100 + 1</code>)<sup><a href="#footnote-1">1</a></sup> and we get <code>0.4</code>. This is then multiplied with the target attribute to get the final value of <code>348 * 0.4 = 139.2m/s</code>. And that’s how effects work.</p>
+<p>So now you know what you should be looking for. How do you get it?</p>
+</section>
+<section id="the-easy-way-modifierinfo"><h2>The Easy Way: <code>modifierInfo</code> <a class="anchor" href="#the-easy-way-modifierinfo" aria-label="Link to this section">&para;</a></h2>
+<p><strong>Note:</strong> more documentation on the various operators and functions need to be written.</p>
+<p>CCP has recently started to move in a new direction with their effects, storing the modifier data in the effects <code>modifierInfo</code> field rather than in the expression tree. This is a YAML formatted field, and typically looks like this (from the <code>shipModeMaxTargetRangePostDiv</code> effect):</p>
+<div class="code"><span class="lang">python</span><button class="copy" type="button">Copy</button><pre><code class="language-python">- domain: shipID
+  func: ItemModifier
+  modifiedAttributeID: 76
+  modifyingAttributeID: 1991
+  operator: 5</code></pre></div>
+<p>From this you can easily see the attributes that are involved. The <code>operator</code> used is 5, which is defined as PostDiv. <code>func</code> determines the kind of modification we are performing - is it simply a direct modification from attribute to attribute (like <code>ItemModifier</code>), or is there a filter that is being applied (like <code>LocationGroupModifier</code>). In this case, no filter is being applied. The <code>domain</code> tells us what our target is, in this case it’s our own ship. Please note that <code>modifierInfo</code> is relatively new, and there isn’t yet a lot of variety. For example, to my knowledge, there aren’t any projected effect (effects that are projected to something other than your own ship or character) that utilize the <code>modifierInfo</code> format, and thus this may change in the future.</p>
+</section>
+<section id="the-legacy-way-dgmexpressions"><h2>The Legacy Way: <code>dgmExpressions</code> <a class="anchor" href="#the-legacy-way-dgmexpressions" aria-label="Link to this section">&para;</a></h2>
+<p>The way CCP originally defined effects was the use of expressions. Each effect contains two references to expressions: <code>preExpression</code> and <code>postExpression</code>. The <code>preExpression</code> is used when an effect is applied (ie: a module is activated), whereas the <code>postExpression</code> is (usually) its mirror and used when the effect is removed. Expressions are stored in the <code>dgmExpressions</code> table and have a tree data structure, in which each expression can be made out of other expressions; traversing this tree and extracting the information needed to produce an actionable modifier is the ultimate goal.</p>
+<p>Here is a typical entry in dgmExpressions.</p>
+<div class="code"><span class="lang">python</span><button class="copy" type="button">Copy</button><pre><code class="language-python">"expressionGroupID": null,
+"expressionAttributeID": null, 
+"description": null, 
+"expressionValue": null, 
+"arg1": 3487, 
+"arg2": 105, 
+"expressionName": "((CurrentTarget-&gt;maxVelocity).(PostPercent)).AddItemModifier (speedFactor)", 
+"operandID": 6, 
+"expressionID": 3489, 
+"expressionTypeID": null&gt;</code></pre></div>
+<p>The important things to note here are <code>arg1</code>, <code>arg2</code>, and <code>operandID</code>. The <code>operandID</code> is the value that defines exactly what <code>arg1</code> and <code>arg2</code> is supposed to do. Usually, they are references to other expressions (like in this example), but they could also be used in comparison constructs (eg: <code>operandID = 38</code> means that it uses the argument values in the following comparison: <code>arg1 &gt; arg2</code>) or splicing multiple expressions together to form multiple modifiers (<code>operandID = 17</code>). The <code>operandID</code> is also useful in determining if you have workable data. For example, <code>operandID = 22</code> defines this expression as pointing to an attribute, and to find the attribute ID in the <code>expressionAttributeID</code> field. As another example, <code>operandID = 24</code> tells us that current expression defines the target which is found in the <code>expressionValue</code> field.</p>
+<p>Unfortunately, CCP does not publish the information on what operand does what, but you can get this data from the <a href="https://gist.github.com/TomNeyland/0d695c40adae30c3a62f" class="ext" rel="noopener noreferrer">client cache</a>. You can also reference player-made documentation such as the EOS EVE constants that I referred at the beginning of this document which may be more helpful/insightful.</p>
+<p>So now that you know what the three main fields do, what about the other ones? All the <code>expression*ID</code> fields have information that can be used in the final modifier, whether it be an attribute, target, or even a filter (for example, some effects are defined as being applied to only items under a certain group).</p>
+<p><code>expressionName</code> is basically an overview of what you could expect to find when you traverse the expression tree. It’s a compilation of all the other expressions that are attached to the current one.</p>
+<section id="traversing-the-expression-tree-stasis-webifier-ii"><h3>Traversing the Expression Tree: Stasis Webifier II <a class="anchor" href="#traversing-the-expression-tree-stasis-webifier-ii" aria-label="Link to this section">&para;</a></h3>
+<p>Let’s start back at our <code>decreaseTargetSpeed</code> effect, which has a <code>preExpression</code> of <code>3489</code> and a <code>postExpression</code> of <code>3491</code>. As they are both practically the same, we’ll focus on the <code>preExpression</code> for now. We will call this our root tree. Under the root tree of most expressions, the arguments will always reference other expressions - again, you will need to check the <code>operandID</code> to determine this. If this is an actionable operand (one that begins to define a modifier rather than a logic construct), <code>arg2</code> is always going be an expression that defines the source attribute, while <code>arg1</code> will eventually define everything else.</p>
+<p>We start by loading both arguments and look at the data we obtain:</p>
+<p><img src="https://web.archive.org/web/20160907192706im_/http://eveonline-third-party-documentation.readthedocs.io/en/latest/_images/gpbmQZj.png" alt="" loading="lazy"></p>
+<p>We can see that <code>root.arg2.operandID = 22</code>, which designates that this expression is defining an attribute. You can see the attribute ID is <code>20</code> and the name is <code>speedFactor</code>. Again, <code>arg2</code> of an actionable root tree <strong>always</strong> defines the source attribute, so already we have 1 piece of critical information.</p>
+<p><code>arg1</code> is left to define everything else. <code>root.arg1.operandID = 31</code> designates this expression as one that joins the operator and target definitions. Being a joiner expression, we can safely load more expressions into <code>arg1</code> and <code>arg2</code>, using their values as the <code>expressionID</code>. Loading that data up shows:</p>
+<p><img src="https://web.archive.org/web/20160907192706im_/http://eveonline-third-party-documentation.readthedocs.io/en/latest/_images/zIh0IAN.png" alt="" loading="lazy"></p>
+<p>In the above image, I collapsed <code>root.arg2</code> and have expanded both arguments in <code>root.arg1</code>. Be very careful - it’s easy to get lost in the tree. Looking at <code>root.arg1.arg1.operandID = 21</code>, which defines the operator of the effect in the <code>expressionValue</code> field; <code>PostPercent</code> in this case. So now we have both the source attribute and the operator of the effect.</p>
+<p><code>root.arg1.arg2.operandID = 12</code>, which defines the expression as joining the target and the target item - our last two data points needed for this effect. Again, load the next two expressions using the values in the arguments as the <code>expressionID</code></p>
+<p><img src="https://web.archive.org/web/20160907192706im_/http://eveonline-third-party-documentation.readthedocs.io/en/latest/_images/D6348kV.png" alt="" loading="lazy"></p>
+<p>Again, I’ve collapsed the arguments that have already been used, and expanded the two new ones. Immediately you can see that the tree ends here, as there are no more arguments.</p>
+<p><code>root.arg1.arg2.arg1.operandID = 24</code> which defines the expression as carrying the target information in <code>expressionValue</code>, in this case <code>Target</code>. This is CCP’s definition of the currently locked and selected target. The only thing that is left is the target attribute that we are modifying...</p>
+<p><code>root.arg1.arg2.arg2.operandID = 22</code> defines the expression as an attribute, the ID of which is in <code>expressionAttributeID</code>, in this case <code>37:maxVelocity</code>. You may be wondering how we know this is the target attribute and not another attribute that might be used in the expression. The answer to this would be the parent expression, whose operand defines it as joining the target and target attribute.</p>
+<p>And that’s it! We have traversed the <code>preExpression</code> tree and compiled a list of the needed information:</p>
+<ol>
+<li>The source attribute: <code>20:speedFactor</code></li>
+<li>The target: <code>Target</code></li>
+<li>The target attribute: <code>37:maxVelocity</code></li>
+<li>The operation / modifier: <code>PostPercent</code></li>
+</ol>
+</section>
+<section id="traversing-the-expression-tree-shield-boost-amplifier-ii"><h3>Traversing the Expression Tree: Shield Boost Amplifier II <a class="anchor" href="#traversing-the-expression-tree-shield-boost-amplifier-ii" aria-label="Link to this section">&para;</a></h3>
+<p>This example will utilize the <code>shieldBoostAmplifier</code> effect to demonstrate filters and hopefully clarify what we mean by “actionable” expression, as the previous example was a little vague.</p>
+<p><img src="https://web.archive.org/web/20160907192706im_/http://eveonline-third-party-documentation.readthedocs.io/en/latest/_images/lGBCZ8v.png" alt="" loading="lazy"></p>
+<p>From here we can see that <code>root.operandID = 17</code>, which is defined as a splice. A splice basically chains multiple modifiers together; a way to express different modifiers with one effect. Consider a scenario when you want to attach more than one modifier to an effect. The Damage Control module comes to mind. It has 11 splice expressions, which total 12 modifiers (one modifier for each resist for each tank type). This is also not an “actionable” expression, as we are not yet collecting the data needed to create the modifier. As such, <code>arg2</code> does not point to source attribute, but rather to an entirely new expression tree. The same goes for <code>arg1</code>. While the use of the arguments is up to the operand being used, in this specific situation, both <code>arg1</code> and <code>arg2</code> should be treated as root expressions and evaluated as such. If we expand <code>arg1</code> we see that the <code>root.arg1.operandIS = 9</code>, which is defined as applying some attribute to an item by using a skill filter.</p>
+<p><img src="https://web.archive.org/web/20160907192706im_/http://eveonline-third-party-documentation.readthedocs.io/en/latest/_images/Ewnklcx.png" alt="" loading="lazy"></p>
+<p>From here we take the same process as with the previous example. As such, I will only summarize: <code>root.arg1.arg2</code> will define the source attribute. <code>root.arg1.arg1</code> expands to define the operation (<code>root.arg1.arg1.arg1</code>) and target (<code>root.arg1.arg1.arg2</code>)</p>
+<p>In the target expression, <code>root.arg1.arg1.arg2.arg2</code> defines the target attribute, and <code>root.arg1.arg1.arg2.arg1</code> defines the target itself. Here’s where we get some new information.</p>
+<p><img src="https://web.archive.org/web/20160907192706im_/http://eveonline-third-party-documentation.readthedocs.io/en/latest/_images/N34Ol0r.png" alt="" loading="lazy"></p>
+<p>You can see that we have a new operand: <code>root.arg1.arg1.arg2.arg1.operandID = 49</code> defines this expression as joining a target (<code>arg1</code>) and skill requirement definitions (<code>arg2</code>). These two definitions tell us to look at the modules of our own ship (target: <code>CurrentShip</code>) and apply the effect to modules requiring the skill <code>Capital Shield Operation</code>.</p>
+<p>But, we all know that Shield Boost Amplifier II doesn’t just work on Capital Shield Boosters. This is why we have a splice: <code>root.arg2</code> defines the same modifier with a different skill: Shield Operation, which would apply the effect to all other shield boosters in the game.</p>
+<ul>
+<li><p>Modifier 1</p>
+<ol>
+<li>The source attribute: <code>548:shieldBoostMultiplier</code></li>
+<li>The target: <code>Ship</code></li>
+<li>The target attribute: <code>68:shieldBonus</code></li>
+<li>The operation / modifier: <code>PostPercent</code></li>
+<li>Filter: Skill - <code>21802:Capital Shield Operation</code></li>
+</ol></li>
+<li><p>Modifier 2.</p>
+<ol>
+<li>The source attribute: <code>548:shieldBoostMultiplier</code></li>
+<li>The target: <code>Ship</code></li>
+<li>The target attribute: <code>68:shieldBonus</code></li>
+<li>The operation / modifier: <code>PostPercent</code></li>
+<li>Filter: Skill - <code>3416:Shield Operation</code></li>
+</ol></li>
+</ul>
+</section>
+</section>
+<section id="using-modifier-data"><h2>Using Modifier Data <a class="anchor" href="#using-modifier-data" aria-label="Link to this section">&para;</a></h2>
+<p>One you extract the modifier information from the expression tree, you can use it in your dogma calculations. EOS, for example, only used the compiled modifier information in its calculations. Once it’s made its modifier database, it never touches the expression trees again. Ultimately it’s up to the developer of the application to decide what they wish to do with the information.</p>
+<p>This was a simple example. There are more complicated effects than discussed here. It’s important to remember that the <code>operandID</code>is the key to determining what exactly an expression is trying to portray.</p>
+</section>
+<section id="caveats"><h2>Caveats <a class="anchor" href="#caveats" aria-label="Link to this section">&para;</a></h2>
+<p>There are a few “gotchas” when it comes to expression tree building. There are a few group filters that seem to be <a href="https://paste.debian.net/plain/297395" class="ext" rel="noopener noreferrer">misrepresented</a>. Also, <code>preExpressions</code> and <code>postExpressions</code> do not always mirror each other, notably for stateful modules (modules that modify the state of your ship in game rather than an attribute, such as armor repairers which modify the amount of armor damage you have, not the amount of armor you have).</p>
+<p>However, these examples should be enough to jump start your development, expansion to the articles are always welcomed.</p>
+</section>
+<section id="resources"><h2>Resources <a class="anchor" href="#resources" aria-label="Link to this section">&para;</a></h2>
+<ol>
+<li><a href="https://github.com/DarkFenX/Eos/blob/8d8af6/const/eve.py#L214" class="ext" rel="noopener noreferrer">EOS - EVE constants</a> Has a lot of information on <code>operandID</code>s as well as effect categories</li>
+<li><a href="https://github.com/DarkFenX/Eos/blob/8d8af6/const/eos.py" class="ext" rel="noopener noreferrer">EOS - EOS constants</a> EOS-specific constants, however they provide a little more context for things like domains (the target of the effect).</li>
+<li><a href="https://github.com/DarkFenX/Eos/blob/8d8af6/data/cache_generator/modifier_builder/expression_tree/etree2actions.py#L107" class="ext" rel="noopener noreferrer">EOS - Cache Generator logic</a> This is a great resource for figuring out how this information may be applied programatically. It’s complex, but fairly easy to follow.</li>
+<li><a href="https://gist.github.com/TomNeyland/0d695c40adae30c3a62f" class="ext" rel="noopener noreferrer">dgmOperands</a>: JSON file that defines <code>dgmOperands</code> table from the EVE client cache.</li>
+</ol>
+<hr>
+<section id="footnotes"><h3>Footnotes <a class="anchor" href="#footnotes" aria-label="Link to this section">&para;</a></h3>
+<p><sup><a href="#footnote-1-return">1</a></sup> Arithmetic for the various operations can be found <a href="https://github.com/DarkFenX/Eos/blob/8d8af6/fit/attribute_calculator/map.py" class="ext" rel="noopener noreferrer">here</a></p>
+</section>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="../crest/eve/eve_insuranceprices.html">&larr; Insurance prices</a><a class="next" href="../imageserver/intro.html">Introduction &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/dogma/intro.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/dogma/intro.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20160907192706/http://eveonline-third-party-documentation.readthedocs.io/en/latest/dogma/intro.html">2016-09-07</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#what-is-dogma">What is Dogma?</a></li><li><a href="#the-easy-way-modifierinfo">The Easy Way: modifierInfo</a></li><li><a href="#the-legacy-way-dgmexpressions">The Legacy Way: dgmExpressions</a><ul><li><a href="#traversing-the-expression-tree-stasis-webifier-ii">Traversing the Expression Tree: Stasis Webifier II</a></li><li><a href="#traversing-the-expression-tree-shield-boost-amplifier-ii">Traversing the Expression Tree: Shield Boost Amplifier II</a></li></ul></li><li><a href="#using-modifier-data">Using Modifier Data</a></li><li><a href="#caveats">Caveats</a></li><li><a href="#resources">Resources</a><ul><li><a href="#footnotes">Footnotes</a></li></ul></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../_assets/search-index.js"></script>
+<script src="../_assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESI (EVE Swagger Interface) | EVE Third-Party Docs | Project Phoenix</title>
+<link rel="icon" type="image/x-icon" href="../../../assets/images/favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../_assets/theme.css">
+<link rel="stylesheet" href="../_assets/docs.css">
+</head>
+<body data-root="../">
+<nav>
+  <a class="nav-corp" href="../../../index.html">
+    <img src="../../../assets/images/app-icon.png" alt="" width="24" height="24" style="object-fit:contain">
+    <div>
+      <div class="nav-corp-name">Project Phoenix</div>
+      <div class="nav-corp-sub">DUST 514 Revival</div>
+    </div>
+  </a>
+  <button class="nav-hamburger" id="navToggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-tabs" id="navTabs">
+    <a class="nav-tab" href="../../../api-explorer.html">API Explorer</a>
+    <a class="nav-tab" href="../../../download.html">Download</a>
+    <a class="nav-tab" href="../../../resources.html">Resources</a>
+  
+    <a class="nav-tab active" href="../index.html">Docs</a>
+  </div>
+  <div class="nav-status">
+    <div class="nav-status-item"><img src="../../../assets/images/status-online.png" alt="" width="14" height="14">Cluster Online</div>
+  </div>
+</nav>
+<main class="docs section-wrap">
+<div id="results" hidden></div>
+<div class="docs-grid">
+<div class="sidebar" role="navigation" aria-label="Documentation navigation">
+<input id="q" type="search" placeholder="Search&hellip; ( / )" autocomplete="off">
+<ul><li><a href="../reference/index.html">Guidelines and References</a></li><li><a href="../formulas/index.html">Formulas</a></li><li><a href="../sso/index.html">Single Sign-On (SS0)</a></li><li><details><summary><a href="../crest/index.html">CREST</a></summary><ul><li><a href="../crest/intro.html">Introduction</a></li><li><a href="../crest/authentication.html">Authentication and Scopes</a></li><li><a href="../crest/versioning.html">Versioning</a></li></ul></details></li><li><a href="../xmlapi/index.html">XML API</a></li><li><a href="../sde/index.html">Static Data Export</a></li><li><a href="../dogma/index.html">Dogma</a></li><li><a href="../imageserver/index.html">Image Server</a></li><li><details open><summary>Other pages</summary><ul><li><a href="../xmlapi/account/index.html">Account</a></li><li><a href="../xmlapi/character/char_accountbalance.html">AccountBalance</a></li><li><a href="../xmlapi/corporation/corp_accountbalance.html">AccountBalance</a></li><li><a href="../xmlapi/account/account_accountstatus.html">AccountStatus</a></li><li><a href="../sde/mssql/mssql_agtAgents.html">Agents Table (MSSQL)</a></li><li><a href="../xmlapi/eve/eve_alliancelist.html">AllianceList</a></li><li><a href="../crest/eve/eve_alliances.html">Alliances and Alliance</a></li><li><a href="../xmlapi/api/index.html">API</a></li><li><a href="../xmlapi/walking.html">API Walking</a></li><li><a href="../xmlapi/account/account_apikeyinfo.html">APIKeyInfo</a></li><li><a href="../xmlapi/character/char_assetlist.html">AssetList</a></li><li><a href="../xmlapi/corporation/corp_assetlist.html">AssetList</a></li><li><a href="../xmlapi/authentication.html">Authentication</a></li><li><a href="../sso/authentication.html">Authentication Flow</a></li><li><a href="../crest/eve/eve_bloodlines.html">Bloodlines</a></li><li><a href="../sde/yaml/yaml_blueprints.html">Blueprints</a></li><li><a href="../xmlapi/character/char_blueprints.html">Blueprints</a></li><li><a href="../xmlapi/corporation/corp_blueprints.html">Blueprints</a></li><li><a href="../xmlapi/character/char_bookmarks.html">Bookmarks</a></li><li><a href="../xmlapi/corporation/corp_bookmarks.html">Bookmarks</a></li><li><a href="../xmlapi/caching.html">Caching</a></li><li><a href="../xmlapi/character/char_calendareventattendees.html">CalendarEventAttendees</a></li><li><a href="../xmlapi/api/api_calllist.html">CallList</a></li><li><a href="../sde/yaml/yaml_certificates.html">Certificates</a></li><li><a href="../crest/character/index.html">Character</a></li><li><a href="../xmlapi/character/index.html">Character</a></li><li><a href="../xmlapi/eve/eve_characteraffiliation.html">CharacterAffiliation</a></li><li><a href="../xmlapi/eve/eve_characterid.html">CharacterID</a></li><li><a href="../xmlapi/eve/eve_characterinfo.html">CharacterInfo</a></li><li><a href="../xmlapi/eve/eve_charactername.html">CharacterName</a></li><li><a href="../xmlapi/account/account_characters.html">Characters</a></li><li><a href="../crest/character/char_character.html">Characters</a></li><li><a href="../xmlapi/character/char_charactersheet.html">CharacterSheet</a></li><li><a href="../xmlapi/character/char_chatchannels.html">ChatChannels</a></li><li><a href="../xmlapi/character/char_clones.html">Clones</a></li><li><a href="../formulas/combat.html">Combat</a></li><li><a href="../xmlapi/eve/eve_conquerablestationlist.html">ConquerableStationList</a></li><li><a href="../crest/map/map_constellations.html">Constellations and Constellation</a></li><li><a href="../sde/sqlite/sqlite_mapConstellations.html">Constellations Table (SQLite)</a></li><li><a href="../xmlapi/character/char_contactlist.html">ContactList</a></li><li><a href="../xmlapi/corporation/corp_contactlist.html">ContactList</a></li><li><a href="../xmlapi/character/char_contactnotifications.html">ContactNotifications</a></li><li><a href="../crest/character/char_contacts.html">Contacts and Contact</a></li><li><a href="../xmlapi/corporation/corp_containerlog.html">ContainerLog</a></li><li><a href="../xmlapi/character/char_contractbids.html">ContractBids</a></li><li><a href="../xmlapi/corporation/corp_contractbids.html">ContractBids</a></li><li><a href="../xmlapi/character/char_contractitems.html">ContractItems</a></li><li><a href="../xmlapi/corporation/corp_contractitems.html">ContractItems</a></li><li><a href="../xmlapi/character/char_contracts.html">Contracts</a></li><li><a href="../xmlapi/corporation/corp_contracts.html">Contracts</a></li><li><a href="../sde/conversions.html">Conversions</a></li><li><a href="../xmlapi/corporation/index.html">Corporation</a></li><li><a href="../xmlapi/corporation/corp_corporationsheet.html">CorporationSheet</a></li><li><a href="../xmlapi/corporation/corp_customsoffices.html">CustomsOffices</a></li><li><a href="../sde/sqlite/sqlite_mapDenormalize.html">Denormalize Table (SQLite)</a></li><li><a href="../reference/license.html">Developer License</a></li><li><a href="../crest/eve/eve_dogmaAttributes.html">Dogma Attributes and Attribute</a></li><li><a href="../crest/eve/eve_dogmaEffects.html">Dogma Effects and Effect</a></li><li><a href="../xmlapi/eve/eve_errorlist.html">ErrorList</a></li><li><a href="index.html" class="current" aria-current="page">ESI (EVE Swagger Interface)</a></li><li><a href="../crest/eve/index.html">Eve</a></li><li><a href="../xmlapi/eve/index.html">Eve</a></li><li><a href="../sde/yaml/yaml_graphicIDs.html">EVE Graphics</a></li><li><a href="../sde/yaml/yaml_iconIDs.html">EVE Icons</a></li><li><a href="../sde/mssql/mssql_eveUnits.html">EVE Units Table (MSSQL)</a></li><li><a href="../xmlapi/corporation/corp_facilities.html">Facilities</a></li><li><a href="../sde/mssql/mssql_chrFactions.html">Factions Table (MSSQL)</a></li><li><a href="../xmlapi/character/char_facwarstats.html">FacWarStats</a></li><li><a href="../xmlapi/corporation/corp_facwarstats.html">FacWarStats</a></li><li><a href="../xmlapi/map/map_facwarsystems.html">FacWarSystems</a></li><li><a href="../crest/character/char_fittings.html">Fittings and Fitting</a></li><li><a href="../crest/fleet/index.html">Fleet</a></li><li><a href="../crest/fleet/fleet_fleet.html">Fleet</a></li><li><a href="../crest/fleet/fleet_members.html">Fleet Members</a></li><li><a href="../crest/fleet/fleet_squads.html">Fleet Squads</a></li><li><a href="../crest/fleet/fleet_wings.html">Fleet Wings</a></li><li><a href="../sde/yaml/yaml_groupIDs.html">Groups</a></li><li><a href="../reference/guidelines.html">Guidelines</a></li><li><a href="../index.html">Home</a></li><li><a href="../crest/eve/eve_incursions.html">Incursions</a></li><li><a href="../sde/mssql/mssql_ramActivities.html">Industry Activities Table (MSSQL)</a></li><li><a href="../crest/eve/eve_industryFacilities.html">Industry Facilities and Facility</a></li><li><a href="../xmlapi/character/char_industryjobs.html">IndustryJobs</a></li><li><a href="../xmlapi/corporation/corp_industryjobs.html">IndustryJobs</a></li><li><a href="../xmlapi/corporation/corp_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../xmlapi/character/char_industryjobshistory.html">IndustryJobsHistory</a></li><li><a href="../crest/eve/eve_insuranceprices.html">Insurance prices</a></li><li><a href="../dogma/intro.html">Introduction</a></li><li><a href="../imageserver/intro.html">Introduction</a></li><li><a href="../sde/intro.html">Introduction</a></li><li><a href="../sso/intro.html">Introduction</a></li><li><a href="../xmlapi/intro.html">Introduction</a></li><li><a href="../crest/eve/eve_inventory.html">Inventory</a></li><li><a href="../sde/mssql/mssql_invFlags.html">Inventory Flags Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invItems.html">Inventory Items Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invMetaTypes.html">Inventory Meta Types Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invNames.html">Inventory Name Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invPositions.html">Inventory Positions Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invTypeMaterials.html">Inventory Type Materials Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_invTypeReactions.html">Inventory Type Reactions Table (MSSQL)</a></li><li><a href="../sde/yaml/yaml_typeIDs.html">Inventory Types File (YAML)</a></li><li><a href="../sde/mssql/mssql_invUniqueNames.html">Inventory Unique Names Table (MSSQL)</a></li><li><a href="../xmlapi/map/map_jumps.html">Jumps</a></li><li><a href="../xmlapi/character/char_killlog.html">KillLog</a></li><li><a href="../xmlapi/character/char_killmails.html">KillMails</a></li><li><a href="../xmlapi/corporation/corp_killmails.html">KillMails</a></li><li><a href="../xmlapi/map/map_kills.html">Kills</a></li><li><a href="../crest/character/char_location.html">Location</a></li><li><a href="../xmlapi/character/char_locations.html">Locations</a></li><li><a href="../xmlapi/corporation/corp_locations.html">Locations</a></li><li><a href="../xmlapi/character/char_mailbodies.html">MailBodies</a></li><li><a href="../xmlapi/character/char_mailinglists.html">MailingLists</a></li><li><a href="../xmlapi/character/char_mailmessages.html">MailMessages</a></li><li><a href="../crest/map/index.html">Map</a></li><li><a href="../xmlapi/map/index.html">Map</a></li><li><a href="../crest/eve/eve_market.html">Market</a></li><li><a href="../xmlapi/character/char_marketorders.html">MarketOrders</a></li><li><a href="../xmlapi/corporation/corp_marketorders.html">MarketOrders</a></li><li><a href="../xmlapi/character/char_medals.html">Medals</a></li><li><a href="../xmlapi/corporation/corp_medals.html">Medals</a></li><li><a href="../xmlapi/corporation/corp_membermedals.html">MemberMedals</a></li><li><a href="../xmlapi/corporation/corp_membersecurity.html">MemberSecurity</a></li><li><a href="../xmlapi/corporation/corp_membersecuritylog.html">MemberSecurityLog</a></li><li><a href="../xmlapi/corporation/corp_membertracking.html">MemberTracking</a></li><li><a href="../sso/nonbrowserapps.html">Non-Browser Apps</a></li><li><a href="../xmlapi/character/char_notificationtexts.html">Notification Texts</a></li><li><a href="../xmlapi/character/char_notifications.html">Notifications</a></li><li><a href="../sde/mssql/mssql_crpNPCCorporations.html">NPC Corporations Table (MSSQL)</a></li><li><a href="../crest/numeric_strings.html">Numeric Strings</a></li><li><a href="../sso/obtaincharacterid.html">Obtaining Character ID</a></li><li><a href="../crest/character/char_contract.html">Open Contract</a></li><li><a href="../crest/character/char_marketDetails.html">Open Market Details</a></li><li><a href="../crest/character/char_openWindow.html">Open Window</a></li><li><a href="../crest/character/char_opportunities.html">Opportunities</a></li><li><a href="../crest/eve/eve_opportunities.html">Opportunities Tasks and Opportunities Groups</a></li><li><a href="../xmlapi/corporation/corp_outpostlist.html">OutpostList</a></li><li><a href="../xmlapi/corporation/corp_outpostservicedetail.html">OutpostServiceDetail</a></li><li><a href="../sde/mssql/mssql_planetSchematics.html">Planet Schematics Table (MSSQL)</a></li><li><a href="../xmlapi/character/char_planetarycolonies.html">Planetary Colonies</a></li><li><a href="../xmlapi/character/char_planetarylinks.html">Planetary Links</a></li><li><a href="../xmlapi/character/char_planetarypins.html">Planetary Pins</a></li><li><a href="../xmlapi/character/char_planetaryroutes.html">Planetary Routes</a></li><li><a href="../crest/map/map_planets.html">Planets and Planet</a></li><li><a href="../reference/reference.html">Quick Reference</a></li><li><a href="../crest/eve/eve_races.html">Races</a></li><li><a href="../xmlapi/ratelimits.html">Rate Limits</a></li><li><a href="../crest/rate_limits.html">Rate Limits</a></li><li><a href="../sso/refreshtokens.html">Refresh Tokens</a></li><li><a href="../xmlapi/eve/eve_reftypes.html">RefTypes</a></li><li><a href="../crest/map/map_regions.html">Regions and Region</a></li><li><a href="../sde/sqlite/sqlite_mapRegions.html">Regions Table (SQLite)</a></li><li><a href="../xmlapi/character/char_research.html">Research</a></li><li><a href="../sde/mssql/mssql_agtResearchAgents.html">Research Agents Table (MSSQL)</a></li><li><a href="../xmlapi/constants.html">Response Data Constants</a></li><li><a href="../xmlapi/server/index.html">Server</a></li><li><a href="../xmlapi/server/serv_serverstatus.html">Server Status</a></li><li><a href="../xmlapi/corporation/corp_shareholders.html">Shareholders</a></li><li><a href="../sde/yaml/yaml_skins.html">Ship Skins</a></li><li><a href="../xmlapi/character/char_skillintraining.html">Skill In Training</a></li><li><a href="../xmlapi/character/char_skillqueue.html">Skill Queue</a></li><li><a href="../formulas/skillpoints.html">Skillpoints</a></li><li><a href="../xmlapi/character/char_skills.html">Skills</a></li><li><a href="../sde/yaml/yaml_skinLicenses.html">Skin Licenses</a></li><li><a href="../sde/yaml/yaml_skinMaterials.html">Skin Materials</a></li><li><a href="../crest/map/map_solarsystems.html">Solar Systems and Solar System</a></li><li><a href="../sde/sqlite/sqlite_mapSolarSystems.html">Solar Systems Table (SQLite)</a></li><li><a href="../xmlapi/map/map_sovereignty.html">Sovereignty</a></li><li><a href="../crest/eve/eve_sovereignty.html">Sovereignty Structures and Sovereignty Campaigns</a></li><li><a href="../sde/sqlite/index.html">SQLite Database File</a></li><li><a href="../sso/implicitflow.html">SSO For Browser Apps</a></li><li><a href="../xmlapi/corporation/corp_standings.html">Standings</a></li><li><a href="../xmlapi/character/char_standings.html">Standings (NPC)</a></li><li><a href="../xmlapi/corporation/corp_starbaselist.html">Starbase List</a></li><li><a href="../xmlapi/corporation/corp_starbasedetail.html">StarbaseDetail</a></li><li><a href="../crest/map/map_stargates.html">Stargate</a></li><li><a href="../crest/map/map_stations.html">Station</a></li><li><a href="../sde/mssql/mssql_staOperations.html">Station Operations Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_staStationTypes.html">Station Types Table (MSSQL)</a></li><li><a href="../sde/mssql/mssql_staStations.html">Stations Table (MSSQL)</a></li><li><a href="../crest/eve/eve_time.html">Time</a></li><li><a href="../sde/tips.html">Tips</a></li><li><a href="../xmlapi/corporation/corp_titles.html">Titles</a></li><li><a href="../sde/yaml/yaml_tournamentRuleSets.html">Tournament Rules</a></li><li><a href="../xmlapi/eve/eve_typename.html">TypeName</a></li><li><a href="../crest/eve/eve_types.html">Types and Type</a></li><li><a href="../xmlapi/character/char_upcomingcalendarevents.html">UpcomingCalendarEvents</a></li><li><a href="../xmlapi/character/char_walletjournal.html">WalletJournal</a></li><li><a href="../xmlapi/corporation/corp_walletjournal.html">WalletJournal</a></li><li><a href="../xmlapi/character/char_wallettransactions.html">WalletTransactions</a></li><li><a href="../xmlapi/corporation/corp_wallettransactions.html">WalletTransactions</a></li><li><a href="../formulas/warpinpoints.html">Warp-in Points</a></li><li><a href="../crest/eve/eve_wars.html">Wars and War</a></li><li><a href="../crest/character/char_waypoints.html">Waypoints</a></li><li><a href="../sde/yaml/index.html">YAML Files</a></li></ul></details></li></ul>
+</div>
+<div class="doc-panel">
+<button id="menu" class="docs-menu" type="button">&#9776; Contents</button>
+<div class="crumbs" role="navigation" aria-label="Breadcrumb"></div>
+<article>
+<section id="esi-eve-swagger-interface"><h1>ESI (EVE Swagger Interface) <a class="anchor" href="#esi-eve-swagger-interface" aria-label="Link to this section">&para;</a></h1>
+<p>The ESI API is the official RESTful API for EVE third party development. It leverages <a href="https://swagger.io/" class="ext" rel="noopener noreferrer">Swagger</a> so that documentation about the API is always up to date and not dependant on documentation websites like this one. You can find all the endpoints and try them out at <a href="https://esi.tech.ccp.is/latest/" class="ext" rel="noopener noreferrer">https://esi.tech.ccp.is/latest/</a>.</p>
+<section id="fundamentals"><h2>Fundamentals <a class="anchor" href="#fundamentals" aria-label="Link to this section">&para;</a></h2>
+<section id="multi-tenant-to-the-core"><h3>Multi-tenant to the core <a class="anchor" href="#multi-tenant-to-the-core" aria-label="Link to this section">&para;</a></h3>
+<p>ESI was designed to be a single interface to all information EVE related. As such, if ESI and the cluster agree on configuration, you can change the datasource query parameter on any route (including //swagger.json) to the server name of your choice.</p>
+<p>You will see this in the ESI UI as a select menu in the header/nav bar, and in the datasource enum in the spec itself.</p>
+<p>There are actually three ESI environments running, an esi-dev, esi-test, and the production esi. With esi-dev or esi-test and a bit of configuration (which will be replaced with tooling), EVE developers can actually query their local development server through ESI.</p>
+</section>
+<section id="authentication"><h3>Authentication <a class="anchor" href="#authentication" aria-label="Link to this section">&para;</a></h3>
+<p>Auth is still handled by <a href="../sso/index.html">SSO</a>. There are new scopes which ESI uses, you can make new developer keys (or alter your existing) to make use of the new scopes. If an ESI endpoint requires authentication, you will see a red exclamation mark on the route description in the Swagger UI. Mouse hovering over this icon will tell you what scope the endpoint requires.</p>
+<p>ESI handles redirecting your authentication header to the correct SSO for verification (depending on the datasource query string argument). SSO is not multi-tenant though, so you will need to create app keys on each SSO backend you intend to use.</p>
+</section>
+<section id="versioning"><h3>Versioning <a class="anchor" href="#versioning" aria-label="Link to this section">&para;</a></h3>
+<p>ESI itself has an API version (as defined in the spec). That version number is mostly irrelevant to API consumers (it’s the version of ESI-lib). Instead, ESI versions each route individually. This allows us to make much faster changes and avoid the awkward situation of global API versioning.</p>
+<p>As an example, let’s say you have a route /v1/hello/&lt;string&gt;/, and you want to change the path parameter to accepting an integer instead. With a traditional API, the entire APIs basePath would have to be bumped. This is obviously a little less than ideal, considering there could be hundreds of other unchanged routes.</p>
+<p>With ESI, you always (and only) get three complete APIs, /dev/, /latest/ and /legacy/. But each route is also given a numbered path, starting with /v1/. Alternate routes are mentioned in the route description (until something better comes along in the standards?).</p>
+<p>/dev/ can change at any point, changes to /latest/ will be announced. After changes are made the previous /latest/ will be available as /legacy/, until the next version bump. If you want to avoid the return schema of your request suddenly changing, you can use the versioned alternate route. In that case, prudent developers may want to create unit tests (watch for the <code>warning: 199</code> headers) to notify them when endpoints are moved to legacy.</p>
+<p>Additionally, endpoints may be deprecated. When an endpoint is deprecated, a line appears through it on the Swagger UI, and it begins returning the “warning: 299” header. This is slightly different than a <code>warning: 199</code> header, which you will receive if an endpoint was updated and there is now a newer version of it available. Deprecation is how Tech Co broadcasts an intent to delete a route. Deprecated endpoints may include a recommended alternate source or other message in the 299 warning, and you should move away from them immediately.</p>
+<p>Because endpoints are versioned individually, the concept of an overall /v1/ (or 2 or 5) API is not very relevant, and no swagger-ui is provided for these routes. Browsing the API’s capabilities should be done via /dev/, /latest/ or /legacy/. However, users who wish to indulge their curiosity may feed a /v1/swagger.json into their own Swagger UI to get an overview, if they wish.</p>
+<p>As an aside, all ESI routes end with a /. The only exceptions are the /&lt;version&gt;/swagger.json routes and routes used by the swagger-ui, which are passed through ESI.</p>
+</section>
+<section id="rate-limiting"><h3>Rate limiting <a class="anchor" href="#rate-limiting" aria-label="Link to this section">&para;</a></h3>
+<p>There are no rate limits in place, ESI relies on caching more than rate limiting.</p>
+<p>ESI returns standard caching headers if the data is cached. Applications should notice and make use of these headers (expires and last-modified) on routes where they are provided.</p>
+<p>ESI is a shared resource and projects should be optimized to have minimum consumption of unnecessary resources. In the case of long running services, consistent amounts of slow traffic are preferred to spiky, high throughput traffic.</p>
+</section>
+</section>
+<section id="important-online-resources"><h2>Important Online Resources <a class="anchor" href="#important-online-resources" aria-label="Link to this section">&para;</a></h2>
+<p>The following is a list of important online resources for ESI development.</p>
+<ul>
+<li>Watch the <a href="https://developers.eveonline.com/blog" class="ext" rel="noopener noreferrer">third party developer blog</a> for updates about ESI.</li>
+<li>Make bug or feature requests at our <a href="https://github.com/ccpgames/esi-issues" class="ext" rel="noopener noreferrer">esi-issues</a> Github page.</li>
+<li>For real time discussion about ESI join us on our #esi channel in Slack by following <a href="https://www.fuzzwork.co.uk/tweetfleet-slack-invites/" class="ext" rel="noopener noreferrer">these instructions</a>.</li>
+</ul>
+</section>
+</section>
+</article>
+<div class="pager" role="navigation" aria-label="Previous and next page"><a class="prev" href="../xmlapi/eve/eve_errorlist.html">&larr; ErrorList</a><a class="next" href="../crest/eve/index.html">Eve &rarr;</a></div>
+<div class="prov">Archived copy of <a class="ext" rel="noopener noreferrer" href="http://eveonline-third-party-documentation.readthedocs.io/en/latest/esi/index.html">http://eveonline-third-party-documentation.readthedocs.io/en/latest/esi/index.html</a> &middot; snapshot <a class="ext" rel="noopener noreferrer" href="https://web.archive.org/web/20170519114809/http://eveonline-third-party-documentation.readthedocs.io/en/latest/esi/index.html">2017-05-19</a></div>
+</div>
+<aside class="toc"><p>On this page</p><ul><li><a href="#fundamentals">Fundamentals</a><ul><li><a href="#multi-tenant-to-the-core">Multi-tenant to the core</a></li><li><a href="#authentication">Authentication</a></li><li><a href="#versioning">Versioning</a></li><li><a href="#rate-limiting">Rate limiting</a></li></ul></li><li><a href="#important-online-resources">Important Online Resources</a></li></ul></aside>
+</div>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-id">PHX // Project Phoenix — DUST 514</div>
+    <div class="footer-note">Fan project — not affiliated with or endorsed by Fenris Creations (formerly CCP Games)</div>
+    <div class="footer-links">
+      <a href="../../../api-explorer.html">API</a>
+      <button data-open="credits">Credits &amp; Attribution</button>
+      <button data-open="about">About</button>
+    </div>
+  </div>
+</footer>
+<dialog id="credits">
+  <h3>Credits &amp; Attribution</h3>
+  <p>
+CCP Content, such as Assets, Styles, Character icons and Avatars and the DUST 514
+stylized logo are the intellectual property of CCP Games.
+
+Project Phoenix is community led and maintained and is not officially endorsed or
+supported by CCP Games.
+
+For concerns about this project's IP use, please see CCP's Content Creation Terms.
+
+To follow this project please see r/projectphoenix
+
+For developer questions or concerns contact Sephcasiah on Reddit or Discord, or
+email Sephcasiah@gmail.com</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<dialog id="about">
+  <h3>About</h3>
+  <p>None</p>
+  <form method="dialog"><button class="btn">Close</button></form>
+</dialog>
+<script>
+  const toggle = document.getElementById('navToggle');
+  const tabs   = document.getElementById('navTabs');
+  toggle.addEventListener('click', () => tabs.classList.toggle('open'));
+  tabs.querySelectorAll('.nav-tab').forEach(link => {
+    link.addEventListener('click', () => tabs.classList.remove('open'));
+  });
+</script>
+<script>
+  document.querySelectorAll('[data-open]').forEach(b => b.onclick = () => document.getElementById(b.dataset.open).showModal());
+  document.querySelectorAll('.carousel').forEach(c => {
+    const cards = [...c.children], n = cards.length;
+    let front = Math.max(0, cards.findIndex(x => x.classList.contains('active')));
+    const show = i => {
+      front = (i + n) % n;
+      cards.forEach((card, k) => {
+        const a = 2 * Math.PI * (k - front) / n, d = (Math.cos(a) + 1) / 2;
+        card.style.transform = `translate(${Math.sin(a) * 60}%, ${(d - 1) * 56}px) scale(${.7 + .3 * d})`;
+        card.style.zIndex = Math.round(d * 10);
+        card.style.filter = `brightness(${.45 + .55 * d})`;
+      });
+    };
+    cards.forEach((card, k) => card.onclick = () => show(k));
+    c.previousElementSibling.querySelectorAll('button').forEach(b => b.onclick = () => show(front + Number(b.dataset.dir)));
+    c.onkeydown = e => { if (e.key === 'ArrowLeft') show(front - 1); if (e.key === 'ArrowRight') show(front + 1); };
+    show(front);
+  });
+</script>
+<script src="../_assets/search-index.js"></script>
+<script src="../_assets/site.js"></script>
+</body>
+</html>
