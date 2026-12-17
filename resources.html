@@ -56,6 +56,7 @@ footer{padding:24px;background:linear-gradient(0deg,var(--deep),transparent);fon
 .carousel-nav button{font:600 15px var(--font);color:var(--bright);background:var(--soft);border:1px solid var(--border2);border-radius:999px;padding:6px 18px;cursor:pointer}
 .footer-links button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 dialog{margin:auto;width:min(480px,92vw);padding:24px;background:var(--mid);color:var(--text);border:1px solid var(--border2);box-shadow:0 0 30px var(--glow)}dialog::backdrop{background:rgba(0,0,0,.65)}dialog p{margin:12px 0 20px}
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}main{flex:1 0 auto}
 </style>
 </head>
 <body>
@@ -81,7 +82,7 @@ dialog{margin:auto;width:min(480px,92vw);padding:24px;background:var(--mid);colo
   </div>
 </nav>
 
-<main class="section-wrap" style="padding-top:90px;min-height:80vh">
+<main class="section-wrap" style="padding-top:90px">
 <div class="section-inner">
 <h1 class="section-title">Resources</h1>
 <div class="community-grid"><div class="community-card"><div><h3>RPCS3 quickstart</h3><p>Emulator setup and system requirements.</p><a class="cc-link" href="https://rpcs3.net/quickstart">Open guide</a></div></div><div class="community-card"><div><h3>Discord</h3><p>Dev chat, testing access and bug reports.</p><a class="cc-link" href="https://discord.gg/98EdSWyWmA">Join</a></div></div><div class="community-card"><div><h3>Reddit</h3><p>News and progress updates.</p><a class="cc-link" href="https://reddit.com/r/projectphoenix">r/projectphoenix</a></div></div><div class="community-card"><div><h3>Doc Archive</h3><p>Archive of related publicly availible documents hosted in one spot for intrested parties to peruse at their leisure. </p><a class="cc-link" href="archive-index.html">Archive</a></div></div></div>
@@ -126,7 +127,7 @@ email Sephcasiah@gmail.com</p>
 </dialog>
 <dialog id="about">
   <h3>About</h3>
-  <p>None</p>
+<p>This is a Fan-lead creation of the informal group Team Phoenix. Our work behind the scenes for the entirety of this project is a love letter to this game and the devs who had a hand in making it. Cheers!</p>
   <form method="dialog"><button class="btn">Close</button></form>
 </dialog>
 <script>
