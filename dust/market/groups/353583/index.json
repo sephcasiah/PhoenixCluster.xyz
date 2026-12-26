@@ -1,0 +1,58 @@
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353583,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353583/",
+      "name": "Biotics",
+      "description": "Biotics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354425,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354425/",
+      "name": "Endurance Modifiers",
+      "description": "Endurance Modifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354425/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/"
+      }
+    },
+    {
+      "id": 354427,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354427/",
+      "name": "Speed Modifiers",
+      "description": "Speed Modifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354427/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/"
+      }
+    },
+    {
+      "id": 354429,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354429/",
+      "name": "Melee Upgrades",
+      "description": "Melee Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354429/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353588,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353588/",
+      "name": "Armor",
+      "description": "Armor",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353588/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354444,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354444/",
+      "name": "Armor Plates",
+      "description": "Armor Plates",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354444/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353588/"
+      }
+    },
+    {
+      "id": 354448,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354448/",
+      "name": "Armor Repairers",
+      "description": "Armor Repairers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354448/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353588/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,31 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351297/",
+        "id": 351297,
+        "name": "20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355741/",
+        "id": 355741,
+        "name": "'Grimoire' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368543/",
+        "id": 368543,
+        "name": "'Quafe' 20GJ Blaster"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

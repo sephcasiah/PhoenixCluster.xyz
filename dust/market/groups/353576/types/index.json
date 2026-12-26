@@ -1,0 +1,108 @@
+{
+  "totalCount": 14,
+  "totalCount_str": "14",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351858/",
+        "id": 351858,
+        "name": "Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353229/",
+        "id": 353229,
+        "name": "Flux Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353748/",
+        "id": 353748,
+        "name": "Custom Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363410/",
+        "id": 363410,
+        "name": "'Whisper' Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353233/",
+        "id": 353233,
+        "name": "BDR-2 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353234/",
+        "id": 353234,
+        "name": "BDR-5 Axis Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353256/",
+        "id": 353256,
+        "name": "'Fractal' A/7 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364782/",
+        "id": 364782,
+        "name": "BDR-8 Triage Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353236/",
+        "id": 353236,
+        "name": "Core Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353237/",
+        "id": 353237,
+        "name": "Six Kin Triage Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353238/",
+        "id": 353238,
+        "name": "Lai Dai Flux Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353239/",
+        "id": 353239,
+        "name": "'Splinter' Axis Boundless Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353240/",
+        "id": 353240,
+        "name": "'Schizm' Core Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364783/",
+        "id": 364783,
+        "name": "Core Focused Repair Tool"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

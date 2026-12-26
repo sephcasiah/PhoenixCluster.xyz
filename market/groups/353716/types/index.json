@@ -1,1 +1,24 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353336/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353716/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365893/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353716/"}}]}
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353336/",
+        "id": 353336,
+        "name": "Vehicle Turret Upgrades"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365893/",
+        "id": 365893,
+        "name": "Damage Amplifier Fitting Optimization"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

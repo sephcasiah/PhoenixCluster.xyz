@@ -1,0 +1,34 @@
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353710,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353710/",
+      "name": "Vehicle Command",
+      "description": "Vehicle Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353710/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353711,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353711/",
+      "name": "Vehicle Command",
+      "description": "Vehicle Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353711/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353710/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

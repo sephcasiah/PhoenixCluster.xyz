@@ -1,0 +1,143 @@
+{
+  "totalCount": 19,
+  "totalCount_str": "19",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352592/",
+        "id": 352592,
+        "name": "Militia Amarr Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352593/",
+        "id": 352593,
+        "name": "Militia Minmatar Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352596/",
+        "id": 352596,
+        "name": "Militia Gallente Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354941/",
+        "id": 354941,
+        "name": "Militia Caldari Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355720/",
+        "id": 355720,
+        "name": "'Skinweave' Militia Caldari Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355767/",
+        "id": 355767,
+        "name": "'Skinweave' Militia Gallente Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355768/",
+        "id": 355768,
+        "name": "'Skinweave' Militia Minmatar Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355771/",
+        "id": 355771,
+        "name": "'Skinweave' Militia Amarr Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356020/",
+        "id": 356020,
+        "name": "'Thale' Militia Gallente Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364105/",
+        "id": 364105,
+        "name": "Recruit Militia Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364317/",
+        "id": 364317,
+        "name": "Staff Recruiter Militia Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364952/",
+        "id": 364952,
+        "name": "Militia Minmatar Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364955/",
+        "id": 364955,
+        "name": "Militia Amarr Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364956/",
+        "id": 364956,
+        "name": "Militia Gallente Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366695/",
+        "id": 366695,
+        "name": "Militia Caldari Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366696/",
+        "id": 366696,
+        "name": "Militia Gallente Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366697/",
+        "id": 366697,
+        "name": "Militia Minmatar Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366736/",
+        "id": 366736,
+        "name": "Militia Caldari Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366737/",
+        "id": 366737,
+        "name": "Militia Amarr Light Frame"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

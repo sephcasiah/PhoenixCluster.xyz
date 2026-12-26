@@ -1,0 +1,22 @@
+{
+  "totalCount": 1,
+  "totalCount_str": "1",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 354455,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354455/",
+      "name": "Mobile CRUs",
+      "description": "Mobile CRUs",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354455/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,1 +1,696 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/355471/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353653/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355474/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353653/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364378/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353653/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353884/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/364768/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353886/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/364768/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351354/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353671/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351355/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353671/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356068/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353671/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356069/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353671/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368533/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353671/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368534/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353671/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351630/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351631/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351632/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351633/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352057/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352070/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352074/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352076/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352077/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352078/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352079/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352083/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352101/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353907/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353919/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353982/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353985/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353989/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353990/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353991/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353992/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354122/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354123/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354124/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354125/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354126/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354127/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354128/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354131/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354135/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354153/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354156/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354158/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354159/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354160/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354169/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354170/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354171/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354172/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354175/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354178/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354181/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354182/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354183/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354184/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354185/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354264/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354265/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354266/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354267/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355407/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355408/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355412/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355415/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355416/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355607/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355610/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355611/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355613/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355614/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355785/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355786/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355787/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355788/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355789/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355790/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355791/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355792/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355793/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355801/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355805/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355807/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355808/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355809/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355810/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355894/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355895/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355896/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355897/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355905/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355906/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355908/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355909/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355910/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355931/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356471/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356473/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356495/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356496/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356497/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356498/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356499/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356500/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356858/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356864/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356865/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356866/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356867/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356869/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/363390/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364173/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364174/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364175/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364176/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364177/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364245/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364249/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364506/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365360/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365361/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365362/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353580/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351614/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363305/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354179/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363305/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354180/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363305/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351615/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363306/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354176/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363306/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354177/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363306/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352277/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/357120/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/363388/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/357120/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/363389/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/357120/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351865/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363441/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353980/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363441/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353981/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363441/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352089/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363440/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353983/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363440/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353984/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363440/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352071/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354458/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352072/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354458/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352073/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354458/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352604/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354455/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352293/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356593/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356594/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365424/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352034/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363457/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354154/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363457/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354155/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363457/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352035/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363456/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354151/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363456/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354152/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363456/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354132/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363449/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354133/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363449/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354134/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363449/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352032/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363448/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354129/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363448/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354130/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363448/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368893/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368917/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368894/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368917/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368895/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368917/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368898/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368921/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368899/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368921/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368900/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368921/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355928/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368919/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355929/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368919/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355930/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368919/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365777/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365899/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365778/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365899/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365779/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365899/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365783/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365900/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365784/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365900/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365785/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365900/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365786/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365901/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365787/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365901/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365788/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/365901/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355898/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356584/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355903/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356584/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355904/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356584/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355802/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356579/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355803/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356579/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355804/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356579/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355798/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355799/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355800/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352550/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356916/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354173/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356916/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354174/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356916/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352067/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354453/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352068/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354453/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352069/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354453/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351610/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354460/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351611/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354460/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365952/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354460/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354926/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354461/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356590/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354461/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356591/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354461/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351320/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353258/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353263/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353264/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353701/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353702/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353705/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355476/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355478/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355483/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355488/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355822/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355823/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355824/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355825/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355826/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355827/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355828/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355829/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355830/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355831/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355832/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355833/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355834/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355835/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355836/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355837/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355839/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355840/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355841/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355842/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355843/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355844/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355845/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355846/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355847/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355848/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355849/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355850/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355851/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355852/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355853/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355854/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355855/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355856/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355857/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355858/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355866/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355867/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355868/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355869/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355870/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355871/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355872/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355873/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355874/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355875/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355876/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355877/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355878/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355879/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355880/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355881/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355882/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355883/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355962/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355964/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356214/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356331/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356332/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356333/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356334/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353565/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353774/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356969/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355742/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356969/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353775/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356970/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355743/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356970/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351297/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356968/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355741/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356968/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368543/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356968/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353772/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356972/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355746/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356972/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351317/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356971/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355744/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356971/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368542/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356971/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353773/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356973/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355747/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356973/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353797/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356981/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355750/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356981/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351337/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356979/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355748/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356979/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368545/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356979/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353796/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356980/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355749/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356980/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351336/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356976/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355751/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356976/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368544/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356976/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351332/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356977/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355752/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356977/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353783/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356978/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355753/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356978/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351310/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356963/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355761/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356963/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368541/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356963/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353800/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356964/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355762/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356964/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353801/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356965/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355763/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356965/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353817/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356962/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355766/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356962/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351311/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356960/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355764/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356960/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368540/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356960/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353818/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356961/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355765/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356961/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355475/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353651/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355479/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353651/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356207/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353651/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368882/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368885/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368889/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368891/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368881/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368884/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368888/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368890/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351278/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351824/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356072/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356073/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364171/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364172/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368531/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368532/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368880/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368887/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355423/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353652/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355424/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353652/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351252/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351253/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355772/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356075/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356077/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356841/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356842/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/363354/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364121/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364490/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365420/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365428/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368518/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368537/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368539/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368546/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368547/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}}]}
+{
+  "totalCount": 98,
+  "totalCount_str": "98",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351337/",
+        "id": 351337,
+        "name": "20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355748/",
+        "id": 355748,
+        "name": "'Lycan' 20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368545/",
+        "id": 368545,
+        "name": "'Quafe' 20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353796/",
+        "id": 353796,
+        "name": "20GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355749/",
+        "id": 355749,
+        "name": "'Spartan' 20GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353797/",
+        "id": 353797,
+        "name": "20GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355750/",
+        "id": 355750,
+        "name": "'Martyr' 20GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351336/",
+        "id": 351336,
+        "name": "80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355751/",
+        "id": 355751,
+        "name": "'Pariah' 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368544/",
+        "id": 368544,
+        "name": "'Quafe' 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351332/",
+        "id": 351332,
+        "name": "80GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355752/",
+        "id": 355752,
+        "name": "'Mortis' 80GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353783/",
+        "id": 353783,
+        "name": "80GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355753/",
+        "id": 355753,
+        "name": "'Gomorrah' 80GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351310/",
+        "id": 351310,
+        "name": "ST-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355761/",
+        "id": 355761,
+        "name": "'Brimstone' ST-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368541/",
+        "id": 368541,
+        "name": "'Quafe' ST-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353800/",
+        "id": 353800,
+        "name": "AT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355762/",
+        "id": 355762,
+        "name": "'Arson' AT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353801/",
+        "id": 353801,
+        "name": "XT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355763/",
+        "id": 355763,
+        "name": "'Cinder' XT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351311/",
+        "id": 351311,
+        "name": "ST-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355764/",
+        "id": 355764,
+        "name": "'Harbinger' ST-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368540/",
+        "id": 368540,
+        "name": "'Quafe' ST-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353818/",
+        "id": 353818,
+        "name": "AT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355765/",
+        "id": 355765,
+        "name": "'Omen' AT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353817/",
+        "id": 353817,
+        "name": "XT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355766/",
+        "id": 355766,
+        "name": "'Prodigy' XT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351297/",
+        "id": 351297,
+        "name": "20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355741/",
+        "id": 355741,
+        "name": "'Grimoire' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368543/",
+        "id": 368543,
+        "name": "'Quafe' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353774/",
+        "id": 353774,
+        "name": "20GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355742/",
+        "id": 355742,
+        "name": "'Calisto' 20GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353775/",
+        "id": 353775,
+        "name": "20GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355743/",
+        "id": 355743,
+        "name": "'Phantasm' 20GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351317/",
+        "id": 351317,
+        "name": "80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355744/",
+        "id": 355744,
+        "name": "'Wraith' 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368542/",
+        "id": 368542,
+        "name": "'Quafe' 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353772/",
+        "id": 353772,
+        "name": "80GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355746/",
+        "id": 355746,
+        "name": "'Oracle' 80GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353773/",
+        "id": 353773,
+        "name": "80GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355747/",
+        "id": 355747,
+        "name": "'Sodom' 80GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352067/",
+        "id": 352067,
+        "name": "Basic CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352068/",
+        "id": 352068,
+        "name": "Enhanced CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352069/",
+        "id": 352069,
+        "name": "Complex CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352550/",
+        "id": 352550,
+        "name": "Basic Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354173/",
+        "id": 354173,
+        "name": "Enhanced Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354174/",
+        "id": 354174,
+        "name": "Complex Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352604/",
+        "id": 352604,
+        "name": "Basic Mobile CRU"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352071/",
+        "id": 352071,
+        "name": "Basic Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352072/",
+        "id": 352072,
+        "name": "Enhanced Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352073/",
+        "id": 352073,
+        "name": "Complex Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351610/",
+        "id": 351610,
+        "name": "Basic Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351611/",
+        "id": 351611,
+        "name": "Enhanced Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365952/",
+        "id": 365952,
+        "name": "Complex Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354926/",
+        "id": 354926,
+        "name": "Basic Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356590/",
+        "id": 356590,
+        "name": "Enhanced Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356591/",
+        "id": 356591,
+        "name": "Complex Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355802/",
+        "id": 355802,
+        "name": "Basic Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355803/",
+        "id": 355803,
+        "name": "Enhanced Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355804/",
+        "id": 355804,
+        "name": "Complex Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355798/",
+        "id": 355798,
+        "name": "Basic Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355799/",
+        "id": 355799,
+        "name": "Enhanced Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355800/",
+        "id": 355800,
+        "name": "Complex Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355898/",
+        "id": 355898,
+        "name": "Basic Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355903/",
+        "id": 355903,
+        "name": "Enhanced Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355904/",
+        "id": 355904,
+        "name": "Complex Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351278/",
+        "id": 351278,
+        "name": "Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351824/",
+        "id": 351824,
+        "name": "Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356072/",
+        "id": 356072,
+        "name": "'AI-102' Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356073/",
+        "id": 356073,
+        "name": "'HC-130' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364171/",
+        "id": 364171,
+        "name": "Kaalakiota Tactical HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364172/",
+        "id": 364172,
+        "name": "CreoDron Breach HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368531/",
+        "id": 368531,
+        "name": "'Quafe' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368532/",
+        "id": 368532,
+        "name": "'Quafe' Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351252/",
+        "id": 351252,
+        "name": "Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351253/",
+        "id": 351253,
+        "name": "Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355772/",
+        "id": 355772,
+        "name": "Guristas Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356075/",
+        "id": 356075,
+        "name": "'LC-217' Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356077/",
+        "id": 356077,
+        "name": "'LG-88' Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356841/",
+        "id": 356841,
+        "name": "Ishukone Watch Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356842/",
+        "id": 356842,
+        "name": "Blood Raiders Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363354/",
+        "id": 363354,
+        "name": "Angel Cartel Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364121/",
+        "id": 364121,
+        "name": "CreoDron Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364490/",
+        "id": 364490,
+        "name": "Senior Recruiter Light Assault Vehicle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365420/",
+        "id": 365420,
+        "name": "'LC-225' Saga-II"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365428/",
+        "id": 365428,
+        "name": "Saga-II"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368518/",
+        "id": 368518,
+        "name": "CreoDron Methana vX.1"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368537/",
+        "id": 368537,
+        "name": "'Quafe' Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368539/",
+        "id": 368539,
+        "name": "'Quafe' Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368546/",
+        "id": 368546,
+        "name": "'Quafe' Saga Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368547/",
+        "id": 368547,
+        "name": "'Quafe' Methana Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351354/",
+        "id": 351354,
+        "name": "Myron"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351355/",
+        "id": 351355,
+        "name": "Grimsnes"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356068/",
+        "id": 356068,
+        "name": "'AG-01' Grimsnes"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356069/",
+        "id": 356069,
+        "name": "'CD-41' Myron"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368533/",
+        "id": 368533,
+        "name": "'Quafe' Grimsnes"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368534/",
+        "id": 368534,
+        "name": "'Quafe' Myron"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

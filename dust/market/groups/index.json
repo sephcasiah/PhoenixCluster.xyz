@@ -1,0 +1,70 @@
+{
+  "totalCount": 5,
+  "totalCount_str": "5",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353562,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353562/",
+      "name": "Dropsuits and Gear",
+      "description": "Dropsuits and Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353562/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 353566,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353566/",
+      "name": "Vehicles and Gear",
+      "description": "Vehicles and Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 353633,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353633/",
+      "name": "Skills",
+      "description": "Skills",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 354534,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354534/",
+      "name": "Boosters",
+      "description": "Boosters",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354534/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 355449,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355449/",
+      "name": "Militia Gear",
+      "description": "Militia Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

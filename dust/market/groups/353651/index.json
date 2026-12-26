@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353651,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353651/",
+      "name": "Heavy Attack Vehicles",
+      "description": "Heavy Attack Vehicles",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353651/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353657,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353657/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353657/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353651/"
+      }
+    },
+    {
+      "id": 353663,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353663/",
+      "name": "Marauder",
+      "description": "Marauder",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353663/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353651/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

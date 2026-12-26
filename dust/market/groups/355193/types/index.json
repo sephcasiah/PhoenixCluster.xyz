@@ -1,0 +1,52 @@
+{
+  "totalCount": 6,
+  "totalCount_str": "6",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354884/",
+        "id": 354884,
+        "name": "Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363411/",
+        "id": 363411,
+        "name": "'Cannibal' Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355268/",
+        "id": 355268,
+        "name": "KIN-012 Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355270/",
+        "id": 355270,
+        "name": "'Necromancer' KIN-012 Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355269/",
+        "id": 355269,
+        "name": "Wiyrkomi Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355271/",
+        "id": 355271,
+        "name": "'Talisman' Wiyrkomi Nanite Injector"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

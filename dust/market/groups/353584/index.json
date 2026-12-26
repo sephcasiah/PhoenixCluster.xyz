@@ -1,0 +1,58 @@
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353584,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353584/",
+      "name": "Electronics",
+      "description": "Electronics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354430,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354430/",
+      "name": "CPU Upgrades",
+      "description": "CPU Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354430/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/"
+      }
+    },
+    {
+      "id": 354671,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354671/",
+      "name": "Scan Enhancers",
+      "description": "Scan Enhancers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354671/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/"
+      }
+    },
+    {
+      "id": 355572,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355572/",
+      "name": "Data Miners",
+      "description": "Data Miners",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355572/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

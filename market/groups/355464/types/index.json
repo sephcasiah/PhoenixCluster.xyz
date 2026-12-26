@@ -1,1 +1,108 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353486/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353808/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355374/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355470/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355472/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355473/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356871/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356872/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356873/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356874/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356875/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356876/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364246/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364247/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355464/"}}]}
+{
+  "totalCount": 14,
+  "totalCount_str": "14",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353486/",
+        "id": 353486,
+        "name": "Onikuma"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353808/",
+        "id": 353808,
+        "name": "Baloch"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355374/",
+        "id": 355374,
+        "name": "Sica"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355470/",
+        "id": 355470,
+        "name": "Soma"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355472/",
+        "id": 355472,
+        "name": "Viper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355473/",
+        "id": 355473,
+        "name": "Gorgon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356871/",
+        "id": 356871,
+        "name": "Viper Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356872/",
+        "id": 356872,
+        "name": "Gorgon Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356873/",
+        "id": 356873,
+        "name": "Sica Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356874/",
+        "id": 356874,
+        "name": "Soma Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356875/",
+        "id": 356875,
+        "name": "Onikuma Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356876/",
+        "id": 356876,
+        "name": "Baloch Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364246/",
+        "id": 364246,
+        "name": "CreoDron Transport Dropship"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364247/",
+        "id": 364247,
+        "name": "Kaalakiota Recon Dropship"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

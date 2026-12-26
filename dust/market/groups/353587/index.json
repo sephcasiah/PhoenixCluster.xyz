@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353587,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353587/",
+      "name": "Shield",
+      "description": "Shield",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353587/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354471,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354471/",
+      "name": "Shield Boosters",
+      "description": "Shield Boosters",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354471/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353587/"
+      }
+    },
+    {
+      "id": 356597,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356597/",
+      "name": "Shield Hardeners",
+      "description": "Shield Hardeners",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356597/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353587/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

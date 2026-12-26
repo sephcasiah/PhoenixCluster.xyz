@@ -1,1 +1,248 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353742/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353743/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353744/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353931/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353932/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353933/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353934/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353936/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354011/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354012/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355421/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355422/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355523/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355591/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356629/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356708/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356711/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356788/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356789/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356791/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356792/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356793/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356794/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356795/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356796/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356797/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356798/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356799/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356800/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356801/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356802/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356803/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356804/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356805/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355466/"}}]}
+{
+  "totalCount": 34,
+  "totalCount_str": "34",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353742/",
+        "id": 353742,
+        "name": "Militia Shield Extender"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353743/",
+        "id": 353743,
+        "name": "Militia Shield Recharger"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353744/",
+        "id": 353744,
+        "name": "Militia Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353931/",
+        "id": 353931,
+        "name": "Militia Armor Plates"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353932/",
+        "id": 353932,
+        "name": "Militia Armor Repairer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353933/",
+        "id": 353933,
+        "name": "Militia Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353934/",
+        "id": 353934,
+        "name": "Militia Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353936/",
+        "id": 353936,
+        "name": "Militia Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354011/",
+        "id": 354011,
+        "name": "Militia CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354012/",
+        "id": 354012,
+        "name": "Militia PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355421/",
+        "id": 355421,
+        "name": "Militia Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355422/",
+        "id": 355422,
+        "name": "Militia Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355523/",
+        "id": 355523,
+        "name": "Militia Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355591/",
+        "id": 355591,
+        "name": "Militia Shield Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356629/",
+        "id": 356629,
+        "name": "Militia Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356708/",
+        "id": 356708,
+        "name": "Militia Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356711/",
+        "id": 356711,
+        "name": "Militia Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356788/",
+        "id": 356788,
+        "name": "Militia Armor Plates Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356789/",
+        "id": 356789,
+        "name": "Militia Armor Repairer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356791/",
+        "id": 356791,
+        "name": "Militia Kinetic Catalyzer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356792/",
+        "id": 356792,
+        "name": "Militia Cardiac Regulator Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356793/",
+        "id": 356793,
+        "name": "Militia Codebreaker Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356794/",
+        "id": 356794,
+        "name": "Militia CPU Upgrade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356795/",
+        "id": 356795,
+        "name": "Militia Precision Enhancer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356796/",
+        "id": 356796,
+        "name": "Militia Profile Dampener Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356797/",
+        "id": 356797,
+        "name": "Militia Range Amplifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356798/",
+        "id": 356798,
+        "name": "Militia PG Upgrade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356799/",
+        "id": 356799,
+        "name": "Militia Shield Extender Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356800/",
+        "id": 356800,
+        "name": "Militia Shield Recharger Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356801/",
+        "id": 356801,
+        "name": "Militia Shield Regulator Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356802/",
+        "id": 356802,
+        "name": "Militia Heavy Damage Modifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356803/",
+        "id": 356803,
+        "name": "Militia Light Damage Modifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356804/",
+        "id": 356804,
+        "name": "Militia Sidearm Damage Modifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356805/",
+        "id": 356805,
+        "name": "Militia Myofibril Stimulant Blueprint"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

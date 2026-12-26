@@ -1,0 +1,24 @@
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353796/",
+        "id": 353796,
+        "name": "20GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355749/",
+        "id": 355749,
+        "name": "'Spartan' 20GJ Particle Accelerator"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

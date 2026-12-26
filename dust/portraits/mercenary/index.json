@@ -1,0 +1,178 @@
+{
+  "items": [
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/0/",
+      "id": 0,
+      "id_str": "0",
+      "image": {
+        "id": 0,
+        "gender": 1,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/0/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/0/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/0/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/0/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/1/",
+      "id": 1,
+      "id_str": "1",
+      "image": {
+        "id": 1,
+        "gender": 1,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/1/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/1/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/1/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/1/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/2/",
+      "id": 2,
+      "id_str": "2",
+      "image": {
+        "id": 2,
+        "gender": 1,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/2/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/2/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/2/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/2/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/3/",
+      "id": 3,
+      "id_str": "3",
+      "image": {
+        "id": 3,
+        "gender": 1,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/3/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/3/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/3/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/male/3/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/0/",
+      "id": 0,
+      "id_str": "0",
+      "image": {
+        "id": 0,
+        "gender": 0,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/0/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/0/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/0/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/0/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/1/",
+      "id": 1,
+      "id_str": "1",
+      "image": {
+        "id": 1,
+        "gender": 0,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/1/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/1/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/1/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/1/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/2/",
+      "id": 2,
+      "id_str": "2",
+      "image": {
+        "id": 2,
+        "gender": 0,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/2/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/2/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/2/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/2/128/"
+        }
+      }
+    },
+    {
+      "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/3/",
+      "id": 3,
+      "id_str": "3",
+      "image": {
+        "id": 3,
+        "gender": 0,
+        "32x32": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/3/32/"
+        },
+        "64x64": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/3/64/"
+        },
+        "128x128": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/3/128/"
+        },
+        "256x256": {
+          "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/female/3/128/"
+        }
+      }
+    }
+  ],
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "contentType": "application/vnd.ccp.eve.PortraitCollection-v1+json",
+  "cachedUntil": "2026-12-26T06:58:31Z"
+}

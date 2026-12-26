@@ -1,1 +1,31 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/352550/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356916/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354173/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356916/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354174/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356916/"}}]}
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352550/",
+        "id": 352550,
+        "name": "Basic Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354173/",
+        "id": 354173,
+        "name": "Enhanced Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354174/",
+        "id": 354174,
+        "name": "Complex Scanner"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

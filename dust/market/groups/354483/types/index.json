@@ -1,0 +1,59 @@
+{
+  "totalCount": 7,
+  "totalCount_str": "7",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351336/",
+        "id": 351336,
+        "name": "80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355751/",
+        "id": 355751,
+        "name": "'Pariah' 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368544/",
+        "id": 368544,
+        "name": "'Quafe' 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351332/",
+        "id": 351332,
+        "name": "80GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355752/",
+        "id": 355752,
+        "name": "'Mortis' 80GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353783/",
+        "id": 353783,
+        "name": "80GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355753/",
+        "id": 355753,
+        "name": "'Gomorrah' 80GJ Particle Cannon"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

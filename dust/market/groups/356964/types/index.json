@@ -1,0 +1,24 @@
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353800/",
+        "id": 353800,
+        "name": "AT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355762/",
+        "id": 355762,
+        "name": "'Arson' AT-1 Missile Launcher"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

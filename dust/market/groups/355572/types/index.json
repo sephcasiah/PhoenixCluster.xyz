@@ -1,0 +1,52 @@
+{
+  "totalCount": 6,
+  "totalCount_str": "6",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355566/",
+        "id": 355566,
+        "name": "Enhanced Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355567/",
+        "id": 355567,
+        "name": "Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355568/",
+        "id": 355568,
+        "name": "Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355569/",
+        "id": 355569,
+        "name": "'Pandemic' Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355570/",
+        "id": 355570,
+        "name": "'Pathogen' Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355571/",
+        "id": 355571,
+        "name": "'Contagion' Enhanced Codebreaker"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 355459,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355459/",
+      "name": "Modules",
+      "description": "Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355459/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355466,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355466/",
+      "name": "Dropsuit Modules",
+      "description": "Dropsuit Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355466/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355459/"
+      }
+    },
+    {
+      "id": 355467,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355467/",
+      "name": "Vehicle Modules",
+      "description": "Vehicle Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355467/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355459/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

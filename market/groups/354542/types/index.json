@@ -1,1 +1,115 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/355210/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355218/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355219/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355558/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365433/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365434/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365435/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365909/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365912/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365913/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365914/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365924/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365925/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365926/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354542/"}}]}
+{
+  "totalCount": 15,
+  "totalCount_str": "15",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355210/",
+        "id": 355210,
+        "name": "Passive Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355218/",
+        "id": 355218,
+        "name": "Passive Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355219/",
+        "id": 355219,
+        "name": "Passive Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355558/",
+        "id": 355558,
+        "name": "Passive Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365433/",
+        "id": 365433,
+        "name": "Passive Omega-Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365434/",
+        "id": 365434,
+        "name": "Passive Omega-Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365435/",
+        "id": 365435,
+        "name": "Passive Omega-Booster (90-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365446/",
+        "id": 365446,
+        "name": "Passive Booster (15-minute) [QA]"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365909/",
+        "id": 365909,
+        "name": "Passive Omega-Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365912/",
+        "id": 365912,
+        "name": "Passive Omega-Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365913/",
+        "id": 365913,
+        "name": "Passive Omega-Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365914/",
+        "id": 365914,
+        "name": "Passive Omega-Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365924/",
+        "id": 365924,
+        "name": "Passive Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365925/",
+        "id": 365925,
+        "name": "Passive Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365926/",
+        "id": 365926,
+        "name": "Passive Booster (90-Day)"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

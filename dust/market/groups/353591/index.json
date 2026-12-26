@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353591,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353591/",
+      "name": "Propulsion",
+      "description": "Propulsion",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353591/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354460,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354460/",
+      "name": "Afterburners (Aerial)",
+      "description": "Afterburners (Aerial)",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354460/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353591/"
+      }
+    },
+    {
+      "id": 354461,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354461/",
+      "name": "Boosts (Ground)",
+      "description": "Boosts (Ground)",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354461/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353591/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

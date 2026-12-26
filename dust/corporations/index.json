@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": 98000001,
+      "name": "Phoenix Corporation",
+      "ticker": "PHX",
+      "href": "https://phoenixcluster.xyz/dust/corporations/98000001/"
+    }
+  ],
+  "totalCount": 1,
+  "totalCount_str": "1",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "contentType": "application/vnd.ccp.eve.CorporationCollection-v1+json",
+  "cachedUntil": "2026-12-26T06:41:03Z"
+}

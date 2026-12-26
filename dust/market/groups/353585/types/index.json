@@ -1,0 +1,52 @@
+{
+  "totalCount": 6,
+  "totalCount_str": "6",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351699/",
+        "id": 351699,
+        "name": "Basic PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351700/",
+        "id": 351700,
+        "name": "Enhanced PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351701/",
+        "id": 351701,
+        "name": "Complex PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352018/",
+        "id": 352018,
+        "name": "'Azimuth' Basic PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352041/",
+        "id": 352041,
+        "name": "'Helix' Enhanced PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352045/",
+        "id": 352045,
+        "name": "'Polaris' Complex PG Upgrade"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

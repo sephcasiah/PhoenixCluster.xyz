@@ -1,0 +1,143 @@
+{
+  "totalCount": 19,
+  "totalCount_str": "19",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351679/",
+        "id": 351679,
+        "name": "Basic Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351680/",
+        "id": 351680,
+        "name": "Enhanced Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351681/",
+        "id": 351681,
+        "name": "Complex Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354903/",
+        "id": 354903,
+        "name": "Basic Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354904/",
+        "id": 354904,
+        "name": "Enhanced Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354905/",
+        "id": 354905,
+        "name": "Complex Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354906/",
+        "id": 354906,
+        "name": "Basic Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354907/",
+        "id": 354907,
+        "name": "Enhanced Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354908/",
+        "id": 354908,
+        "name": "Complex Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355526/",
+        "id": 355526,
+        "name": "'Echo' Basic Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355527/",
+        "id": 355527,
+        "name": "'Ricochet' Enhanced Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355528/",
+        "id": 355528,
+        "name": "'Cascade' Complex Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355532/",
+        "id": 355532,
+        "name": "'Debris' Basic Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355533/",
+        "id": 355533,
+        "name": "'Fragment' Enhanced Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355534/",
+        "id": 355534,
+        "name": "'Sliver' Complex Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355535/",
+        "id": 355535,
+        "name": "'Tremor' Basic Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355536/",
+        "id": 355536,
+        "name": "'Impact' Enhanced Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355537/",
+        "id": 355537,
+        "name": "'Seismic' Complex Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363405/",
+        "id": 363405,
+        "name": "CN-V Light Damage Modifier"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

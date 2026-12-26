@@ -1,0 +1,4336 @@
+{
+  "totalCount": 618,
+  "totalCount_str": "618",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351916/",
+        "id": 351916,
+        "name": "Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/357011/",
+        "id": 357011,
+        "name": "Compact Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363400/",
+        "id": 363400,
+        "name": "Hacked Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363409/",
+        "id": 363409,
+        "name": "'Torrent' Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353216/",
+        "id": 353216,
+        "name": "K17/D Nanohive (R)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353218/",
+        "id": 353218,
+        "name": "X-3 Quantum Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353219/",
+        "id": 353219,
+        "name": "'Cistern' K-17D Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355266/",
+        "id": 355266,
+        "name": "'Maelstrom' R11-4 Flux Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356819/",
+        "id": 356819,
+        "name": "K-2 Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353220/",
+        "id": 353220,
+        "name": "Ishukone Flux Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353222/",
+        "id": 353222,
+        "name": "Ishukone Gauged Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353223/",
+        "id": 353223,
+        "name": "Allotek Nanohive (R)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353224/",
+        "id": 353224,
+        "name": "'Centrifuge' Ishukone Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353225/",
+        "id": 353225,
+        "name": "'Isotope' Kaalakiota Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356306/",
+        "id": 356306,
+        "name": "Wiyrkomi Triage Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364781/",
+        "id": 364781,
+        "name": "Ishukone Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351915/",
+        "id": 351915,
+        "name": "Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353247/",
+        "id": 353247,
+        "name": "Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355435/",
+        "id": 355435,
+        "name": "Hacked Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363412/",
+        "id": 363412,
+        "name": "'Terminus' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364564/",
+        "id": 364564,
+        "name": "'Templar' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352493/",
+        "id": 352493,
+        "name": "'Dawnpyre' R-9 Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353248/",
+        "id": 353248,
+        "name": "R-9 Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353249/",
+        "id": 353249,
+        "name": "N-11/A Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353250/",
+        "id": 353250,
+        "name": "P-13 Quantum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353251/",
+        "id": 353251,
+        "name": "Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353252/",
+        "id": 353252,
+        "name": "Viziam Gauged Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353253/",
+        "id": 353253,
+        "name": "Viziam Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353254/",
+        "id": 353254,
+        "name": "'Proxy' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353255/",
+        "id": 353255,
+        "name": "'Abyss' Carthum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355267/",
+        "id": 355267,
+        "name": "'Void' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364784/",
+        "id": 364784,
+        "name": "Viziam Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364785/",
+        "id": 364785,
+        "name": "Viziam Quantum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351858/",
+        "id": 351858,
+        "name": "Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353229/",
+        "id": 353229,
+        "name": "Flux Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353748/",
+        "id": 353748,
+        "name": "Custom Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363410/",
+        "id": 363410,
+        "name": "'Whisper' Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353233/",
+        "id": 353233,
+        "name": "BDR-2 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353234/",
+        "id": 353234,
+        "name": "BDR-5 Axis Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353256/",
+        "id": 353256,
+        "name": "'Fractal' A/7 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364782/",
+        "id": 364782,
+        "name": "BDR-8 Triage Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353236/",
+        "id": 353236,
+        "name": "Core Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353237/",
+        "id": 353237,
+        "name": "Six Kin Triage Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353238/",
+        "id": 353238,
+        "name": "Lai Dai Flux Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353239/",
+        "id": 353239,
+        "name": "'Splinter' Axis Boundless Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353240/",
+        "id": 353240,
+        "name": "'Schizm' Core Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364783/",
+        "id": 364783,
+        "name": "Core Focused Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354714/",
+        "id": 354714,
+        "name": "Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355577/",
+        "id": 355577,
+        "name": "Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/357018/",
+        "id": 357018,
+        "name": "Flux Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364789/",
+        "id": 364789,
+        "name": "'Hateshard' Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368243/",
+        "id": 368243,
+        "name": "Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356877/",
+        "id": 356877,
+        "name": "F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356882/",
+        "id": 356882,
+        "name": "F/49 Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364790/",
+        "id": 364790,
+        "name": "'Scrapflake' F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368244/",
+        "id": 368244,
+        "name": "F/45 Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356878/",
+        "id": 356878,
+        "name": "Boundless Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356883/",
+        "id": 356883,
+        "name": "Boundless Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364791/",
+        "id": 364791,
+        "name": "'Skinjuice' Boundless Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368242/",
+        "id": 368242,
+        "name": "Boundless Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354884/",
+        "id": 354884,
+        "name": "Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363411/",
+        "id": 363411,
+        "name": "'Cannibal' Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355268/",
+        "id": 355268,
+        "name": "KIN-012 Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355270/",
+        "id": 355270,
+        "name": "'Necromancer' KIN-012 Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355269/",
+        "id": 355269,
+        "name": "Wiyrkomi Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355271/",
+        "id": 355271,
+        "name": "'Talisman' Wiyrkomi Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353283/",
+        "id": 353283,
+        "name": "Basic Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353284/",
+        "id": 353284,
+        "name": "Enhanced Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353285/",
+        "id": 353285,
+        "name": "Complex Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353935/",
+        "id": 353935,
+        "name": "Militia Cardiac Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354918/",
+        "id": 354918,
+        "name": "'Neuron' Basic Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354919/",
+        "id": 354919,
+        "name": "'Nucleus' Enhanced Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354921/",
+        "id": 354921,
+        "name": "'Membrane' Complex Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356790/",
+        "id": 356790,
+        "name": "Militia Cardiac Stimulant Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351684/",
+        "id": 351684,
+        "name": "Basic Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351687/",
+        "id": 351687,
+        "name": "Enhanced Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351688/",
+        "id": 351688,
+        "name": "Complex Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352022/",
+        "id": 352022,
+        "name": "'Icarus' Basic Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352050/",
+        "id": 352050,
+        "name": "'Mercury' Enhanced Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354914/",
+        "id": 354914,
+        "name": "'Iris' Complex Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352687/",
+        "id": 352687,
+        "name": "Basic Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352929/",
+        "id": 352929,
+        "name": "Enhanced Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353041/",
+        "id": 353041,
+        "name": "Complex Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354922/",
+        "id": 354922,
+        "name": "'Sheath' Basic Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354923/",
+        "id": 354923,
+        "name": "'Sanction' Enhanced Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354924/",
+        "id": 354924,
+        "name": "'Vigil' Complex Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355442/",
+        "id": 355442,
+        "name": "1.5dn Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365200/",
+        "id": 365200,
+        "name": "HEP Metabolic Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351696/",
+        "id": 351696,
+        "name": "Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351697/",
+        "id": 351697,
+        "name": "Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351698/",
+        "id": 351698,
+        "name": "Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352017/",
+        "id": 352017,
+        "name": "'Scalar' Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352042/",
+        "id": 352042,
+        "name": "'Dimension' Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352043/",
+        "id": 352043,
+        "name": "'Vector' Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354667/",
+        "id": 354667,
+        "name": "Basic Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354669/",
+        "id": 354669,
+        "name": "Basic Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355517/",
+        "id": 355517,
+        "name": "Enhanced Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355518/",
+        "id": 355518,
+        "name": "Complex Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355519/",
+        "id": 355519,
+        "name": "'Cataract' Basic Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355520/",
+        "id": 355520,
+        "name": "'Nyctalus' Enhanced Profile Damper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355521/",
+        "id": 355521,
+        "name": "'Miosis' Complex Profile Damper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356526/",
+        "id": 356526,
+        "name": "Basic Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356562/",
+        "id": 356562,
+        "name": "Advanced Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356563/",
+        "id": 356563,
+        "name": "Complex Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356564/",
+        "id": 356564,
+        "name": "'Visio' Basic Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356565/",
+        "id": 356565,
+        "name": "'Diaemus' Enhanced Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356566/",
+        "id": 356566,
+        "name": "'Auga' Complex Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356567/",
+        "id": 356567,
+        "name": "Enhanced Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356703/",
+        "id": 356703,
+        "name": "'Oculus' Basic Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356704/",
+        "id": 356704,
+        "name": "'Ultrasonic' Enhanced Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356705/",
+        "id": 356705,
+        "name": "'Sjon' Complex Range Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356707/",
+        "id": 356707,
+        "name": "Complex Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355566/",
+        "id": 355566,
+        "name": "Enhanced Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355567/",
+        "id": 355567,
+        "name": "Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355568/",
+        "id": 355568,
+        "name": "Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355569/",
+        "id": 355569,
+        "name": "'Pandemic' Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355570/",
+        "id": 355570,
+        "name": "'Pathogen' Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355571/",
+        "id": 355571,
+        "name": "'Contagion' Enhanced Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351699/",
+        "id": 351699,
+        "name": "Basic PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351700/",
+        "id": 351700,
+        "name": "Enhanced PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351701/",
+        "id": 351701,
+        "name": "Complex PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352018/",
+        "id": 352018,
+        "name": "'Azimuth' Basic PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352041/",
+        "id": 352041,
+        "name": "'Helix' Enhanced PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352045/",
+        "id": 352045,
+        "name": "'Polaris' Complex PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351679/",
+        "id": 351679,
+        "name": "Basic Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351680/",
+        "id": 351680,
+        "name": "Enhanced Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351681/",
+        "id": 351681,
+        "name": "Complex Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354903/",
+        "id": 354903,
+        "name": "Basic Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354904/",
+        "id": 354904,
+        "name": "Enhanced Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354905/",
+        "id": 354905,
+        "name": "Complex Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354906/",
+        "id": 354906,
+        "name": "Basic Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354907/",
+        "id": 354907,
+        "name": "Enhanced Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354908/",
+        "id": 354908,
+        "name": "Complex Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355526/",
+        "id": 355526,
+        "name": "'Echo' Basic Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355527/",
+        "id": 355527,
+        "name": "'Ricochet' Enhanced Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355528/",
+        "id": 355528,
+        "name": "'Cascade' Complex Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355532/",
+        "id": 355532,
+        "name": "'Debris' Basic Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355533/",
+        "id": 355533,
+        "name": "'Fragment' Enhanced Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355534/",
+        "id": 355534,
+        "name": "'Sliver' Complex Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355535/",
+        "id": 355535,
+        "name": "'Tremor' Basic Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355536/",
+        "id": 355536,
+        "name": "'Impact' Enhanced Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355537/",
+        "id": 355537,
+        "name": "'Seismic' Complex Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363405/",
+        "id": 363405,
+        "name": "CN-V Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351337/",
+        "id": 351337,
+        "name": "20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355748/",
+        "id": 355748,
+        "name": "'Lycan' 20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368545/",
+        "id": 368545,
+        "name": "'Quafe' 20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353796/",
+        "id": 353796,
+        "name": "20GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355749/",
+        "id": 355749,
+        "name": "'Spartan' 20GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353797/",
+        "id": 353797,
+        "name": "20GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355750/",
+        "id": 355750,
+        "name": "'Martyr' 20GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351336/",
+        "id": 351336,
+        "name": "80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355751/",
+        "id": 355751,
+        "name": "'Pariah' 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368544/",
+        "id": 368544,
+        "name": "'Quafe' 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351332/",
+        "id": 351332,
+        "name": "80GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355752/",
+        "id": 355752,
+        "name": "'Mortis' 80GJ Particle Accelerator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353783/",
+        "id": 353783,
+        "name": "80GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355753/",
+        "id": 355753,
+        "name": "'Gomorrah' 80GJ Particle Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351310/",
+        "id": 351310,
+        "name": "ST-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355761/",
+        "id": 355761,
+        "name": "'Brimstone' ST-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368541/",
+        "id": 368541,
+        "name": "'Quafe' ST-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353800/",
+        "id": 353800,
+        "name": "AT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355762/",
+        "id": 355762,
+        "name": "'Arson' AT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353801/",
+        "id": 353801,
+        "name": "XT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355763/",
+        "id": 355763,
+        "name": "'Cinder' XT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351311/",
+        "id": 351311,
+        "name": "ST-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355764/",
+        "id": 355764,
+        "name": "'Harbinger' ST-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368540/",
+        "id": 368540,
+        "name": "'Quafe' ST-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353818/",
+        "id": 353818,
+        "name": "AT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355765/",
+        "id": 355765,
+        "name": "'Omen' AT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353817/",
+        "id": 353817,
+        "name": "XT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355766/",
+        "id": 355766,
+        "name": "'Prodigy' XT-201 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351297/",
+        "id": 351297,
+        "name": "20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355741/",
+        "id": 355741,
+        "name": "'Grimoire' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368543/",
+        "id": 368543,
+        "name": "'Quafe' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353774/",
+        "id": 353774,
+        "name": "20GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355742/",
+        "id": 355742,
+        "name": "'Calisto' 20GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353775/",
+        "id": 353775,
+        "name": "20GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355743/",
+        "id": 355743,
+        "name": "'Phantasm' 20GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351317/",
+        "id": 351317,
+        "name": "80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355744/",
+        "id": 355744,
+        "name": "'Wraith' 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368542/",
+        "id": 368542,
+        "name": "'Quafe' 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353772/",
+        "id": 353772,
+        "name": "80GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355746/",
+        "id": 355746,
+        "name": "'Oracle' 80GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353773/",
+        "id": 353773,
+        "name": "80GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355747/",
+        "id": 355747,
+        "name": "'Sodom' 80GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352067/",
+        "id": 352067,
+        "name": "Basic CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352068/",
+        "id": 352068,
+        "name": "Enhanced CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352069/",
+        "id": 352069,
+        "name": "Complex CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352550/",
+        "id": 352550,
+        "name": "Basic Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354173/",
+        "id": 354173,
+        "name": "Enhanced Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354174/",
+        "id": 354174,
+        "name": "Complex Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352604/",
+        "id": 352604,
+        "name": "Basic Mobile CRU"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352071/",
+        "id": 352071,
+        "name": "Basic Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352072/",
+        "id": 352072,
+        "name": "Enhanced Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352073/",
+        "id": 352073,
+        "name": "Complex Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351610/",
+        "id": 351610,
+        "name": "Basic Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351611/",
+        "id": 351611,
+        "name": "Enhanced Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365952/",
+        "id": 365952,
+        "name": "Complex Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354926/",
+        "id": 354926,
+        "name": "Basic Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356590/",
+        "id": 356590,
+        "name": "Enhanced Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356591/",
+        "id": 356591,
+        "name": "Complex Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355802/",
+        "id": 355802,
+        "name": "Basic Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355803/",
+        "id": 355803,
+        "name": "Enhanced Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355804/",
+        "id": 355804,
+        "name": "Complex Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355798/",
+        "id": 355798,
+        "name": "Basic Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355799/",
+        "id": 355799,
+        "name": "Enhanced Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355800/",
+        "id": 355800,
+        "name": "Complex Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355898/",
+        "id": 355898,
+        "name": "Basic Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355903/",
+        "id": 355903,
+        "name": "Enhanced Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355904/",
+        "id": 355904,
+        "name": "Complex Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351278/",
+        "id": 351278,
+        "name": "Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351824/",
+        "id": 351824,
+        "name": "Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356072/",
+        "id": 356072,
+        "name": "'AI-102' Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356073/",
+        "id": 356073,
+        "name": "'HC-130' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364171/",
+        "id": 364171,
+        "name": "Kaalakiota Tactical HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364172/",
+        "id": 364172,
+        "name": "CreoDron Breach HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368531/",
+        "id": 368531,
+        "name": "'Quafe' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368532/",
+        "id": 368532,
+        "name": "'Quafe' Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351252/",
+        "id": 351252,
+        "name": "Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351253/",
+        "id": 351253,
+        "name": "Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355772/",
+        "id": 355772,
+        "name": "Guristas Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356075/",
+        "id": 356075,
+        "name": "'LC-217' Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356077/",
+        "id": 356077,
+        "name": "'LG-88' Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356841/",
+        "id": 356841,
+        "name": "Ishukone Watch Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356842/",
+        "id": 356842,
+        "name": "Blood Raiders Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363354/",
+        "id": 363354,
+        "name": "Angel Cartel Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364121/",
+        "id": 364121,
+        "name": "CreoDron Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364490/",
+        "id": 364490,
+        "name": "Senior Recruiter Light Assault Vehicle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365420/",
+        "id": 365420,
+        "name": "'LC-225' Saga-II"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365428/",
+        "id": 365428,
+        "name": "Saga-II"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368518/",
+        "id": 368518,
+        "name": "CreoDron Methana vX.1"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368537/",
+        "id": 368537,
+        "name": "'Quafe' Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368539/",
+        "id": 368539,
+        "name": "'Quafe' Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368546/",
+        "id": 368546,
+        "name": "'Quafe' Saga Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368547/",
+        "id": 368547,
+        "name": "'Quafe' Methana Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351354/",
+        "id": 351354,
+        "name": "Myron"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351355/",
+        "id": 351355,
+        "name": "Grimsnes"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356068/",
+        "id": 356068,
+        "name": "'AG-01' Grimsnes"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356069/",
+        "id": 356069,
+        "name": "'CD-41' Myron"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368533/",
+        "id": 368533,
+        "name": "'Quafe' Grimsnes"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368534/",
+        "id": 368534,
+        "name": "'Quafe' Myron"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353435/",
+        "id": 353435,
+        "name": "Weaponry"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353461/",
+        "id": 353461,
+        "name": "Assault Rifle Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353462/",
+        "id": 353462,
+        "name": "Assault Rifle Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353463/",
+        "id": 353463,
+        "name": "Forge Gun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353464/",
+        "id": 353464,
+        "name": "Forge Gun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353465/",
+        "id": 353465,
+        "name": "Laser Rifle Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353466/",
+        "id": 353466,
+        "name": "Laser Rifle Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353467/",
+        "id": 353467,
+        "name": "Heavy Machine Gun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353468/",
+        "id": 353468,
+        "name": "Heavy Machine Gun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353469/",
+        "id": 353469,
+        "name": "Mass Driver Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353470/",
+        "id": 353470,
+        "name": "Mass Driver Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353471/",
+        "id": 353471,
+        "name": "Swarm Launcher Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353472/",
+        "id": 353472,
+        "name": "Swarm Launcher Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353473/",
+        "id": 353473,
+        "name": "Scrambler Pistol Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353474/",
+        "id": 353474,
+        "name": "Scrambler Pistol Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353475/",
+        "id": 353475,
+        "name": "Sniper Rifle Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353476/",
+        "id": 353476,
+        "name": "Sniper Rifle Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353477/",
+        "id": 353477,
+        "name": "Submachine Gun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353478/",
+        "id": 353478,
+        "name": "Submachine Gun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353482/",
+        "id": 353482,
+        "name": "Demolitions"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353484/",
+        "id": 353484,
+        "name": "Grenadier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355212/",
+        "id": 355212,
+        "name": "Shotgun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355213/",
+        "id": 355213,
+        "name": "Shotgun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356658/",
+        "id": 356658,
+        "name": "Nova Knife Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356701/",
+        "id": 356701,
+        "name": "Nova Knife Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363360/",
+        "id": 363360,
+        "name": "Plasma Cannon Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363362/",
+        "id": 363362,
+        "name": "Plasma Cannon Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363788/",
+        "id": 363788,
+        "name": "Flaylock Pistol Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363789/",
+        "id": 363789,
+        "name": "Flaylock Pistol Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363861/",
+        "id": 363861,
+        "name": "Scrambler Rifle Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363862/",
+        "id": 363862,
+        "name": "Scrambler Rifle Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364531/",
+        "id": 364531,
+        "name": "Explosives"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364532/",
+        "id": 364532,
+        "name": "Heavy Weapon Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364533/",
+        "id": 364533,
+        "name": "Light Weapon Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364534/",
+        "id": 364534,
+        "name": "Sidearm Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364618/",
+        "id": 364618,
+        "name": "Handheld Weapon Upgrades"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364656/",
+        "id": 364656,
+        "name": "Assault Rifle Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364658/",
+        "id": 364658,
+        "name": "Assault Rifle Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364659/",
+        "id": 364659,
+        "name": "Assault Rifle Sharpshooter"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364661/",
+        "id": 364661,
+        "name": "Assault Rifle Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364662/",
+        "id": 364662,
+        "name": "Laser Rifle Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364663/",
+        "id": 364663,
+        "name": "Laser Rifle Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364665/",
+        "id": 364665,
+        "name": "Laser Rifle Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364666/",
+        "id": 364666,
+        "name": "Mass Driver Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364667/",
+        "id": 364667,
+        "name": "Mass Driver Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364668/",
+        "id": 364668,
+        "name": "Mass Driver Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364670/",
+        "id": 364670,
+        "name": "Plasma Cannon Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364671/",
+        "id": 364671,
+        "name": "Plasma Cannon Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364672/",
+        "id": 364672,
+        "name": "Plasma Cannon Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364674/",
+        "id": 364674,
+        "name": "Scrambler Rifle Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364675/",
+        "id": 364675,
+        "name": "Scrambler Rifle Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364677/",
+        "id": 364677,
+        "name": "Scrambler Rifle Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364678/",
+        "id": 364678,
+        "name": "Shotgun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364679/",
+        "id": 364679,
+        "name": "Shotgun Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364680/",
+        "id": 364680,
+        "name": "Shotgun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364682/",
+        "id": 364682,
+        "name": "Sniper Rifle Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364683/",
+        "id": 364683,
+        "name": "Sniper Rifle Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364685/",
+        "id": 364685,
+        "name": "Sniper Rifle Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364686/",
+        "id": 364686,
+        "name": "Swarm Launcher Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364687/",
+        "id": 364687,
+        "name": "Swarm Launcher Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364688/",
+        "id": 364688,
+        "name": "Swarm Launcher Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364690/",
+        "id": 364690,
+        "name": "Flaylock Pistol Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364691/",
+        "id": 364691,
+        "name": "Flaylock Pistol Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364692/",
+        "id": 364692,
+        "name": "Flaylock Pistol Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364694/",
+        "id": 364694,
+        "name": "Scrambler Pistol Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364695/",
+        "id": 364695,
+        "name": "Scrambler Pistol Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364696/",
+        "id": 364696,
+        "name": "Scrambler Pistol Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364698/",
+        "id": 364698,
+        "name": "Submachine Gun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364699/",
+        "id": 364699,
+        "name": "Submachine Gun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364700/",
+        "id": 364700,
+        "name": "Submachine Gun Sharpshooter"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364701/",
+        "id": 364701,
+        "name": "Submachine Gun Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364702/",
+        "id": 364702,
+        "name": "Forge Gun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364703/",
+        "id": 364703,
+        "name": "Forge Gun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364704/",
+        "id": 364704,
+        "name": "Forge Gun Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364706/",
+        "id": 364706,
+        "name": "Heavy Machine Gun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364707/",
+        "id": 364707,
+        "name": "Heavy Machine Gun Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364709/",
+        "id": 364709,
+        "name": "Heavy Machine Gun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365386/",
+        "id": 365386,
+        "name": "Rail Rifle Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365388/",
+        "id": 365388,
+        "name": "Rail Rifle Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365389/",
+        "id": 365389,
+        "name": "Rail Rifle Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365391/",
+        "id": 365391,
+        "name": "Rail Rifle Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365392/",
+        "id": 365392,
+        "name": "Rail Rifle Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365393/",
+        "id": 365393,
+        "name": "Combat Rifle Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365395/",
+        "id": 365395,
+        "name": "Combat Rifle Sharpshooter"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365396/",
+        "id": 365396,
+        "name": "Combat Rifle Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365397/",
+        "id": 365397,
+        "name": "Combat Rifle Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365399/",
+        "id": 365399,
+        "name": "Combat Rifle Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365400/",
+        "id": 365400,
+        "name": "Combat Rifle Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365401/",
+        "id": 365401,
+        "name": "Magsec SMG Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365405/",
+        "id": 365405,
+        "name": "Magsec SMG Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365406/",
+        "id": 365406,
+        "name": "Magsec SMG Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365407/",
+        "id": 365407,
+        "name": "Magsec SMG Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365408/",
+        "id": 365408,
+        "name": "Magsec SMG Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366587/",
+        "id": 366587,
+        "name": "Bolt Pistol Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366589/",
+        "id": 366589,
+        "name": "Bolt Pistol Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366590/",
+        "id": 366590,
+        "name": "Bolt Pistol Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366591/",
+        "id": 366591,
+        "name": "Bolt Pistol Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366592/",
+        "id": 366592,
+        "name": "Bolt Pistol Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366595/",
+        "id": 366595,
+        "name": "Ion Pistol Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366596/",
+        "id": 366596,
+        "name": "Ion Pistol Sharpshooter"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366597/",
+        "id": 366597,
+        "name": "Ion Pistol Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366598/",
+        "id": 366598,
+        "name": "Ion Pistol Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366599/",
+        "id": 366599,
+        "name": "Ion Pistol Rapid Reload"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366600/",
+        "id": 366600,
+        "name": "Ion Pistol Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367382/",
+        "id": 367382,
+        "name": "Nova Knife Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353408/",
+        "id": 353408,
+        "name": "Dropsuit Command"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353413/",
+        "id": 353413,
+        "name": "Minmatar Medium Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353685/",
+        "id": 353685,
+        "name": "Amarr Heavy Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353686/",
+        "id": 353686,
+        "name": "Caldari Medium Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353687/",
+        "id": 353687,
+        "name": "Gallente Light Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364570/",
+        "id": 364570,
+        "name": "Amarr Light Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364571/",
+        "id": 364571,
+        "name": "Amarr Medium Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364573/",
+        "id": 364573,
+        "name": "Caldari Light Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364575/",
+        "id": 364575,
+        "name": "Caldari Heavy Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364576/",
+        "id": 364576,
+        "name": "Minmatar Light Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364578/",
+        "id": 364578,
+        "name": "Minmatar Heavy Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364580/",
+        "id": 364580,
+        "name": "Gallente Medium Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364581/",
+        "id": 364581,
+        "name": "Gallente Heavy Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364594/",
+        "id": 364594,
+        "name": "Amarr Scout Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364597/",
+        "id": 364597,
+        "name": "Caldari Scout Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364599/",
+        "id": 364599,
+        "name": "Minmatar Scout Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364601/",
+        "id": 364601,
+        "name": "Amarr Sentinel Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364602/",
+        "id": 364602,
+        "name": "Amarr Commando Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364603/",
+        "id": 364603,
+        "name": "Caldari Commando Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364604/",
+        "id": 364604,
+        "name": "Caldari Sentinel Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364605/",
+        "id": 364605,
+        "name": "Gallente Sentinel Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364606/",
+        "id": 364606,
+        "name": "Gallente Commando Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364607/",
+        "id": 364607,
+        "name": "Minmatar Sentinel Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364608/",
+        "id": 364608,
+        "name": "Minmatar Commando Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364609/",
+        "id": 364609,
+        "name": "Amarr Assault Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364610/",
+        "id": 364610,
+        "name": "Amarr Logistics Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364611/",
+        "id": 364611,
+        "name": "Caldari Assault Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364612/",
+        "id": 364612,
+        "name": "Caldari Logistics Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364613/",
+        "id": 364613,
+        "name": "Gallente Assault Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364614/",
+        "id": 364614,
+        "name": "Gallente Logistics Dropsuit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364615/",
+        "id": 364615,
+        "name": "Minmatar Assault Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364616/",
+        "id": 364616,
+        "name": "Minmatar Logistics Dropsuit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364617/",
+        "id": 364617,
+        "name": "Gallente Scout Dropsuits"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353381/",
+        "id": 353381,
+        "name": "Vehicle Command"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353386/",
+        "id": 353386,
+        "name": "LAV Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353387/",
+        "id": 353387,
+        "name": "HAV Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353388/",
+        "id": 353388,
+        "name": "Dropship Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364943/",
+        "id": 364943,
+        "name": "Caldari Assault Dropship"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364945/",
+        "id": 364945,
+        "name": "Gallente Assault Dropship"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366228/",
+        "id": 366228,
+        "name": "Assault Dropships"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353317/",
+        "id": 353317,
+        "name": "Large Blaster Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353318/",
+        "id": 353318,
+        "name": "Large Blaster Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353322/",
+        "id": 353322,
+        "name": "Large Missile Launcher Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353323/",
+        "id": 353323,
+        "name": "Large Missile Launcher Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353326/",
+        "id": 353326,
+        "name": "Small Blaster Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353327/",
+        "id": 353327,
+        "name": "Small Blaster Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353330/",
+        "id": 353330,
+        "name": "Small Missile Launcher Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353331/",
+        "id": 353331,
+        "name": "Small Missile Launcher Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353335/",
+        "id": 353335,
+        "name": "Turret Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365844/",
+        "id": 365844,
+        "name": "Large Railgun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365845/",
+        "id": 365845,
+        "name": "Small Railgun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365848/",
+        "id": 365848,
+        "name": "Small Blaster Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365850/",
+        "id": 365850,
+        "name": "Small Blaster Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365851/",
+        "id": 365851,
+        "name": "Small Blaster Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365853/",
+        "id": 365853,
+        "name": "Small Missile Launcher Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365854/",
+        "id": 365854,
+        "name": "Small Missile Launcher Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365855/",
+        "id": 365855,
+        "name": "Small Missile Launcher Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365857/",
+        "id": 365857,
+        "name": "Small Railgun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365859/",
+        "id": 365859,
+        "name": "Small Railgun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365860/",
+        "id": 365860,
+        "name": "Small Railgun Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365861/",
+        "id": 365861,
+        "name": "Small Railgun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365864/",
+        "id": 365864,
+        "name": "Large Railgun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365865/",
+        "id": 365865,
+        "name": "Large Railgun Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365866/",
+        "id": 365866,
+        "name": "Large Railgun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365868/",
+        "id": 365868,
+        "name": "Large Railgun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365870/",
+        "id": 365870,
+        "name": "Large Blaster Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365872/",
+        "id": 365872,
+        "name": "Large Blaster Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365873/",
+        "id": 365873,
+        "name": "Large Blaster Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365875/",
+        "id": 365875,
+        "name": "Large Missile Launcher Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365876/",
+        "id": 365876,
+        "name": "Large Missile Launcher Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365877/",
+        "id": 365877,
+        "name": "Large Missile Launcher Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365878/",
+        "id": 365878,
+        "name": "Large Turret Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365879/",
+        "id": 365879,
+        "name": "Small Turret Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353336/",
+        "id": 353336,
+        "name": "Vehicle Turret Upgrades"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365893/",
+        "id": 365893,
+        "name": "Damage Amplifier Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355210/",
+        "id": 355210,
+        "name": "Passive Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355218/",
+        "id": 355218,
+        "name": "Passive Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355219/",
+        "id": 355219,
+        "name": "Passive Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355558/",
+        "id": 355558,
+        "name": "Passive Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365433/",
+        "id": 365433,
+        "name": "Passive Omega-Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365434/",
+        "id": 365434,
+        "name": "Passive Omega-Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365435/",
+        "id": 365435,
+        "name": "Passive Omega-Booster (90-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365446/",
+        "id": 365446,
+        "name": "Passive Booster (15-minute) [QA]"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365909/",
+        "id": 365909,
+        "name": "Passive Omega-Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365912/",
+        "id": 365912,
+        "name": "Passive Omega-Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365913/",
+        "id": 365913,
+        "name": "Passive Omega-Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365914/",
+        "id": 365914,
+        "name": "Passive Omega-Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365924/",
+        "id": 365924,
+        "name": "Passive Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365925/",
+        "id": 365925,
+        "name": "Passive Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365926/",
+        "id": 365926,
+        "name": "Passive Booster (90-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354643/",
+        "id": 354643,
+        "name": "Active Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354644/",
+        "id": 354644,
+        "name": "Active Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355217/",
+        "id": 355217,
+        "name": "Active Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355561/",
+        "id": 355561,
+        "name": "Active Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364094/",
+        "id": 364094,
+        "name": "Active Omega-Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364101/",
+        "id": 364101,
+        "name": "Active Recruit-Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364471/",
+        "id": 364471,
+        "name": "Staff Recruiter Active Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364472/",
+        "id": 364472,
+        "name": "Staff Recruiter Active Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364477/",
+        "id": 364477,
+        "name": "Staff Recruiter Active Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364478/",
+        "id": 364478,
+        "name": "Staff Recruiter Active Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364479/",
+        "id": 364479,
+        "name": "Staff Recruiter Active Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365915/",
+        "id": 365915,
+        "name": "Active Omega-Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365916/",
+        "id": 365916,
+        "name": "Active Omega-Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365917/",
+        "id": 365917,
+        "name": "Active Omega-Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365918/",
+        "id": 365918,
+        "name": "Active Omega-Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365919/",
+        "id": 365919,
+        "name": "Active Omega-Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365920/",
+        "id": 365920,
+        "name": "Active Omega-Booster (90-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365921/",
+        "id": 365921,
+        "name": "Active Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365922/",
+        "id": 365922,
+        "name": "Active Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365923/",
+        "id": 365923,
+        "name": "Active Booster (90-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352592/",
+        "id": 352592,
+        "name": "Militia Amarr Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352593/",
+        "id": 352593,
+        "name": "Militia Minmatar Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352596/",
+        "id": 352596,
+        "name": "Militia Gallente Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354941/",
+        "id": 354941,
+        "name": "Militia Caldari Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355720/",
+        "id": 355720,
+        "name": "'Skinweave' Militia Caldari Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355767/",
+        "id": 355767,
+        "name": "'Skinweave' Militia Gallente Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355768/",
+        "id": 355768,
+        "name": "'Skinweave' Militia Minmatar Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355771/",
+        "id": 355771,
+        "name": "'Skinweave' Militia Amarr Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356020/",
+        "id": 356020,
+        "name": "'Thale' Militia Gallente Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364105/",
+        "id": 364105,
+        "name": "Recruit Militia Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364317/",
+        "id": 364317,
+        "name": "Staff Recruiter Militia Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364952/",
+        "id": 364952,
+        "name": "Militia Minmatar Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364955/",
+        "id": 364955,
+        "name": "Militia Amarr Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364956/",
+        "id": 364956,
+        "name": "Militia Gallente Medium Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366695/",
+        "id": 366695,
+        "name": "Militia Caldari Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366696/",
+        "id": 366696,
+        "name": "Militia Gallente Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366697/",
+        "id": 366697,
+        "name": "Militia Minmatar Heavy Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366736/",
+        "id": 366736,
+        "name": "Militia Caldari Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/366737/",
+        "id": 366737,
+        "name": "Militia Amarr Light Frame"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354106/",
+        "id": 354106,
+        "name": "Militia Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354107/",
+        "id": 354107,
+        "name": "Militia Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354108/",
+        "id": 354108,
+        "name": "Militia Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355428/",
+        "id": 355428,
+        "name": "Militia Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356843/",
+        "id": 356843,
+        "name": "Militia Drop Uplink Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356844/",
+        "id": 356844,
+        "name": "Militia Nanohive Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356845/",
+        "id": 356845,
+        "name": "Militia Repair Tool Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356846/",
+        "id": 356846,
+        "name": "Militia Nanite Injector Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353742/",
+        "id": 353742,
+        "name": "Militia Shield Extender"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353743/",
+        "id": 353743,
+        "name": "Militia Shield Recharger"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353744/",
+        "id": 353744,
+        "name": "Militia Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353931/",
+        "id": 353931,
+        "name": "Militia Armor Plates"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353932/",
+        "id": 353932,
+        "name": "Militia Armor Repairer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353933/",
+        "id": 353933,
+        "name": "Militia Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353934/",
+        "id": 353934,
+        "name": "Militia Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353936/",
+        "id": 353936,
+        "name": "Militia Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354011/",
+        "id": 354011,
+        "name": "Militia CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354012/",
+        "id": 354012,
+        "name": "Militia PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355421/",
+        "id": 355421,
+        "name": "Militia Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355422/",
+        "id": 355422,
+        "name": "Militia Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355523/",
+        "id": 355523,
+        "name": "Militia Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355591/",
+        "id": 355591,
+        "name": "Militia Shield Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356629/",
+        "id": 356629,
+        "name": "Militia Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356708/",
+        "id": 356708,
+        "name": "Militia Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356711/",
+        "id": 356711,
+        "name": "Militia Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356788/",
+        "id": 356788,
+        "name": "Militia Armor Plates Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356789/",
+        "id": 356789,
+        "name": "Militia Armor Repairer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356791/",
+        "id": 356791,
+        "name": "Militia Kinetic Catalyzer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356792/",
+        "id": 356792,
+        "name": "Militia Cardiac Regulator Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356793/",
+        "id": 356793,
+        "name": "Militia Codebreaker Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356794/",
+        "id": 356794,
+        "name": "Militia CPU Upgrade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356795/",
+        "id": 356795,
+        "name": "Militia Precision Enhancer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356796/",
+        "id": 356796,
+        "name": "Militia Profile Dampener Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356797/",
+        "id": 356797,
+        "name": "Militia Range Amplifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356798/",
+        "id": 356798,
+        "name": "Militia PG Upgrade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356799/",
+        "id": 356799,
+        "name": "Militia Shield Extender Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356800/",
+        "id": 356800,
+        "name": "Militia Shield Recharger Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356801/",
+        "id": 356801,
+        "name": "Militia Shield Regulator Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356802/",
+        "id": 356802,
+        "name": "Militia Heavy Damage Modifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356803/",
+        "id": 356803,
+        "name": "Militia Light Damage Modifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356804/",
+        "id": 356804,
+        "name": "Militia Sidearm Damage Modifier Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356805/",
+        "id": 356805,
+        "name": "Militia Myofibril Stimulant Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355375/",
+        "id": 355375,
+        "name": "Militia Light Armor Repairer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355402/",
+        "id": 355402,
+        "name": "Militia Heavy Armor Repairer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355403/",
+        "id": 355403,
+        "name": "Militia Light Shield Booster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355404/",
+        "id": 355404,
+        "name": "Militia Heavy Shield Booster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355405/",
+        "id": 355405,
+        "name": "Militia 60mm Armor Plates"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355406/",
+        "id": 355406,
+        "name": "Militia 120mm Armor Plates"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355409/",
+        "id": 355409,
+        "name": "Militia CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355411/",
+        "id": 355411,
+        "name": "Militia Powergrid Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355413/",
+        "id": 355413,
+        "name": "Militia Light Shield Extender "
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355414/",
+        "id": 355414,
+        "name": "Militia Heavy Shield Extender"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355811/",
+        "id": 355811,
+        "name": "Militia Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355927/",
+        "id": 355927,
+        "name": "Militia Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356854/",
+        "id": 356854,
+        "name": "Militia Light Armor Repairer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356855/",
+        "id": 356855,
+        "name": "Militia Heavy Armor Repairer Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356857/",
+        "id": 356857,
+        "name": "Militia 120mm Armor Plates Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356859/",
+        "id": 356859,
+        "name": "Militia 60mm Armor Plates Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356860/",
+        "id": 356860,
+        "name": "Militia Light Shield Booster Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356861/",
+        "id": 356861,
+        "name": "Militia Heavy Shield Booster Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356862/",
+        "id": 356862,
+        "name": "Militia Light Shield Extender Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356863/",
+        "id": 356863,
+        "name": "Militia Heavy Shield Extender Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356868/",
+        "id": 356868,
+        "name": "Militia CPU Upgrade Unit Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356870/",
+        "id": 356870,
+        "name": "Militia Powergrid Upgrade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363096/",
+        "id": 363096,
+        "name": "Militia Mobile CRU Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364248/",
+        "id": 364248,
+        "name": "Militia Scanner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364250/",
+        "id": 364250,
+        "name": "Militia Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365902/",
+        "id": 365902,
+        "name": "Militia Armor Hardener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365903/",
+        "id": 365903,
+        "name": "Militia Shield Hardener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365904/",
+        "id": 365904,
+        "name": "Militia Railgun Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365905/",
+        "id": 365905,
+        "name": "Militia Blaster Ammo Expansion Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365906/",
+        "id": 365906,
+        "name": "Militia Railgun Ammo Expansion Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365907/",
+        "id": 365907,
+        "name": "Militia Missile Ammo Expansion Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365908/",
+        "id": 365908,
+        "name": "Militia Mobile CRU"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365956/",
+        "id": 365956,
+        "name": "Militia Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352304/",
+        "id": 352304,
+        "name": "Militia 20GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352305/",
+        "id": 352305,
+        "name": "Militia 80GJ Railgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352313/",
+        "id": 352313,
+        "name": "Militia 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352314/",
+        "id": 352314,
+        "name": "Militia 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353289/",
+        "id": 353289,
+        "name": "Militia MT-1 Missile Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353486/",
+        "id": 353486,
+        "name": "Onikuma"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353808/",
+        "id": 353808,
+        "name": "Baloch"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355374/",
+        "id": 355374,
+        "name": "Sica"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355470/",
+        "id": 355470,
+        "name": "Soma"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355472/",
+        "id": 355472,
+        "name": "Viper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355473/",
+        "id": 355473,
+        "name": "Gorgon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356871/",
+        "id": 356871,
+        "name": "Viper Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356872/",
+        "id": 356872,
+        "name": "Gorgon Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356873/",
+        "id": 356873,
+        "name": "Sica Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356874/",
+        "id": 356874,
+        "name": "Soma Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356875/",
+        "id": 356875,
+        "name": "Onikuma Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356876/",
+        "id": 356876,
+        "name": "Baloch Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364246/",
+        "id": 364246,
+        "name": "CreoDron Transport Dropship"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364247/",
+        "id": 364247,
+        "name": "Kaalakiota Recon Dropship"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353120/",
+        "id": 353120,
+        "name": "Militia Assault Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353140/",
+        "id": 353140,
+        "name": "Militia Submachine Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353175/",
+        "id": 353175,
+        "name": "Militia Sniper Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353193/",
+        "id": 353193,
+        "name": "Militia Swarm Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353741/",
+        "id": 353741,
+        "name": "Militia Locus Grenade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353929/",
+        "id": 353929,
+        "name": "Militia Scrambler Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354937/",
+        "id": 354937,
+        "name": "Militia Shotgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356847/",
+        "id": 356847,
+        "name": "Militia Locus Grenade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356848/",
+        "id": 356848,
+        "name": "Militia Assault Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356849/",
+        "id": 356849,
+        "name": "Militia Submachine Gun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356850/",
+        "id": 356850,
+        "name": "Militia Sniper Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356851/",
+        "id": 356851,
+        "name": "Militia Swarm Launcher Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356852/",
+        "id": 356852,
+        "name": "Militia Scrambler Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356853/",
+        "id": 356853,
+        "name": "Militia Shotgun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363309/",
+        "id": 363309,
+        "name": "Militia Forge Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364102/",
+        "id": 364102,
+        "name": "Recruit Assault Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364103/",
+        "id": 364103,
+        "name": "Recruit Submachine Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367223/",
+        "id": 367223,
+        "name": "Militia Scrambler Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367226/",
+        "id": 367226,
+        "name": "Militia Rail Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367227/",
+        "id": 367227,
+        "name": "Militia Combat Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367228/",
+        "id": 367228,
+        "name": "Militia Plasma Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367229/",
+        "id": 367229,
+        "name": "Militia Laser Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367230/",
+        "id": 367230,
+        "name": "Militia Mass Driver"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367436/",
+        "id": 367436,
+        "name": "Militia Ion Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367437/",
+        "id": 367437,
+        "name": "Militia Bolt Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367439/",
+        "id": 367439,
+        "name": "Militia Magsec SMG"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367440/",
+        "id": 367440,
+        "name": "Militia Heavy Machine Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367472/",
+        "id": 367472,
+        "name": "Militia Flaylock Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367586/",
+        "id": 367586,
+        "name": "Militia Nova Knives"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367587/",
+        "id": 367587,
+        "name": "Militia Flaylock Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367589/",
+        "id": 367589,
+        "name": "Militia Bolt Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367590/",
+        "id": 367590,
+        "name": "Militia Ion Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367591/",
+        "id": 367591,
+        "name": "Militia Nova Knife Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367592/",
+        "id": 367592,
+        "name": "Militia Magsec SMG Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367621/",
+        "id": 367621,
+        "name": "Militia Scrambler Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367622/",
+        "id": 367622,
+        "name": "Militia Laser Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367623/",
+        "id": 367623,
+        "name": "Militia Rail Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367624/",
+        "id": 367624,
+        "name": "Militia Combat Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367625/",
+        "id": 367625,
+        "name": "Militia Plasma Cannon Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367627/",
+        "id": 367627,
+        "name": "Militia Heavy Machine Gun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367628/",
+        "id": 367628,
+        "name": "Militia Forge Gun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367629/",
+        "id": 367629,
+        "name": "Militia Mass Driver Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367630/",
+        "id": 367630,
+        "name": "Militia Flux Grenade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367631/",
+        "id": 367631,
+        "name": "Militia Flux Grenade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367632/",
+        "id": 367632,
+        "name": "Militia AV Grenade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367633/",
+        "id": 367633,
+        "name": "Militia AV Grenade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367992/",
+        "id": 367992,
+        "name": "Militia Assault Combat Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367994/",
+        "id": 367994,
+        "name": "Militia Assault Scrambler Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367996/",
+        "id": 367996,
+        "name": "Militia Assault Rail Rifle"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

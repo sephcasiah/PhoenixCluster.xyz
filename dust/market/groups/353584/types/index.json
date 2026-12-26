@@ -1,0 +1,220 @@
+{
+  "totalCount": 30,
+  "totalCount_str": "30",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351696/",
+        "id": 351696,
+        "name": "Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351697/",
+        "id": 351697,
+        "name": "Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351698/",
+        "id": 351698,
+        "name": "Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352017/",
+        "id": 352017,
+        "name": "'Scalar' Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352042/",
+        "id": 352042,
+        "name": "'Dimension' Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352043/",
+        "id": 352043,
+        "name": "'Vector' Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354667/",
+        "id": 354667,
+        "name": "Basic Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354669/",
+        "id": 354669,
+        "name": "Basic Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355517/",
+        "id": 355517,
+        "name": "Enhanced Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355518/",
+        "id": 355518,
+        "name": "Complex Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355519/",
+        "id": 355519,
+        "name": "'Cataract' Basic Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355520/",
+        "id": 355520,
+        "name": "'Nyctalus' Enhanced Profile Damper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355521/",
+        "id": 355521,
+        "name": "'Miosis' Complex Profile Damper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356526/",
+        "id": 356526,
+        "name": "Basic Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356562/",
+        "id": 356562,
+        "name": "Advanced Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356563/",
+        "id": 356563,
+        "name": "Complex Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356564/",
+        "id": 356564,
+        "name": "'Visio' Basic Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356565/",
+        "id": 356565,
+        "name": "'Diaemus' Enhanced Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356566/",
+        "id": 356566,
+        "name": "'Auga' Complex Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356567/",
+        "id": 356567,
+        "name": "Enhanced Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356703/",
+        "id": 356703,
+        "name": "'Oculus' Basic Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356704/",
+        "id": 356704,
+        "name": "'Ultrasonic' Enhanced Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356705/",
+        "id": 356705,
+        "name": "'Sjon' Complex Range Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356707/",
+        "id": 356707,
+        "name": "Complex Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355566/",
+        "id": 355566,
+        "name": "Enhanced Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355567/",
+        "id": 355567,
+        "name": "Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355568/",
+        "id": 355568,
+        "name": "Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355569/",
+        "id": 355569,
+        "name": "'Pandemic' Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355570/",
+        "id": 355570,
+        "name": "'Pathogen' Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355571/",
+        "id": 355571,
+        "name": "'Contagion' Enhanced Codebreaker"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

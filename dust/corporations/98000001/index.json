@@ -1,0 +1,81 @@
+{
+  "href": "https://phoenixcluster.xyz/dust/corporations/98000001/",
+  "id": "98000001",
+  "corporationID": 98000001,
+  "corporationID_str": "98000001",
+  "name": "Phoenix Corporation",
+  "displayName": "Phoenix Corporation",
+  "ticker": "PHX",
+  "description": "The Phoenix Corporation was established to provide a home for all mercenaries who answer the call of Project Phoenix. Whether you are a veteran of New Eden or a fresh recruit, you are welcome here. Fight well. Die with honor. Rise again.",
+  "alliance": {
+    "href": "",
+    "id": "",
+    "name": ""
+  },
+  "homepage": "",
+  "acceptApplications": false,
+  "taxRate": 0.0,
+  "shares": 0,
+  "isNpcCorporation": true,
+  "founder": {
+    "id": "1000000001",
+    "name": "Vael Serrath",
+    "href": "https://phoenixcluster.xyz/dust/characters/1000000001/"
+  },
+  "headquarters": {
+    "href": "",
+    "id": 0,
+    "name": ""
+  },
+  "ceo": {
+    "id": "1000000001",
+    "name": "Vael Serrath",
+    "href": "https://phoenixcluster.xyz/dust/characters/1000000001/"
+  },
+  "deposit": "https://phoenixcluster.xyz/dust/corporations/98000001/accounts/10000/",
+  "logo": {
+    "logo": {},
+    "32x32": {
+      "href": "https://phoenixcluster.xyz/dust/corporations/98000001/logo/32/"
+    },
+    "64x64": {
+      "href": "https://phoenixcluster.xyz/dust/corporations/98000001/logo/64/"
+    },
+    "128x128": {
+      "href": "https://phoenixcluster.xyz/dust/corporations/98000001/logo/128/"
+    },
+    "256x256": {
+      "href": "https://phoenixcluster.xyz/dust/corporations/98000001/logo/256/"
+    }
+  },
+  "members": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/members/",
+    "count": 2
+  },
+  "applications": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/applications/"
+  },
+  "accounts": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/accounts/"
+  },
+  "contracts": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/contracts/"
+  },
+  "contractOffers": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/contractoffers/"
+  },
+  "conflicts": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/conflicts/"
+  },
+  "districts": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/districts/"
+  },
+  "membersRoles": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/membersroles/"
+  },
+  "private": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/98000001/private/"
+  },
+  "contentType": "application/vnd.ccp.eve.Corporation-v2+json",
+  "cachedUntil": "2026-12-26T06:43:53Z"
+}

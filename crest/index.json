@@ -1,1 +1,82 @@
-{"keepAlive":{"href":"https://phoenixcluster.xyz/"},"decode":{"href":"https://phoenixcluster.xyz/decode/"},"infantryMarketGroups":{"href":"https://phoenixcluster.xyz/market/groups/350001/"},"documents":{"href":"https://phoenixcluster.xyz/document_map/"},"authEndpoint":{"href":"https://phoenixcluster.xyz/dust/auth/","username":"https://phoenixcluster.xyz/dust/auth/"},"configuration":{"href":"https://phoenixcluster.xyz/configuration/"},"clients":{"dust":{"href":"https://phoenixcluster.xyz/dust/server/"}},"devices":{"href":"https://phoenixcluster.xyz/devices/register"},"crestEndpoint":{"href":"https://phoenixcluster.xyz/crest/"},"user":{"href":"https://phoenixcluster.xyz/user/"},"pathToGame":{"href":"https://phoenixcluster.xyz/document_map/"},"contentStreaming":{"href":"https://phoenixcluster.xyz/content_streaming/manifest/"},"races":{"href":"https://phoenixcluster.xyz/static_data/races/"},"bloodlines":{"href":"https://phoenixcluster.xyz/static_data/bloodlines/"},"dustSpecialties":{"href":"https://phoenixcluster.xyz/static_data/specialties/"},"dustPortraits":{"href":"https://phoenixcluster.xyz/static_data/portraits/"},"mercenaries":{"href":"https://phoenixcluster.xyz/mercenaries/"},"battleQueues":{"href":"https://phoenixcluster.xyz/battle/queues/"},"battles":{"href":"https://phoenixcluster.xyz/battle/battles/"},"squads":{"href":"https://phoenixcluster.xyz/squads/"},"loyaltyStores":{"href":"https://phoenixcluster.xyz/loyaltystores/"},"virtualGoodStore":{"href":"https://phoenixcluster.xyz/vgs/"},"battleTheatres":{"href":"https://phoenixcluster.xyz/battleTheatres/"},"map":{"href":"https://phoenixcluster.xyz/map/"},"channels":{"href":"https://phoenixcluster.xyz/chat/channels/"},"corporations":{"href":"https://phoenixcluster.xyz/corporations/"},"time":{"href":"https://phoenixcluster.xyz/time/"},"districtAttackable":{"href":"https://phoenixcluster.xyz/districts/attackable/"},"districtReinforce":{"href":"https://phoenixcluster.xyz/districts/reinforce/"},"districtInfrastructure":{"href":"https://phoenixcluster.xyz/districts/infrastructure/"},"corporationRoles":{"href":"https://phoenixcluster.xyz/corporation/roles/"}}
+{
+  "mercenaries": {
+    "href": "https://phoenixcluster.xyz/dust/characters/"
+  },
+  "oauthToken": {
+    "href": "https://phoenixcluster.xyz/oauth/token"
+  },
+  "configuration": {
+    "href": "https://phoenixcluster.xyz/dust/configuration/"
+  },
+  "battleQueues": {
+    "href": "https://phoenixcluster.xyz/dust/battlequeues/"
+  },
+  "battles": {
+    "href": "https://phoenixcluster.xyz/dust/battles/"
+  },
+  "channels": {
+    "href": "https://phoenixcluster.xyz/dust/channels/"
+  },
+  "squads": {
+    "href": "https://phoenixcluster.xyz/dust/squads/"
+  },
+  "crestEndpoint": {
+    "href": "https://phoenixcluster.xyz/"
+  },
+  "authEndpoint": {
+    "href": "https://phoenixcluster.xyz/dust/auth/login/"
+  },
+  "races": {
+    "href": "https://phoenixcluster.xyz/dust/races/"
+  },
+  "bloodlines": {
+    "href": "https://phoenixcluster.xyz/dust/bloodlines/"
+  },
+  "specialties": {
+    "href": "https://phoenixcluster.xyz/dust/specialties/"
+  },
+  "dustSpecialties": {
+    "href": "https://phoenixcluster.xyz/dust/specialties/"
+  },
+  "portraits": {
+    "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/"
+  },
+  "dustPortraits": {
+    "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/"
+  },
+  "documents": {
+    "href": "https://phoenixcluster.xyz/documents/"
+  },
+  "characters": {
+    "href": "https://phoenixcluster.xyz/dust/characters/"
+  },
+  "corporations": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/"
+  },
+  "market": {
+    "href": "https://phoenixcluster.xyz/dust/market/"
+  },
+  "dust": {
+    "href": "https://phoenixcluster.xyz/dust/"
+  },
+  "pathToGame": {
+    "href": "https://phoenixcluster.xyz/dust/pathToGame/"
+  },
+  "contentStreaming": {
+    "href": "https://phoenixcluster.xyz/dust/contentStreaming/"
+  },
+  "serverName": "Phoenix DUST 514 Private Server",
+  "serverVersion": "PHX-CREST/2026-05-20T16:00:00",
+  "userAgent": "DUST514/6.0.0",
+  "clients": {
+    "dust": {
+      "href": "https://phoenixcluster.xyz/dust/"
+    }
+  },
+  "userCounts": {
+    "dust": 0,
+    "eve": 0
+  },
+  "contentType": "application/vnd.ccp.eve.Api-v3+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

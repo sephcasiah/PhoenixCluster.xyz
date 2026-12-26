@@ -1,1 +1,255 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353317/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353318/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353322/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353323/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353326/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353327/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353330/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353331/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353335/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365844/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365845/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365848/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365850/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365851/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365853/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365854/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365855/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365857/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365859/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365860/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365861/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365864/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365865/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365866/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365868/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365870/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365872/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365873/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365875/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365876/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365877/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365878/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365879/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353715/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353336/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353716/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365893/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353716/"}}]}
+{
+  "totalCount": 35,
+  "totalCount_str": "35",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353317/",
+        "id": 353317,
+        "name": "Large Blaster Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353318/",
+        "id": 353318,
+        "name": "Large Blaster Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353322/",
+        "id": 353322,
+        "name": "Large Missile Launcher Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353323/",
+        "id": 353323,
+        "name": "Large Missile Launcher Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353326/",
+        "id": 353326,
+        "name": "Small Blaster Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353327/",
+        "id": 353327,
+        "name": "Small Blaster Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353330/",
+        "id": 353330,
+        "name": "Small Missile Launcher Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353331/",
+        "id": 353331,
+        "name": "Small Missile Launcher Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353335/",
+        "id": 353335,
+        "name": "Turret Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365844/",
+        "id": 365844,
+        "name": "Large Railgun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365845/",
+        "id": 365845,
+        "name": "Small Railgun Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365848/",
+        "id": 365848,
+        "name": "Small Blaster Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365850/",
+        "id": 365850,
+        "name": "Small Blaster Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365851/",
+        "id": 365851,
+        "name": "Small Blaster Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365853/",
+        "id": 365853,
+        "name": "Small Missile Launcher Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365854/",
+        "id": 365854,
+        "name": "Small Missile Launcher Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365855/",
+        "id": 365855,
+        "name": "Small Missile Launcher Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365857/",
+        "id": 365857,
+        "name": "Small Railgun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365859/",
+        "id": 365859,
+        "name": "Small Railgun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365860/",
+        "id": 365860,
+        "name": "Small Railgun Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365861/",
+        "id": 365861,
+        "name": "Small Railgun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365864/",
+        "id": 365864,
+        "name": "Large Railgun Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365865/",
+        "id": 365865,
+        "name": "Large Railgun Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365866/",
+        "id": 365866,
+        "name": "Large Railgun Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365868/",
+        "id": 365868,
+        "name": "Large Railgun Proficiency"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365870/",
+        "id": 365870,
+        "name": "Large Blaster Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365872/",
+        "id": 365872,
+        "name": "Large Blaster Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365873/",
+        "id": 365873,
+        "name": "Large Blaster Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365875/",
+        "id": 365875,
+        "name": "Large Missile Launcher Fitting Optimization"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365876/",
+        "id": 365876,
+        "name": "Large Missile Launcher Ammo Capacity"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365877/",
+        "id": 365877,
+        "name": "Large Missile Launcher Reload Systems"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365878/",
+        "id": 365878,
+        "name": "Large Turret Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365879/",
+        "id": 365879,
+        "name": "Small Turret Operation"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353336/",
+        "id": 353336,
+        "name": "Vehicle Turret Upgrades"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365893/",
+        "id": 365893,
+        "name": "Damage Amplifier Fitting Optimization"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

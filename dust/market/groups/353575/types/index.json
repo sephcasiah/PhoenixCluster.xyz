@@ -1,0 +1,129 @@
+{
+  "totalCount": 17,
+  "totalCount_str": "17",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351915/",
+        "id": 351915,
+        "name": "Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353247/",
+        "id": 353247,
+        "name": "Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355435/",
+        "id": 355435,
+        "name": "Hacked Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363412/",
+        "id": 363412,
+        "name": "'Terminus' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364564/",
+        "id": 364564,
+        "name": "'Templar' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352493/",
+        "id": 352493,
+        "name": "'Dawnpyre' R-9 Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353248/",
+        "id": 353248,
+        "name": "R-9 Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353249/",
+        "id": 353249,
+        "name": "N-11/A Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353250/",
+        "id": 353250,
+        "name": "P-13 Quantum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353251/",
+        "id": 353251,
+        "name": "Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353252/",
+        "id": 353252,
+        "name": "Viziam Gauged Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353253/",
+        "id": 353253,
+        "name": "Viziam Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353254/",
+        "id": 353254,
+        "name": "'Proxy' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353255/",
+        "id": 353255,
+        "name": "'Abyss' Carthum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355267/",
+        "id": 355267,
+        "name": "'Void' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364784/",
+        "id": 364784,
+        "name": "Viziam Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364785/",
+        "id": 364785,
+        "name": "Viziam Quantum Drop Uplink"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,76 @@
+{
+  "races": {
+    "href": "https://phoenixcluster.xyz/dust/races/"
+  },
+  "bloodlines": {
+    "href": "https://phoenixcluster.xyz/dust/bloodlines/"
+  },
+  "specialties": {
+    "href": "https://phoenixcluster.xyz/dust/specialties/"
+  },
+  "dustSpecialties": {
+    "href": "https://phoenixcluster.xyz/dust/specialties/"
+  },
+  "portraits": {
+    "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/"
+  },
+  "dustPortraits": {
+    "href": "https://phoenixcluster.xyz/dust/portraits/mercenary/"
+  },
+  "documents": {
+    "href": "https://phoenixcluster.xyz/documents/"
+  },
+  "characters": {
+    "href": "https://phoenixcluster.xyz/dust/characters/"
+  },
+  "corporations": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/"
+  },
+  "market": {
+    "href": "https://phoenixcluster.xyz/dust/market/"
+  },
+  "infantryMarketGroups": {
+    "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+  },
+  "corporationRoles": {
+    "href": "https://phoenixcluster.xyz/dust/corporations/roles/"
+  },
+  "battleTheatres": {
+    "href": "https://phoenixcluster.xyz/dust/battletheatres/"
+  },
+  "loyaltyStores": {
+    "href": "https://phoenixcluster.xyz/dust/loyaltystores/"
+  },
+  "districtAttackable": {
+    "href": "https://phoenixcluster.xyz/dust/districts/attackable/"
+  },
+  "districtReinforce": {
+    "href": "https://phoenixcluster.xyz/dust/districts/reinforce/"
+  },
+  "districtInfrastructure": {
+    "href": "https://phoenixcluster.xyz/dust/districts/infrastructure/"
+  },
+  "map": {
+    "href": "https://phoenixcluster.xyz/dust/map/"
+  },
+  "virtualGoodStore": {
+    "href": "https://phoenixcluster.xyz/vgs/"
+  },
+  "decode": {
+    "href": "https://phoenixcluster.xyz/dust/decode/"
+  },
+  "devices": {
+    "href": "https://phoenixcluster.xyz/dust/devices/"
+  },
+  "keepAlive": {
+    "href": "https://phoenixcluster.xyz/dust/keepAlive/"
+  },
+  "time": {
+    "href": "https://phoenixcluster.xyz/time/"
+  },
+  "checkpoints": {
+    "href": "https://phoenixcluster.xyz/dust/checkpoints/"
+  },
+  "contentType": "application/vnd.ccp.eve.DustRoot-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

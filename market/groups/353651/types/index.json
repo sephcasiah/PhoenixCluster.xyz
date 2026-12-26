@@ -1,1 +1,66 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/355475/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353651/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355479/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353651/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356207/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353651/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351278/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351824/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356072/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356073/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364171/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364172/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368531/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368532/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368880/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368887/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353657/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368882/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368885/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368889/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368891/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368923/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368881/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368884/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368888/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368890/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/368922/"}}]}
+{
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351278/",
+        "id": 351278,
+        "name": "Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351824/",
+        "id": 351824,
+        "name": "Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356072/",
+        "id": 356072,
+        "name": "'AI-102' Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356073/",
+        "id": 356073,
+        "name": "'HC-130' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364171/",
+        "id": 364171,
+        "name": "Kaalakiota Tactical HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364172/",
+        "id": 364172,
+        "name": "CreoDron Breach HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368531/",
+        "id": 368531,
+        "name": "'Quafe' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368532/",
+        "id": 368532,
+        "name": "'Quafe' Madrugar"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,22 @@
+{
+  "totalCount": 1,
+  "totalCount_str": "1",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 354416,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354416/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354416/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353576/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

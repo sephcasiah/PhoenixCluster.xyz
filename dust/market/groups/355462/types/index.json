@@ -1,0 +1,353 @@
+{
+  "totalCount": 49,
+  "totalCount_str": "49",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353120/",
+        "id": 353120,
+        "name": "Militia Assault Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353140/",
+        "id": 353140,
+        "name": "Militia Submachine Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353175/",
+        "id": 353175,
+        "name": "Militia Sniper Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353193/",
+        "id": 353193,
+        "name": "Militia Swarm Launcher"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353741/",
+        "id": 353741,
+        "name": "Militia Locus Grenade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353929/",
+        "id": 353929,
+        "name": "Militia Scrambler Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354937/",
+        "id": 354937,
+        "name": "Militia Shotgun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356847/",
+        "id": 356847,
+        "name": "Militia Locus Grenade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356848/",
+        "id": 356848,
+        "name": "Militia Assault Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356849/",
+        "id": 356849,
+        "name": "Militia Submachine Gun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356850/",
+        "id": 356850,
+        "name": "Militia Sniper Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356851/",
+        "id": 356851,
+        "name": "Militia Swarm Launcher Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356852/",
+        "id": 356852,
+        "name": "Militia Scrambler Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356853/",
+        "id": 356853,
+        "name": "Militia Shotgun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363309/",
+        "id": 363309,
+        "name": "Militia Forge Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364102/",
+        "id": 364102,
+        "name": "Recruit Assault Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364103/",
+        "id": 364103,
+        "name": "Recruit Submachine Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367223/",
+        "id": 367223,
+        "name": "Militia Scrambler Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367226/",
+        "id": 367226,
+        "name": "Militia Rail Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367227/",
+        "id": 367227,
+        "name": "Militia Combat Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367228/",
+        "id": 367228,
+        "name": "Militia Plasma Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367229/",
+        "id": 367229,
+        "name": "Militia Laser Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367230/",
+        "id": 367230,
+        "name": "Militia Mass Driver"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367436/",
+        "id": 367436,
+        "name": "Militia Ion Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367437/",
+        "id": 367437,
+        "name": "Militia Bolt Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367439/",
+        "id": 367439,
+        "name": "Militia Magsec SMG"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367440/",
+        "id": 367440,
+        "name": "Militia Heavy Machine Gun"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367472/",
+        "id": 367472,
+        "name": "Militia Flaylock Pistol"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367586/",
+        "id": 367586,
+        "name": "Militia Nova Knives"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367587/",
+        "id": 367587,
+        "name": "Militia Flaylock Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367589/",
+        "id": 367589,
+        "name": "Militia Bolt Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367590/",
+        "id": 367590,
+        "name": "Militia Ion Pistol Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367591/",
+        "id": 367591,
+        "name": "Militia Nova Knife Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367592/",
+        "id": 367592,
+        "name": "Militia Magsec SMG Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367621/",
+        "id": 367621,
+        "name": "Militia Scrambler Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367622/",
+        "id": 367622,
+        "name": "Militia Laser Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367623/",
+        "id": 367623,
+        "name": "Militia Rail Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367624/",
+        "id": 367624,
+        "name": "Militia Combat Rifle Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367625/",
+        "id": 367625,
+        "name": "Militia Plasma Cannon Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367627/",
+        "id": 367627,
+        "name": "Militia Heavy Machine Gun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367628/",
+        "id": 367628,
+        "name": "Militia Forge Gun Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367629/",
+        "id": 367629,
+        "name": "Militia Mass Driver Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367630/",
+        "id": 367630,
+        "name": "Militia Flux Grenade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367631/",
+        "id": 367631,
+        "name": "Militia Flux Grenade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367632/",
+        "id": 367632,
+        "name": "Militia AV Grenade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367633/",
+        "id": 367633,
+        "name": "Militia AV Grenade Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367992/",
+        "id": 367992,
+        "name": "Militia Assault Combat Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367994/",
+        "id": 367994,
+        "name": "Militia Assault Scrambler Rifle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/367996/",
+        "id": 367996,
+        "name": "Militia Assault Rail Rifle"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

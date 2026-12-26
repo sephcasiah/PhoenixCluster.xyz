@@ -1,0 +1,52 @@
+{
+  "totalCount": 6,
+  "totalCount_str": "6",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351696/",
+        "id": 351696,
+        "name": "Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351697/",
+        "id": 351697,
+        "name": "Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351698/",
+        "id": 351698,
+        "name": "Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352017/",
+        "id": 352017,
+        "name": "'Scalar' Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352042/",
+        "id": 352042,
+        "name": "'Dimension' Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352043/",
+        "id": 352043,
+        "name": "'Vector' Complex CPU Upgrade"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

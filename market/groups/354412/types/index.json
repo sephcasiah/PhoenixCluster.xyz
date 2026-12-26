@@ -1,1 +1,59 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353220/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353222/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353223/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353224/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353225/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356306/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364781/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354412/"}}]}
+{
+  "totalCount": 7,
+  "totalCount_str": "7",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353220/",
+        "id": 353220,
+        "name": "Ishukone Flux Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353222/",
+        "id": 353222,
+        "name": "Ishukone Gauged Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353223/",
+        "id": 353223,
+        "name": "Allotek Nanohive (R)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353224/",
+        "id": 353224,
+        "name": "'Centrifuge' Ishukone Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353225/",
+        "id": 353225,
+        "name": "'Isotope' Kaalakiota Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356306/",
+        "id": 356306,
+        "name": "Wiyrkomi Triage Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364781/",
+        "id": 364781,
+        "name": "Ishukone Nanohive"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

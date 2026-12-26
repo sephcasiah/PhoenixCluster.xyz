@@ -1,0 +1,58 @@
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 356576,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356576/",
+      "name": "Missile Damage Amplifiers",
+      "description": "Missile Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354469/"
+      }
+    },
+    {
+      "id": 356582,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356582/",
+      "name": "Systemic Missile Damage",
+      "description": "Systemic Missile Damage",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356582/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/"
+      }
+    },
+    {
+      "id": 356583,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356583/",
+      "name": "Large Missile Damage",
+      "description": "Large Missile Damage",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356583/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/"
+      }
+    },
+    {
+      "id": 356584,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356584/",
+      "name": "Missile Damage Amplifiers",
+      "description": "Missile Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356584/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

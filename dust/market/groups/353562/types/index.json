@@ -1,0 +1,1011 @@
+{
+  "totalCount": 143,
+  "totalCount_str": "143",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351916/",
+        "id": 351916,
+        "name": "Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/357011/",
+        "id": 357011,
+        "name": "Compact Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363400/",
+        "id": 363400,
+        "name": "Hacked Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363409/",
+        "id": 363409,
+        "name": "'Torrent' Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353216/",
+        "id": 353216,
+        "name": "K17/D Nanohive (R)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353218/",
+        "id": 353218,
+        "name": "X-3 Quantum Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353219/",
+        "id": 353219,
+        "name": "'Cistern' K-17D Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355266/",
+        "id": 355266,
+        "name": "'Maelstrom' R11-4 Flux Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356819/",
+        "id": 356819,
+        "name": "K-2 Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353220/",
+        "id": 353220,
+        "name": "Ishukone Flux Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353222/",
+        "id": 353222,
+        "name": "Ishukone Gauged Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353223/",
+        "id": 353223,
+        "name": "Allotek Nanohive (R)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353224/",
+        "id": 353224,
+        "name": "'Centrifuge' Ishukone Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353225/",
+        "id": 353225,
+        "name": "'Isotope' Kaalakiota Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356306/",
+        "id": 356306,
+        "name": "Wiyrkomi Triage Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364781/",
+        "id": 364781,
+        "name": "Ishukone Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351915/",
+        "id": 351915,
+        "name": "Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353247/",
+        "id": 353247,
+        "name": "Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355435/",
+        "id": 355435,
+        "name": "Hacked Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363412/",
+        "id": 363412,
+        "name": "'Terminus' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364564/",
+        "id": 364564,
+        "name": "'Templar' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352493/",
+        "id": 352493,
+        "name": "'Dawnpyre' R-9 Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353248/",
+        "id": 353248,
+        "name": "R-9 Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353249/",
+        "id": 353249,
+        "name": "N-11/A Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353250/",
+        "id": 353250,
+        "name": "P-13 Quantum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353251/",
+        "id": 353251,
+        "name": "Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353252/",
+        "id": 353252,
+        "name": "Viziam Gauged Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353253/",
+        "id": 353253,
+        "name": "Viziam Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353254/",
+        "id": 353254,
+        "name": "'Proxy' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353255/",
+        "id": 353255,
+        "name": "'Abyss' Carthum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355267/",
+        "id": 355267,
+        "name": "'Void' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364784/",
+        "id": 364784,
+        "name": "Viziam Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364785/",
+        "id": 364785,
+        "name": "Viziam Quantum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351858/",
+        "id": 351858,
+        "name": "Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353229/",
+        "id": 353229,
+        "name": "Flux Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353748/",
+        "id": 353748,
+        "name": "Custom Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363410/",
+        "id": 363410,
+        "name": "'Whisper' Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353233/",
+        "id": 353233,
+        "name": "BDR-2 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353234/",
+        "id": 353234,
+        "name": "BDR-5 Axis Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353256/",
+        "id": 353256,
+        "name": "'Fractal' A/7 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364782/",
+        "id": 364782,
+        "name": "BDR-8 Triage Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353236/",
+        "id": 353236,
+        "name": "Core Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353237/",
+        "id": 353237,
+        "name": "Six Kin Triage Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353238/",
+        "id": 353238,
+        "name": "Lai Dai Flux Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353239/",
+        "id": 353239,
+        "name": "'Splinter' Axis Boundless Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353240/",
+        "id": 353240,
+        "name": "'Schizm' Core Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364783/",
+        "id": 364783,
+        "name": "Core Focused Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354714/",
+        "id": 354714,
+        "name": "Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355577/",
+        "id": 355577,
+        "name": "Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/357018/",
+        "id": 357018,
+        "name": "Flux Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364789/",
+        "id": 364789,
+        "name": "'Hateshard' Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368243/",
+        "id": 368243,
+        "name": "Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356877/",
+        "id": 356877,
+        "name": "F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356882/",
+        "id": 356882,
+        "name": "F/49 Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364790/",
+        "id": 364790,
+        "name": "'Scrapflake' F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368244/",
+        "id": 368244,
+        "name": "F/45 Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356878/",
+        "id": 356878,
+        "name": "Boundless Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356883/",
+        "id": 356883,
+        "name": "Boundless Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364791/",
+        "id": 364791,
+        "name": "'Skinjuice' Boundless Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368242/",
+        "id": 368242,
+        "name": "Boundless Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354884/",
+        "id": 354884,
+        "name": "Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363411/",
+        "id": 363411,
+        "name": "'Cannibal' Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355268/",
+        "id": 355268,
+        "name": "KIN-012 Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355270/",
+        "id": 355270,
+        "name": "'Necromancer' KIN-012 Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355269/",
+        "id": 355269,
+        "name": "Wiyrkomi Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355271/",
+        "id": 355271,
+        "name": "'Talisman' Wiyrkomi Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353283/",
+        "id": 353283,
+        "name": "Basic Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353284/",
+        "id": 353284,
+        "name": "Enhanced Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353285/",
+        "id": 353285,
+        "name": "Complex Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353935/",
+        "id": 353935,
+        "name": "Militia Cardiac Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354918/",
+        "id": 354918,
+        "name": "'Neuron' Basic Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354919/",
+        "id": 354919,
+        "name": "'Nucleus' Enhanced Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354921/",
+        "id": 354921,
+        "name": "'Membrane' Complex Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356790/",
+        "id": 356790,
+        "name": "Militia Cardiac Stimulant Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351684/",
+        "id": 351684,
+        "name": "Basic Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351687/",
+        "id": 351687,
+        "name": "Enhanced Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351688/",
+        "id": 351688,
+        "name": "Complex Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352022/",
+        "id": 352022,
+        "name": "'Icarus' Basic Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352050/",
+        "id": 352050,
+        "name": "'Mercury' Enhanced Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354914/",
+        "id": 354914,
+        "name": "'Iris' Complex Kinetic Catalyzer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352687/",
+        "id": 352687,
+        "name": "Basic Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352929/",
+        "id": 352929,
+        "name": "Enhanced Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353041/",
+        "id": 353041,
+        "name": "Complex Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354922/",
+        "id": 354922,
+        "name": "'Sheath' Basic Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354923/",
+        "id": 354923,
+        "name": "'Sanction' Enhanced Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354924/",
+        "id": 354924,
+        "name": "'Vigil' Complex Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355442/",
+        "id": 355442,
+        "name": "1.5dn Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365200/",
+        "id": 365200,
+        "name": "HEP Metabolic Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351696/",
+        "id": 351696,
+        "name": "Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351697/",
+        "id": 351697,
+        "name": "Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351698/",
+        "id": 351698,
+        "name": "Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352017/",
+        "id": 352017,
+        "name": "'Scalar' Basic CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352042/",
+        "id": 352042,
+        "name": "'Dimension' Enhanced CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352043/",
+        "id": 352043,
+        "name": "'Vector' Complex CPU Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354667/",
+        "id": 354667,
+        "name": "Basic Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354669/",
+        "id": 354669,
+        "name": "Basic Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355517/",
+        "id": 355517,
+        "name": "Enhanced Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355518/",
+        "id": 355518,
+        "name": "Complex Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355519/",
+        "id": 355519,
+        "name": "'Cataract' Basic Profile Dampener"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355520/",
+        "id": 355520,
+        "name": "'Nyctalus' Enhanced Profile Damper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355521/",
+        "id": 355521,
+        "name": "'Miosis' Complex Profile Damper"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356526/",
+        "id": 356526,
+        "name": "Basic Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356562/",
+        "id": 356562,
+        "name": "Advanced Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356563/",
+        "id": 356563,
+        "name": "Complex Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356564/",
+        "id": 356564,
+        "name": "'Visio' Basic Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356565/",
+        "id": 356565,
+        "name": "'Diaemus' Enhanced Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356566/",
+        "id": 356566,
+        "name": "'Auga' Complex Precision Enhancer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356567/",
+        "id": 356567,
+        "name": "Enhanced Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356703/",
+        "id": 356703,
+        "name": "'Oculus' Basic Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356704/",
+        "id": 356704,
+        "name": "'Ultrasonic' Enhanced Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356705/",
+        "id": 356705,
+        "name": "'Sjon' Complex Range Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356707/",
+        "id": 356707,
+        "name": "Complex Range Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355566/",
+        "id": 355566,
+        "name": "Enhanced Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355567/",
+        "id": 355567,
+        "name": "Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355568/",
+        "id": 355568,
+        "name": "Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355569/",
+        "id": 355569,
+        "name": "'Pandemic' Complex Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355570/",
+        "id": 355570,
+        "name": "'Pathogen' Basic Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355571/",
+        "id": 355571,
+        "name": "'Contagion' Enhanced Codebreaker"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351699/",
+        "id": 351699,
+        "name": "Basic PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351700/",
+        "id": 351700,
+        "name": "Enhanced PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351701/",
+        "id": 351701,
+        "name": "Complex PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352018/",
+        "id": 352018,
+        "name": "'Azimuth' Basic PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352041/",
+        "id": 352041,
+        "name": "'Helix' Enhanced PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352045/",
+        "id": 352045,
+        "name": "'Polaris' Complex PG Upgrade"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351679/",
+        "id": 351679,
+        "name": "Basic Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351680/",
+        "id": 351680,
+        "name": "Enhanced Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351681/",
+        "id": 351681,
+        "name": "Complex Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354903/",
+        "id": 354903,
+        "name": "Basic Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354904/",
+        "id": 354904,
+        "name": "Enhanced Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354905/",
+        "id": 354905,
+        "name": "Complex Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354906/",
+        "id": 354906,
+        "name": "Basic Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354907/",
+        "id": 354907,
+        "name": "Enhanced Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354908/",
+        "id": 354908,
+        "name": "Complex Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355526/",
+        "id": 355526,
+        "name": "'Echo' Basic Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355527/",
+        "id": 355527,
+        "name": "'Ricochet' Enhanced Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355528/",
+        "id": 355528,
+        "name": "'Cascade' Complex Light Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355532/",
+        "id": 355532,
+        "name": "'Debris' Basic Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355533/",
+        "id": 355533,
+        "name": "'Fragment' Enhanced Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355534/",
+        "id": 355534,
+        "name": "'Sliver' Complex Sidearm Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355535/",
+        "id": 355535,
+        "name": "'Tremor' Basic Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355536/",
+        "id": 355536,
+        "name": "'Impact' Enhanced Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355537/",
+        "id": 355537,
+        "name": "'Seismic' Complex Heavy Damage Modifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363405/",
+        "id": 363405,
+        "name": "CN-V Light Damage Modifier"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

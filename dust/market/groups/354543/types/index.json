@@ -1,0 +1,150 @@
+{
+  "totalCount": 20,
+  "totalCount_str": "20",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354643/",
+        "id": 354643,
+        "name": "Active Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354644/",
+        "id": 354644,
+        "name": "Active Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355217/",
+        "id": 355217,
+        "name": "Active Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355561/",
+        "id": 355561,
+        "name": "Active Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364094/",
+        "id": 364094,
+        "name": "Active Omega-Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364101/",
+        "id": 364101,
+        "name": "Active Recruit-Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364471/",
+        "id": 364471,
+        "name": "Staff Recruiter Active Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364472/",
+        "id": 364472,
+        "name": "Staff Recruiter Active Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364477/",
+        "id": 364477,
+        "name": "Staff Recruiter Active Booster (7-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364478/",
+        "id": 364478,
+        "name": "Staff Recruiter Active Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364479/",
+        "id": 364479,
+        "name": "Staff Recruiter Active Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365915/",
+        "id": 365915,
+        "name": "Active Omega-Booster (1-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365916/",
+        "id": 365916,
+        "name": "Active Omega-Booster (3-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365917/",
+        "id": 365917,
+        "name": "Active Omega-Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365918/",
+        "id": 365918,
+        "name": "Active Omega-Booster (30-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365919/",
+        "id": 365919,
+        "name": "Active Omega-Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365920/",
+        "id": 365920,
+        "name": "Active Omega-Booster (90-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365921/",
+        "id": 365921,
+        "name": "Active Booster (15-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365922/",
+        "id": 365922,
+        "name": "Active Booster (60-Day)"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365923/",
+        "id": 365923,
+        "name": "Active Booster (90-Day)"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

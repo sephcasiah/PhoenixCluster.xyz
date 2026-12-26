@@ -1,0 +1,22 @@
+{
+  "totalCount": 1,
+  "totalCount_str": "1",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 355465,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355465/",
+      "name": "Turrets",
+      "description": "Turrets",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355465/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355460/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

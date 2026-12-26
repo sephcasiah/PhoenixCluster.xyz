@@ -1,1 +1,11 @@
-{"allowUserCorporation":0}
+{
+  "allowUserCorporation": 0,
+  "vivoxEnabled": 0,
+  "marketEnabled": 1,
+  "matchmakingEnabled": 0,
+  "npeEnabled": 0,
+  "augmentationsEnabled": 1,
+  "boostersEnabled": 1,
+  "planetaryConquestEnabled": 1,
+  "vgsEnabled": 0
+}

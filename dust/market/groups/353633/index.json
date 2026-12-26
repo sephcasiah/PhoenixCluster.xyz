@@ -1,0 +1,130 @@
+{
+  "totalCount": 10,
+  "totalCount_str": "10",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353633,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353633/",
+      "name": "Skills",
+      "description": "Skills",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 353681,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353681/",
+      "name": "Weaponry",
+      "description": "Weaponry",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353681/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353684,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353684/",
+      "name": "Weapons",
+      "description": "Weapons",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353684/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353681/"
+      }
+    },
+    {
+      "id": 353706,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353706/",
+      "name": "Dropsuit Command",
+      "description": "Dropsuit Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353706/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353707,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353707/",
+      "name": "Dropsuit Command",
+      "description": "Dropsuit Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353707/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353706/"
+      }
+    },
+    {
+      "id": 353710,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353710/",
+      "name": "Vehicle Command",
+      "description": "Vehicle Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353710/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353711,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353711/",
+      "name": "Vehicle Command",
+      "description": "Vehicle Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353711/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353710/"
+      }
+    },
+    {
+      "id": 353713,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353713/",
+      "name": "Turret Operation",
+      "description": "Turret Operation",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353715,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353715/",
+      "name": "Turret Operation",
+      "description": "Turret Operation",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353715/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/"
+      }
+    },
+    {
+      "id": 353716,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353716/",
+      "name": "Turret Upgrades",
+      "description": "Turret Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353716/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

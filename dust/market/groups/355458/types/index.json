@@ -1,0 +1,66 @@
+{
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354106/",
+        "id": 354106,
+        "name": "Militia Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354107/",
+        "id": 354107,
+        "name": "Militia Nanohive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354108/",
+        "id": 354108,
+        "name": "Militia Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355428/",
+        "id": 355428,
+        "name": "Militia Nanite Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356843/",
+        "id": 356843,
+        "name": "Militia Drop Uplink Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356844/",
+        "id": 356844,
+        "name": "Militia Nanohive Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356845/",
+        "id": 356845,
+        "name": "Militia Repair Tool Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356846/",
+        "id": 356846,
+        "name": "Militia Nanite Injector Blueprint"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,43 @@
+{
+  "costCP": 50,
+  "infrastructures": {
+    "items": [
+      {
+        "id": 364205,
+        "name": "Cargo Hub",
+        "href": "https://phoenixcluster.xyz/districts/infrastructure/364205/",
+        "icon": {
+          "href": "https://phoenixcluster.xyz/icons/infrastructure_364205.png"
+        },
+        "price": 100000,
+        "description": "Raises clone capacity to 450."
+      },
+      {
+        "id": 364206,
+        "name": "Surface Research Lab",
+        "href": "https://phoenixcluster.xyz/districts/infrastructure/364206/",
+        "icon": {
+          "href": "https://phoenixcluster.xyz/icons/infrastructure_364206.png"
+        },
+        "price": 100000,
+        "description": "Raises clone capacity to 450."
+      },
+      {
+        "id": 364207,
+        "name": "Production Facility",
+        "href": "https://phoenixcluster.xyz/districts/infrastructure/364207/",
+        "icon": {
+          "href": "https://phoenixcluster.xyz/icons/infrastructure_364207.png"
+        },
+        "price": 100000,
+        "description": "Raises clone capacity to 450."
+      }
+    ],
+    "totalCount": 3,
+    "totalCount_str": "3",
+    "pageCount": 1,
+    "pageCount_str": "1"
+  },
+  "contentType": "application/vnd.ccp.eve.DistrictInfrastructureCollection-v1+json",
+  "cachedUntil": "2026-12-26T07:15:35Z"
+}

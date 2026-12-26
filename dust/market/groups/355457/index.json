@@ -1,0 +1,34 @@
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 355457,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355457/",
+      "name": "Dropsuits",
+      "description": "Dropsuits",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355457/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355469,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355469/",
+      "name": "Dropsuits",
+      "description": "Dropsuits",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355469/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355457/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,1 +1,66 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353251/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353252/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353253/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353254/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353255/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355267/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364784/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364785/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354405/"}}]}
+{
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353251/",
+        "id": 353251,
+        "name": "Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353252/",
+        "id": 353252,
+        "name": "Viziam Gauged Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353253/",
+        "id": 353253,
+        "name": "Viziam Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353254/",
+        "id": 353254,
+        "name": "'Proxy' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353255/",
+        "id": 353255,
+        "name": "'Abyss' Carthum Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355267/",
+        "id": 355267,
+        "name": "'Void' Viziam Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364784/",
+        "id": 364784,
+        "name": "Viziam Flux Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364785/",
+        "id": 364785,
+        "name": "Viziam Quantum Drop Uplink"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

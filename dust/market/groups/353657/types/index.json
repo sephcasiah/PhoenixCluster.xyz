@@ -1,0 +1,66 @@
+{
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351278/",
+        "id": 351278,
+        "name": "Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351824/",
+        "id": 351824,
+        "name": "Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356072/",
+        "id": 356072,
+        "name": "'AI-102' Madrugar"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356073/",
+        "id": 356073,
+        "name": "'HC-130' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364171/",
+        "id": 364171,
+        "name": "Kaalakiota Tactical HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364172/",
+        "id": 364172,
+        "name": "CreoDron Breach HAV"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368531/",
+        "id": 368531,
+        "name": "'Quafe' Gunnlogi"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368532/",
+        "id": 368532,
+        "name": "'Quafe' Madrugar"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

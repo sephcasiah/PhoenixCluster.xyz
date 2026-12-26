@@ -1,0 +1,52 @@
+{
+  "totalCount": 6,
+  "totalCount_str": "6",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351610/",
+        "id": 351610,
+        "name": "Basic Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351611/",
+        "id": 351611,
+        "name": "Enhanced Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365952/",
+        "id": 365952,
+        "name": "Complex Afterburner"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354926/",
+        "id": 354926,
+        "name": "Basic Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356590/",
+        "id": 356590,
+        "name": "Enhanced Fuel Injector"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356591/",
+        "id": 356591,
+        "name": "Complex Fuel Injector"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

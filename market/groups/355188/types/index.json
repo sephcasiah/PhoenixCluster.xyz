@@ -1,1 +1,38 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/356877/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356882/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364790/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368244/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}}]}
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356877/",
+        "id": 356877,
+        "name": "F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356882/",
+        "id": 356882,
+        "name": "F/49 Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364790/",
+        "id": 364790,
+        "name": "'Scrapflake' F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368244/",
+        "id": 368244,
+        "name": "F/45 Packed Remote Explosive"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

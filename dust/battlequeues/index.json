@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "href": "https://phoenixcluster.xyz/dust/battlequeues/1/",
+      "options": [
+        {
+          "href": "http://phoenixcluster.xyz:26004/battleTheatres/1/Acquisition",
+          "name": "Acquisition",
+          "description": "Acquisition",
+          "icon": {
+            "href": "http://phoenixcluster.xyz:26004/icons/theatre_other.png"
+          }
+        },
+        {
+          "href": "http://phoenixcluster.xyz:26004/battleTheatres/1/Ambush",
+          "name": "Ambush",
+          "description": "Ambush",
+          "icon": {
+            "href": "http://phoenixcluster.xyz:26004/icons/theatre_other.png"
+          }
+        },
+        {
+          "href": "http://phoenixcluster.xyz:26004/battleTheatres/1/Ambush_OMS",
+          "name": "Ambush OMS",
+          "description": "Ambush OMS",
+          "icon": {
+            "href": "http://phoenixcluster.xyz:26004/icons/theatre_other.png"
+          }
+        },
+        {
+          "href": "http://phoenixcluster.xyz:26004/battleTheatres/1/Domination",
+          "name": "Domination",
+          "description": "Domination",
+          "icon": {
+            "href": "http://phoenixcluster.xyz:26004/icons/theatre_other.png"
+          }
+        },
+        {
+          "href": "http://phoenixcluster.xyz:26004/battleTheatres/1/Skirmish",
+          "name": "Skirmish",
+          "description": "Skirmish",
+          "icon": {
+            "href": "http://phoenixcluster.xyz:26004/icons/theatre_other.png"
+          }
+        }
+      ]
+    }
+  ],
+  "totalCount": 1,
+  "totalCount_str": "1",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "contentType": "application/vnd.ccp.eve.BattleQueueCollection-v1+json",
+  "cachedUntil": "2026-12-26T06:49:33Z"
+}

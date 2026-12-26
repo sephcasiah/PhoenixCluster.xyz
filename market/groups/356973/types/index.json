@@ -1,1 +1,24 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353773/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356973/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355747/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356973/"}}]}
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353773/",
+        "id": 353773,
+        "name": "80GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355747/",
+        "id": 355747,
+        "name": "'Sodom' 80GJ Ion Cannon"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

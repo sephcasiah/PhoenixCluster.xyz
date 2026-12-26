@@ -1,0 +1,108 @@
+{
+  "totalCount": 14,
+  "totalCount_str": "14",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351297/",
+        "id": 351297,
+        "name": "20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355741/",
+        "id": 355741,
+        "name": "'Grimoire' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368543/",
+        "id": 368543,
+        "name": "'Quafe' 20GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353774/",
+        "id": 353774,
+        "name": "20GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355742/",
+        "id": 355742,
+        "name": "'Calisto' 20GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353775/",
+        "id": 353775,
+        "name": "20GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355743/",
+        "id": 355743,
+        "name": "'Phantasm' 20GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351317/",
+        "id": 351317,
+        "name": "80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355744/",
+        "id": 355744,
+        "name": "'Wraith' 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368542/",
+        "id": 368542,
+        "name": "'Quafe' 80GJ Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353772/",
+        "id": 353772,
+        "name": "80GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355746/",
+        "id": 355746,
+        "name": "'Oracle' 80GJ Neutron Blaster"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353773/",
+        "id": 353773,
+        "name": "80GJ Ion Cannon"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355747/",
+        "id": 355747,
+        "name": "'Sodom' 80GJ Ion Cannon"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

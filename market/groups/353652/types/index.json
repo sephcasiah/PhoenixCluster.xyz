@@ -1,1 +1,129 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/355423/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353652/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355424/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353652/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351252/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/351253/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355772/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356075/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356077/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356841/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356842/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/363354/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364121/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364490/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365420/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365428/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368518/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368537/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368539/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368546/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368547/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/353664/"}}]}
+{
+  "totalCount": 17,
+  "totalCount_str": "17",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351252/",
+        "id": 351252,
+        "name": "Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351253/",
+        "id": 351253,
+        "name": "Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355772/",
+        "id": 355772,
+        "name": "Guristas Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356075/",
+        "id": 356075,
+        "name": "'LC-217' Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356077/",
+        "id": 356077,
+        "name": "'LG-88' Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356841/",
+        "id": 356841,
+        "name": "Ishukone Watch Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356842/",
+        "id": 356842,
+        "name": "Blood Raiders Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363354/",
+        "id": 363354,
+        "name": "Angel Cartel Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364121/",
+        "id": 364121,
+        "name": "CreoDron Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364490/",
+        "id": 364490,
+        "name": "Senior Recruiter Light Assault Vehicle"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365420/",
+        "id": 365420,
+        "name": "'LC-225' Saga-II"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365428/",
+        "id": 365428,
+        "name": "Saga-II"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368518/",
+        "id": 368518,
+        "name": "CreoDron Methana vX.1"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368537/",
+        "id": 368537,
+        "name": "'Quafe' Saga"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368539/",
+        "id": 368539,
+        "name": "'Quafe' Methana"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368546/",
+        "id": 368546,
+        "name": "'Quafe' Saga Blueprint"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368547/",
+        "id": 368547,
+        "name": "'Quafe' Methana Blueprint"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353713,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353713/",
+      "name": "Turret Operation",
+      "description": "Turret Operation",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353715,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353715/",
+      "name": "Turret Operation",
+      "description": "Turret Operation",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353715/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/"
+      }
+    },
+    {
+      "id": 353716,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353716/",
+      "name": "Turret Upgrades",
+      "description": "Turret Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353716/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "id": "director",
+      "name": "director",
+      "isDustRole": true,
+      "href": "https://phoenixcluster.xyz/dust/corporations/roles/director/"
+    },
+    {
+      "id": "accountant",
+      "name": "accountant",
+      "isDustRole": true,
+      "href": "https://phoenixcluster.xyz/dust/corporations/roles/accountant/"
+    },
+    {
+      "id": "personnelmanager",
+      "name": "personnelmanager",
+      "isDustRole": true,
+      "href": "https://phoenixcluster.xyz/dust/corporations/roles/personnelmanager/"
+    },
+    {
+      "id": "terrestrialcombatofficer",
+      "name": "terrestrialcombatofficer",
+      "isDustRole": true,
+      "href": "https://phoenixcluster.xyz/dust/corporations/roles/terrestrialcombatofficer/"
+    },
+    {
+      "id": "terrestriallogisticsofficer",
+      "name": "terrestriallogisticsofficer",
+      "isDustRole": true,
+      "href": "https://phoenixcluster.xyz/dust/corporations/roles/terrestriallogisticsofficer/"
+    }
+  ],
+  "totalCount": 5,
+  "totalCount_str": "5",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "contentType": "application/vnd.ccp.eve.CorporationRolesCollection-v1+json",
+  "cachedUntil": "2026-12-26T06:41:03Z"
+}

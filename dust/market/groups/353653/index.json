@@ -1,0 +1,46 @@
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353653,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353653/",
+      "name": "Dropships",
+      "description": "Dropships",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353653/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353671,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353671/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353671/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353653/"
+      }
+    },
+    {
+      "id": 353676,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353676/",
+      "name": "Logistics",
+      "description": "Logistics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353676/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353653/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

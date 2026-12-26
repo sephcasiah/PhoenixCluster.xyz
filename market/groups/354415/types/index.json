@@ -1,1 +1,38 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353233/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354415/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353234/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354415/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353256/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354415/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364782/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354415/"}}]}
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353233/",
+        "id": 353233,
+        "name": "BDR-2 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353234/",
+        "id": 353234,
+        "name": "BDR-5 Axis Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353256/",
+        "id": 353256,
+        "name": "'Fractal' A/7 Repair Tool"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364782/",
+        "id": 364782,
+        "name": "BDR-8 Triage Repair Tool"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

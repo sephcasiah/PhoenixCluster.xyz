@@ -1,0 +1,1699 @@
+{
+  "totalCount": 141,
+  "totalCount_str": "141",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 350001,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/350001/",
+      "name": "Infantry Gear",
+      "description": "Infantry Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/types/"
+      }
+    },
+    {
+      "id": 353562,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353562/",
+      "name": "Dropsuits and Gear",
+      "description": "Dropsuits and Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353562/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 353563,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353563/",
+      "name": "Dropsuit Equipment",
+      "description": "Dropsuit Equipment",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353563/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353562/"
+      }
+    },
+    {
+      "id": 353574,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353574/",
+      "name": "Nanohives",
+      "description": "Nanohives",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353574/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353563/"
+      }
+    },
+    {
+      "id": 354410,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354410/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354410/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353574/"
+      }
+    },
+    {
+      "id": 354411,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354411/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354411/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353574/"
+      }
+    },
+    {
+      "id": 354412,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354412/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354412/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353574/"
+      }
+    },
+    {
+      "id": 353575,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353575/",
+      "name": "Drop Uplinks",
+      "description": "Drop Uplinks",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353575/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353563/"
+      }
+    },
+    {
+      "id": 354403,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354403/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354403/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353575/"
+      }
+    },
+    {
+      "id": 354404,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354404/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354404/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353575/"
+      }
+    },
+    {
+      "id": 354405,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354405/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354405/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353575/"
+      }
+    },
+    {
+      "id": 353576,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353576/",
+      "name": "Repair Tools",
+      "description": "Repair Tools",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353576/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353563/"
+      }
+    },
+    {
+      "id": 354414,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354414/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354414/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353576/"
+      }
+    },
+    {
+      "id": 354415,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354415/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354415/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353576/"
+      }
+    },
+    {
+      "id": 354416,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354416/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354416/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353576/"
+      }
+    },
+    {
+      "id": 355181,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355181/",
+      "name": "Remote Explosives",
+      "description": "Remote Explosives",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355181/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353563/"
+      }
+    },
+    {
+      "id": 355187,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355187/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355187/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355181/"
+      }
+    },
+    {
+      "id": 355188,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355188/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355188/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355181/"
+      }
+    },
+    {
+      "id": 355189,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355189/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355189/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355181/"
+      }
+    },
+    {
+      "id": 355193,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355193/",
+      "name": "Nanite Injectors",
+      "description": "Nanite Injectors",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355193/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353563/"
+      }
+    },
+    {
+      "id": 355194,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355194/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355194/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355193/"
+      }
+    },
+    {
+      "id": 355195,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355195/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355195/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355193/"
+      }
+    },
+    {
+      "id": 355196,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355196/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355196/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355193/"
+      }
+    },
+    {
+      "id": 353567,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353567/",
+      "name": "Dropsuit Weapons",
+      "description": "Dropsuit Weapons",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353567/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353562/"
+      }
+    },
+    {
+      "id": 353557,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353557/",
+      "name": "Grenades",
+      "description": "Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353567/"
+      }
+    },
+    {
+      "id": 354338,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354338/",
+      "name": "Locus Grenades",
+      "description": "Locus Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354338/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/"
+      }
+    },
+    {
+      "id": 354339,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354339/",
+      "name": "Anti-Vehicle Grenades",
+      "description": "Anti-Vehicle Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354339/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/"
+      }
+    },
+    {
+      "id": 354340,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354340/",
+      "name": "Flux Grenades",
+      "description": "Flux Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354340/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/"
+      }
+    },
+    {
+      "id": 353579,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353579/",
+      "name": "Dropsuit Modules",
+      "description": "Dropsuit Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353562/"
+      }
+    },
+    {
+      "id": 353581,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353581/",
+      "name": "Shield",
+      "description": "Shield",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353581/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354432,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354432/",
+      "name": "Shield Extenders",
+      "description": "Shield Extenders",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354432/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353581/"
+      }
+    },
+    {
+      "id": 354433,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354433/",
+      "name": "Shield Rechargers",
+      "description": "Shield Rechargers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354433/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353581/"
+      }
+    },
+    {
+      "id": 355590,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355590/",
+      "name": "Shield Regulators",
+      "description": "Shield Regulators",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355590/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353581/"
+      }
+    },
+    {
+      "id": 353582,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353582/",
+      "name": "Armor",
+      "description": "Armor",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353582/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354423,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354423/",
+      "name": "Armor Plates",
+      "description": "Armor Plates",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354423/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353582/"
+      }
+    },
+    {
+      "id": 354424,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354424/",
+      "name": "Armor Repairers",
+      "description": "Armor Repairers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354424/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353582/"
+      }
+    },
+    {
+      "id": 353583,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353583/",
+      "name": "Biotics",
+      "description": "Biotics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354425,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354425/",
+      "name": "Endurance Modifiers",
+      "description": "Endurance Modifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354425/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/"
+      }
+    },
+    {
+      "id": 354427,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354427/",
+      "name": "Speed Modifiers",
+      "description": "Speed Modifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354427/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/"
+      }
+    },
+    {
+      "id": 354429,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354429/",
+      "name": "Melee Upgrades",
+      "description": "Melee Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354429/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353583/"
+      }
+    },
+    {
+      "id": 353584,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353584/",
+      "name": "Electronics",
+      "description": "Electronics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354430,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354430/",
+      "name": "CPU Upgrades",
+      "description": "CPU Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354430/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/"
+      }
+    },
+    {
+      "id": 354671,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354671/",
+      "name": "Scan Enhancers",
+      "description": "Scan Enhancers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354671/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/"
+      }
+    },
+    {
+      "id": 355572,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355572/",
+      "name": "Data Miners",
+      "description": "Data Miners",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355572/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353584/"
+      }
+    },
+    {
+      "id": 353585,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353585/",
+      "name": "Engineering",
+      "description": "Engineering",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353585/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354431,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354431/",
+      "name": "PG Upgrades",
+      "description": "PG Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354431/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353585/"
+      }
+    },
+    {
+      "id": 353586,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353586/",
+      "name": "Weapon Upgrades",
+      "description": "Weapon Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353586/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354434,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354434/",
+      "name": "Damage Amplifiers",
+      "description": "Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354434/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353586/"
+      }
+    },
+    {
+      "id": 353566,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353566/",
+      "name": "Vehicles and Gear",
+      "description": "Vehicles and Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 353565,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353565/",
+      "name": "Vehicle Turrets",
+      "description": "Vehicle Turrets",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353565/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353605,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353605/",
+      "name": "Railgun",
+      "description": "Railgun",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353605/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353565/"
+      }
+    },
+    {
+      "id": 353613,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353613/",
+      "name": "Small",
+      "description": "Small",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353613/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353605/"
+      }
+    },
+    {
+      "id": 356979,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356979/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356979/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353613/"
+      }
+    },
+    {
+      "id": 356980,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356980/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356980/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353613/"
+      }
+    },
+    {
+      "id": 356981,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356981/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356981/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353613/"
+      }
+    },
+    {
+      "id": 354483,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354483/",
+      "name": "Large",
+      "description": "Large",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354483/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353605/"
+      }
+    },
+    {
+      "id": 356976,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356976/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356976/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354483/"
+      }
+    },
+    {
+      "id": 356977,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356977/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356977/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354483/"
+      }
+    },
+    {
+      "id": 356978,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356978/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356978/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354483/"
+      }
+    },
+    {
+      "id": 353608,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353608/",
+      "name": "Missile",
+      "description": "Missile",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353608/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353565/"
+      }
+    },
+    {
+      "id": 354490,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354490/",
+      "name": "Small",
+      "description": "Small",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354490/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353608/"
+      }
+    },
+    {
+      "id": 356963,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356963/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356963/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354490/"
+      }
+    },
+    {
+      "id": 356964,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356964/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356964/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354490/"
+      }
+    },
+    {
+      "id": 356965,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356965/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356965/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354490/"
+      }
+    },
+    {
+      "id": 354491,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354491/",
+      "name": "Large",
+      "description": "Large",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354491/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353608/"
+      }
+    },
+    {
+      "id": 356960,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356960/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356960/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354491/"
+      }
+    },
+    {
+      "id": 356961,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356961/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356961/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354491/"
+      }
+    },
+    {
+      "id": 356962,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356962/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356962/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354491/"
+      }
+    },
+    {
+      "id": 354478,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354478/",
+      "name": "Blaster",
+      "description": "Blaster",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354478/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353565/"
+      }
+    },
+    {
+      "id": 354488,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354488/",
+      "name": "Small",
+      "description": "Small",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354478/"
+      }
+    },
+    {
+      "id": 356968,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356968/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356968/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/"
+      }
+    },
+    {
+      "id": 356969,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356969/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356969/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/"
+      }
+    },
+    {
+      "id": 356970,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356970/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356970/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/"
+      }
+    },
+    {
+      "id": 354489,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354489/",
+      "name": "Large",
+      "description": "Large",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354489/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354478/"
+      }
+    },
+    {
+      "id": 356971,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356971/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356971/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354489/"
+      }
+    },
+    {
+      "id": 356972,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356972/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356972/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354489/"
+      }
+    },
+    {
+      "id": 356973,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356973/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356973/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354489/"
+      }
+    },
+    {
+      "id": 353580,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353580/",
+      "name": "Vehicle Modules",
+      "description": "Vehicle Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353587,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353587/",
+      "name": "Shield",
+      "description": "Shield",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353587/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354471,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354471/",
+      "name": "Shield Boosters",
+      "description": "Shield Boosters",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354471/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353587/"
+      }
+    },
+    {
+      "id": 356597,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356597/",
+      "name": "Shield Hardeners",
+      "description": "Shield Hardeners",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356597/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353587/"
+      }
+    },
+    {
+      "id": 353588,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353588/",
+      "name": "Armor",
+      "description": "Armor",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353588/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354444,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354444/",
+      "name": "Armor Plates",
+      "description": "Armor Plates",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354444/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353588/"
+      }
+    },
+    {
+      "id": 354448,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354448/",
+      "name": "Armor Repairers",
+      "description": "Armor Repairers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354448/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353588/"
+      }
+    },
+    {
+      "id": 353589,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353589/",
+      "name": "Electronics",
+      "description": "Electronics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353589/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354453,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354453/",
+      "name": "CPU Upgrades",
+      "description": "CPU Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354453/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353589/"
+      }
+    },
+    {
+      "id": 356916,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356916/",
+      "name": "Scanners",
+      "description": "Scanners",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356916/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353589/"
+      }
+    },
+    {
+      "id": 353590,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353590/",
+      "name": "Engineering",
+      "description": "Engineering",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354454,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354454/",
+      "name": "Damage Control Systems",
+      "description": "Damage Control Systems",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354454/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 354455,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354455/",
+      "name": "Mobile CRUs",
+      "description": "Mobile CRUs",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354455/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 354458,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354458/",
+      "name": "Power Grid Upgrades",
+      "description": "Power Grid Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354458/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 354459,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354459/",
+      "name": "Power Diagnostic Systems",
+      "description": "Power Diagnostic Systems",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354459/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 353591,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353591/",
+      "name": "Propulsion",
+      "description": "Propulsion",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353591/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354460,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354460/",
+      "name": "Afterburners (Aerial)",
+      "description": "Afterburners (Aerial)",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354460/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353591/"
+      }
+    },
+    {
+      "id": 354461,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354461/",
+      "name": "Boosts (Ground)",
+      "description": "Boosts (Ground)",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354461/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353591/"
+      }
+    },
+    {
+      "id": 353592,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353592/",
+      "name": "Turret Upgrades",
+      "description": "Turret Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353592/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354469,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354469/",
+      "name": "Damage Amplifiers",
+      "description": "Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354469/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353592/"
+      }
+    },
+    {
+      "id": 356575,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356575/",
+      "name": "Hybrid Damage Amplifiers",
+      "description": "Hybrid Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354469/"
+      }
+    },
+    {
+      "id": 356579,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356579/",
+      "name": "Blaster Damage Amplifiers",
+      "description": "Blaster Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356579/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/"
+      }
+    },
+    {
+      "id": 356580,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356580/",
+      "name": "Systemic Hybrid Damage",
+      "description": "Systemic Hybrid Damage",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356580/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/"
+      }
+    },
+    {
+      "id": 356581,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356581/",
+      "name": "Railgun Damage Amplifiers",
+      "description": "Railgun Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356581/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/"
+      }
+    },
+    {
+      "id": 356576,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356576/",
+      "name": "Missile Damage Amplifiers",
+      "description": "Missile Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354469/"
+      }
+    },
+    {
+      "id": 356582,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356582/",
+      "name": "Systemic Missile Damage",
+      "description": "Systemic Missile Damage",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356582/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/"
+      }
+    },
+    {
+      "id": 356583,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356583/",
+      "name": "Large Missile Damage",
+      "description": "Large Missile Damage",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356583/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/"
+      }
+    },
+    {
+      "id": 356584,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356584/",
+      "name": "Missile Damage Amplifiers",
+      "description": "Missile Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356584/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356576/"
+      }
+    },
+    {
+      "id": 353651,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353651/",
+      "name": "Heavy Attack Vehicles",
+      "description": "Heavy Attack Vehicles",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353651/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353657,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353657/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353657/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353651/"
+      }
+    },
+    {
+      "id": 353663,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353663/",
+      "name": "Marauder",
+      "description": "Marauder",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353663/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353651/"
+      }
+    },
+    {
+      "id": 353652,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353652/",
+      "name": "Light Attack Vehicles",
+      "description": "Light Attack Vehicles",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353652/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353664,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353664/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353664/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353652/"
+      }
+    },
+    {
+      "id": 353669,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353669/",
+      "name": "Logistics",
+      "description": "Logistics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353669/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353652/"
+      }
+    },
+    {
+      "id": 353653,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353653/",
+      "name": "Dropships",
+      "description": "Dropships",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353653/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353566/"
+      }
+    },
+    {
+      "id": 353671,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353671/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353671/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353653/"
+      }
+    },
+    {
+      "id": 353676,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353676/",
+      "name": "Logistics",
+      "description": "Logistics",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353676/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353653/"
+      }
+    },
+    {
+      "id": 353633,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353633/",
+      "name": "Skills",
+      "description": "Skills",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 353681,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353681/",
+      "name": "Weaponry",
+      "description": "Weaponry",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353681/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353684,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353684/",
+      "name": "Weapons",
+      "description": "Weapons",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353684/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353681/"
+      }
+    },
+    {
+      "id": 353706,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353706/",
+      "name": "Dropsuit Command",
+      "description": "Dropsuit Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353706/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353707,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353707/",
+      "name": "Dropsuit Command",
+      "description": "Dropsuit Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353707/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353706/"
+      }
+    },
+    {
+      "id": 353710,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353710/",
+      "name": "Vehicle Command",
+      "description": "Vehicle Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353710/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353711,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353711/",
+      "name": "Vehicle Command",
+      "description": "Vehicle Command",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353711/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353710/"
+      }
+    },
+    {
+      "id": 353713,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353713/",
+      "name": "Turret Operation",
+      "description": "Turret Operation",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353633/"
+      }
+    },
+    {
+      "id": 353715,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353715/",
+      "name": "Turret Operation",
+      "description": "Turret Operation",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353715/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/"
+      }
+    },
+    {
+      "id": 353716,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353716/",
+      "name": "Turret Upgrades",
+      "description": "Turret Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353716/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353713/"
+      }
+    },
+    {
+      "id": 354534,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354534/",
+      "name": "Boosters",
+      "description": "Boosters",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354534/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 354542,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354542/",
+      "name": "Passive Boosters",
+      "description": "Passive Boosters",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354542/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354534/"
+      }
+    },
+    {
+      "id": 354543,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354543/",
+      "name": "Active Boosters",
+      "description": "Active Boosters",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354543/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354534/"
+      }
+    },
+    {
+      "id": 355449,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355449/",
+      "name": "Militia Gear",
+      "description": "Militia Gear",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/350001/"
+      }
+    },
+    {
+      "id": 355457,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355457/",
+      "name": "Dropsuits",
+      "description": "Dropsuits",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355457/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355469,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355469/",
+      "name": "Dropsuits",
+      "description": "Dropsuits",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355469/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355457/"
+      }
+    },
+    {
+      "id": 355458,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355458/",
+      "name": "Equipment",
+      "description": "Equipment",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355458/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355468,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355468/",
+      "name": "Equipment",
+      "description": "Equipment",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355468/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355458/"
+      }
+    },
+    {
+      "id": 355459,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355459/",
+      "name": "Modules",
+      "description": "Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355459/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355466,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355466/",
+      "name": "Dropsuit Modules",
+      "description": "Dropsuit Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355466/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355459/"
+      }
+    },
+    {
+      "id": 355467,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355467/",
+      "name": "Vehicle Modules",
+      "description": "Vehicle Modules",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355467/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355459/"
+      }
+    },
+    {
+      "id": 355460,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355460/",
+      "name": "Turrets",
+      "description": "Turrets",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355460/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355465,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355465/",
+      "name": "Turrets",
+      "description": "Turrets",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355465/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355460/"
+      }
+    },
+    {
+      "id": 355461,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355461/",
+      "name": "Vehicles",
+      "description": "Vehicles",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355461/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355464,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355464/",
+      "name": "Vehicles",
+      "description": "Vehicles",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355464/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355461/"
+      }
+    },
+    {
+      "id": 355462,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355462/",
+      "name": "Weapons",
+      "description": "Weapons",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355462/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355463,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355463/",
+      "name": "Weapons & Grenades",
+      "description": "Weapons & Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355463/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355462/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

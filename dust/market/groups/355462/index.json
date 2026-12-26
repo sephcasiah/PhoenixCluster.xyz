@@ -1,0 +1,34 @@
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 355462,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355462/",
+      "name": "Weapons",
+      "description": "Weapons",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355462/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355449/"
+      }
+    },
+    {
+      "id": 355463,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/355463/",
+      "name": "Weapons & Grenades",
+      "description": "Weapons & Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355463/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/355462/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

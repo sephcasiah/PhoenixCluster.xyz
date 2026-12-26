@@ -1,0 +1,58 @@
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353557,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353557/",
+      "name": "Grenades",
+      "description": "Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353567/"
+      }
+    },
+    {
+      "id": 354338,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354338/",
+      "name": "Locus Grenades",
+      "description": "Locus Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354338/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/"
+      }
+    },
+    {
+      "id": 354339,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354339/",
+      "name": "Anti-Vehicle Grenades",
+      "description": "Anti-Vehicle Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354339/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/"
+      }
+    },
+    {
+      "id": 354340,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354340/",
+      "name": "Flux Grenades",
+      "description": "Flux Grenades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354340/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353557/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,1 +1,66 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/353283/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353284/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353285/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/353935/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354918/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354919/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/354921/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356790/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354425/"}}]}
+{
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353283/",
+        "id": 353283,
+        "name": "Basic Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353284/",
+        "id": 353284,
+        "name": "Enhanced Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353285/",
+        "id": 353285,
+        "name": "Complex Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353935/",
+        "id": 353935,
+        "name": "Militia Cardiac Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354918/",
+        "id": 354918,
+        "name": "'Neuron' Basic Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354919/",
+        "id": 354919,
+        "name": "'Nucleus' Enhanced Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354921/",
+        "id": 354921,
+        "name": "'Membrane' Complex Cardiac Regulator"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356790/",
+        "id": 356790,
+        "name": "Militia Cardiac Stimulant Blueprint"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

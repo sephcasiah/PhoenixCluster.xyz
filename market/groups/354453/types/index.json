@@ -1,1 +1,31 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/352067/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354453/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352068/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354453/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/352069/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/354453/"}}]}
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352067/",
+        "id": 352067,
+        "name": "Basic CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352068/",
+        "id": 352068,
+        "name": "Enhanced CPU Upgrade Unit"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352069/",
+        "id": 352069,
+        "name": "Complex CPU Upgrade Unit"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

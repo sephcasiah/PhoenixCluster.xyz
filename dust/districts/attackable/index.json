@@ -1,0 +1,670 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "index": 0,
+      "name": "Jita I - District 1",
+      "planet": {
+        "id": 40014201,
+        "name": "Jita I",
+        "href": "https://phoenixcluster.xyz/map/planet/40014201/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.2617994,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/1/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 6,
+      "nextReinforce": "2026-12-27T06:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/1/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/1/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/1/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/1/reinforce/"
+      }
+    },
+    {
+      "id": 2,
+      "index": 1,
+      "name": "Jita I - District 2",
+      "planet": {
+        "id": 40014201,
+        "name": "Jita I",
+        "href": "https://phoenixcluster.xyz/map/planet/40014201/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.7853982,
+        "v": -60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/2/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 7,
+      "nextReinforce": "2026-12-27T07:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/2/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/2/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/2/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/2/reinforce/"
+      }
+    },
+    {
+      "id": 3,
+      "index": 2,
+      "name": "Jita I - District 3",
+      "planet": {
+        "id": 40014201,
+        "name": "Jita I",
+        "href": "https://phoenixcluster.xyz/map/planet/40014201/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 1.3089969,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/3/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 8,
+      "nextReinforce": "2026-12-26T08:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/3/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/3/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/3/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/3/reinforce/"
+      }
+    },
+    {
+      "id": 4,
+      "index": 0,
+      "name": "Jita II - District 1",
+      "planet": {
+        "id": 40014202,
+        "name": "Jita II",
+        "href": "https://phoenixcluster.xyz/map/planet/40014202/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.2617994,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/4/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 12,
+      "nextReinforce": "2026-12-26T12:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/4/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/4/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/4/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/4/reinforce/"
+      }
+    },
+    {
+      "id": 5,
+      "index": 1,
+      "name": "Jita II - District 2",
+      "planet": {
+        "id": 40014202,
+        "name": "Jita II",
+        "href": "https://phoenixcluster.xyz/map/planet/40014202/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.7853982,
+        "v": -60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/5/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 13,
+      "nextReinforce": "2026-12-26T13:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/5/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/5/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/5/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/5/reinforce/"
+      }
+    },
+    {
+      "id": 6,
+      "index": 2,
+      "name": "Jita II - District 3",
+      "planet": {
+        "id": 40014202,
+        "name": "Jita II",
+        "href": "https://phoenixcluster.xyz/map/planet/40014202/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 1.3089969,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/6/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 14,
+      "nextReinforce": "2026-12-26T14:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/6/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/6/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/6/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/6/reinforce/"
+      }
+    },
+    {
+      "id": 7,
+      "index": 0,
+      "name": "Jita III - District 1",
+      "planet": {
+        "id": 40014203,
+        "name": "Jita III",
+        "href": "https://phoenixcluster.xyz/map/planet/40014203/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.2617994,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/7/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 18,
+      "nextReinforce": "2026-12-26T18:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/7/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/7/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/7/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/7/reinforce/"
+      }
+    },
+    {
+      "id": 8,
+      "index": 1,
+      "name": "Jita III - District 2",
+      "planet": {
+        "id": 40014203,
+        "name": "Jita III",
+        "href": "https://phoenixcluster.xyz/map/planet/40014203/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.7853982,
+        "v": -60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/8/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 19,
+      "nextReinforce": "2026-12-26T19:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/8/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/8/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/8/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/8/reinforce/"
+      }
+    },
+    {
+      "id": 9,
+      "index": 2,
+      "name": "Jita III - District 3",
+      "planet": {
+        "id": 40014203,
+        "name": "Jita III",
+        "href": "https://phoenixcluster.xyz/map/planet/40014203/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 1.3089969,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/9/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 20,
+      "nextReinforce": "2026-12-26T20:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/9/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/9/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/9/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/9/reinforce/"
+      }
+    },
+    {
+      "id": 10,
+      "index": 0,
+      "name": "Jita IV - District 1",
+      "planet": {
+        "id": 40014204,
+        "name": "Jita IV",
+        "href": "https://phoenixcluster.xyz/map/planet/40014204/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.2617994,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/10/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 0,
+      "nextReinforce": "2026-12-27T00:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/10/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/10/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/10/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/10/reinforce/"
+      }
+    },
+    {
+      "id": 11,
+      "index": 1,
+      "name": "Jita IV - District 2",
+      "planet": {
+        "id": 40014204,
+        "name": "Jita IV",
+        "href": "https://phoenixcluster.xyz/map/planet/40014204/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 0.7853982,
+        "v": -60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/11/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 1,
+      "nextReinforce": "2026-12-27T01:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/11/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/11/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/11/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/11/reinforce/"
+      }
+    },
+    {
+      "id": 12,
+      "index": 2,
+      "name": "Jita IV - District 3",
+      "planet": {
+        "id": 40014204,
+        "name": "Jita IV",
+        "href": "https://phoenixcluster.xyz/map/planet/40014204/"
+      },
+      "system": {
+        "id": 30000142,
+        "name": "Jita",
+        "href": "https://phoenixcluster.xyz/map/system/30000142/"
+      },
+      "region": {
+        "id": 10000002,
+        "name": "The Forge",
+        "href": "https://phoenixcluster.xyz/map/region/10000002/"
+      },
+      "constellation": {
+        "id": 20000020,
+        "name": "Kimotoro",
+        "href": "https://phoenixcluster.xyz/map/constellation/20000020/"
+      },
+      "position": {
+        "u": 1.3089969,
+        "v": 60,
+        "flipped": false
+      },
+      "href": "https://phoenixcluster.xyz/district/12/",
+      "clones": 0,
+      "cloneCapacity": 300,
+      "reinforce": 2,
+      "nextReinforce": "2026-12-27T02:00:00",
+      "locked": false,
+      "attacked": false,
+      "conquerable": true,
+      "infrastructure": {
+        "id": 0,
+        "name": "",
+        "href": ""
+      },
+      "updateClones": {
+        "href": "https://phoenixcluster.xyz/district/12/clones/"
+      },
+      "updateClonesQuote": {
+        "href": "https://phoenixcluster.xyz/district/12/clones/quote/"
+      },
+      "updateInfrastructure": {
+        "href": "https://phoenixcluster.xyz/district/12/infrastructure/"
+      },
+      "updateReinforce": {
+        "href": "https://phoenixcluster.xyz/district/12/reinforce/"
+      }
+    }
+  ],
+  "totalCount": 12,
+  "totalCount_str": "12",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "contentType": "application/vnd.ccp.eve.DistrictAttackableCollection-v1+json",
+  "cachedUntil": "2026-12-26T07:15:35Z"
+}

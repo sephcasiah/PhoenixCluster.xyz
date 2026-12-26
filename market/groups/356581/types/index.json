@@ -1,1 +1,31 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/355798/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355799/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355800/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}}]}
+{
+  "totalCount": 3,
+  "totalCount_str": "3",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355798/",
+        "id": 355798,
+        "name": "Basic Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355799/",
+        "id": 355799,
+        "name": "Enhanced Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355800/",
+        "id": 355800,
+        "name": "Complex Railgun Damage Amplifer"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

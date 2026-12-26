@@ -1,1 +1,73 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/355898/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356584/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355903/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356584/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355904/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356584/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355802/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356579/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355803/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356579/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355804/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356579/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355798/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355799/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355800/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/356581/"}}]}
+{
+  "totalCount": 9,
+  "totalCount_str": "9",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355802/",
+        "id": 355802,
+        "name": "Basic Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355803/",
+        "id": 355803,
+        "name": "Enhanced Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355804/",
+        "id": 355804,
+        "name": "Complex Blaster Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355798/",
+        "id": 355798,
+        "name": "Basic Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355799/",
+        "id": 355799,
+        "name": "Enhanced Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355800/",
+        "id": 355800,
+        "name": "Complex Railgun Damage Amplifer"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355898/",
+        "id": 355898,
+        "name": "Basic Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355903/",
+        "id": 355903,
+        "name": "Enhanced Missile Damage Amplifier"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355904/",
+        "id": 355904,
+        "name": "Complex Missile Damage Amplifier"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

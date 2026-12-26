@@ -1,0 +1,58 @@
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 354488,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354488/",
+      "name": "Small",
+      "description": "Small",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354478/"
+      }
+    },
+    {
+      "id": 356968,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356968/",
+      "name": "Standard",
+      "description": "Standard",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356968/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/"
+      }
+    },
+    {
+      "id": 356969,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356969/",
+      "name": "Advanced",
+      "description": "Advanced",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356969/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/"
+      }
+    },
+    {
+      "id": 356970,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356970/",
+      "name": "Prototype",
+      "description": "Prototype",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356970/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354488/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

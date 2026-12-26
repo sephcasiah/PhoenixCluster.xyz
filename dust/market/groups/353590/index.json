@@ -1,0 +1,70 @@
+{
+  "totalCount": 5,
+  "totalCount_str": "5",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353590,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353590/",
+      "name": "Engineering",
+      "description": "Engineering",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353580/"
+      }
+    },
+    {
+      "id": 354454,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354454/",
+      "name": "Damage Control Systems",
+      "description": "Damage Control Systems",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354454/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 354455,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354455/",
+      "name": "Mobile CRUs",
+      "description": "Mobile CRUs",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354455/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 354458,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354458/",
+      "name": "Power Grid Upgrades",
+      "description": "Power Grid Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354458/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    },
+    {
+      "id": 354459,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354459/",
+      "name": "Power Diagnostic Systems",
+      "description": "Power Diagnostic Systems",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354459/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353590/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,0 +1,58 @@
+{
+  "totalCount": 4,
+  "totalCount_str": "4",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 356575,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356575/",
+      "name": "Hybrid Damage Amplifiers",
+      "description": "Hybrid Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354469/"
+      }
+    },
+    {
+      "id": 356579,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356579/",
+      "name": "Blaster Damage Amplifiers",
+      "description": "Blaster Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356579/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/"
+      }
+    },
+    {
+      "id": 356580,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356580/",
+      "name": "Systemic Hybrid Damage",
+      "description": "Systemic Hybrid Damage",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356580/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/"
+      }
+    },
+    {
+      "id": 356581,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/356581/",
+      "name": "Railgun Damage Amplifiers",
+      "description": "Railgun Damage Amplifiers",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356581/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/356575/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

@@ -1,1 +1,9 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/352293/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356593/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356594/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/365424/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/363452/"}}]}
+{
+  "totalCount": 0,
+  "totalCount_str": "0",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

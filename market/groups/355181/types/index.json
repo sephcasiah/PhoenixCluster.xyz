@@ -1,1 +1,101 @@
-{"items":[{"type":{"href":"https://phoenixcluster.xyz/market/type/354714/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355187/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/355577/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355187/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/357018/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355187/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364789/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355187/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368243/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355187/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356877/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356882/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364790/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368244/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355188/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356878/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355189/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/356883/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355189/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/364791/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355189/"}},{"type":{"href":"https://phoenixcluster.xyz/market/type/368242/"},"marketGroup":{"href":"https://phoenixcluster.xyz/market/group/355189/"}}]}
+{
+  "totalCount": 13,
+  "totalCount_str": "13",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354714/",
+        "id": 354714,
+        "name": "Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355577/",
+        "id": 355577,
+        "name": "Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/357018/",
+        "id": 357018,
+        "name": "Flux Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364789/",
+        "id": 364789,
+        "name": "'Hateshard' Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368243/",
+        "id": 368243,
+        "name": "Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356877/",
+        "id": 356877,
+        "name": "F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356882/",
+        "id": 356882,
+        "name": "F/49 Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364790/",
+        "id": 364790,
+        "name": "'Scrapflake' F/45 Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368244/",
+        "id": 368244,
+        "name": "F/45 Packed Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356878/",
+        "id": 356878,
+        "name": "Boundless Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/356883/",
+        "id": 356883,
+        "name": "Boundless Proximity Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364791/",
+        "id": 364791,
+        "name": "'Skinjuice' Boundless Remote Explosive"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/368242/",
+        "id": 368242,
+        "name": "Boundless Packed Remote Explosive"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

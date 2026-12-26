@@ -1,0 +1,34 @@
+{
+  "totalCount": 2,
+  "totalCount_str": "2",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "id": 353585,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/353585/",
+      "name": "Engineering",
+      "description": "Engineering",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353585/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353579/"
+      }
+    },
+    {
+      "id": 354431,
+      "href": "https://phoenixcluster.xyz/dust/market/groups/354431/",
+      "name": "PG Upgrades",
+      "description": "PG Upgrades",
+      "types": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/354431/types/"
+      },
+      "parentGroup": {
+        "href": "https://phoenixcluster.xyz/dust/market/groups/353585/"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketGroupCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

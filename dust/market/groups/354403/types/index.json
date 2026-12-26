@@ -1,0 +1,45 @@
+{
+  "totalCount": 5,
+  "totalCount_str": "5",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/351915/",
+        "id": 351915,
+        "name": "Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353247/",
+        "id": 353247,
+        "name": "Stable Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355435/",
+        "id": 355435,
+        "name": "Hacked Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/363412/",
+        "id": 363412,
+        "name": "'Terminus' Drop Uplink"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/364564/",
+        "id": 364564,
+        "name": "'Templar' Drop Uplink"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}

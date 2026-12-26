@@ -1,0 +1,66 @@
+{
+  "totalCount": 8,
+  "totalCount_str": "8",
+  "pageCount": 1,
+  "pageCount_str": "1",
+  "items": [
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352687/",
+        "id": 352687,
+        "name": "Basic Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/352929/",
+        "id": 352929,
+        "name": "Enhanced Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/353041/",
+        "id": 353041,
+        "name": "Complex Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354922/",
+        "id": 354922,
+        "name": "'Sheath' Basic Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354923/",
+        "id": 354923,
+        "name": "'Sanction' Enhanced Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/354924/",
+        "id": 354924,
+        "name": "'Vigil' Complex Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/355442/",
+        "id": 355442,
+        "name": "1.5dn Myofibril Stimulant"
+      }
+    },
+    {
+      "type": {
+        "href": "https://phoenixcluster.xyz/dust/types/365200/",
+        "id": 365200,
+        "name": "HEP Metabolic Enhancer"
+      }
+    }
+  ],
+  "contentType": "application/vnd.ccp.eve.MarketTypeCollection-v1+json",
+  "cachedUntil": "2026-12-26T01:18:32Z"
+}
